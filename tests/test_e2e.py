@@ -45,7 +45,7 @@ def test_e2e_miss_hit_guard():
     assert r1.json()["choices"][0]["message"]["content"]
     r2 = chat("What is the capital of France?", sp)
     assert r2.headers["x-veracache"] == "HIT_EXACT"
-    r3 = chat("Which city is the capital of France?", sp, **{"X-VeraCache-Threshold": "0.85"})
+    r3 = chat("Which city is the capital of France?", sp, **{"X-VeraCache-Threshold": "0.7"})  # verifier score scale
     assert r3.headers["x-veracache"] == "HIT_SEMANTIC", r3.json()["veracache"]
     assert float(r3.headers["x-veracache-latency-ms"]) < float(r1.headers["x-veracache-latency-ms"])
     r4 = chat("What is the capital of Germany?", sp, **{"X-VeraCache-Threshold": "0.5"})

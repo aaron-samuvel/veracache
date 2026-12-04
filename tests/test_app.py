@@ -1,5 +1,7 @@
 """Proxy integration test with a fake embedder and a fake upstream LLM (runs in CI, no Ollama needed)."""
 
+import zlib
+
 import httpx
 import numpy as np
 import pytest
@@ -20,7 +22,7 @@ class FakeEmbedder:
         out = np.zeros((len(texts), self.dim), dtype=np.float32)
         for i, t in enumerate(texts):
             for w in t.lower().replace("?", "").split():
-                out[i, hash(w) % self.dim] += 1
+                out[i, zlib.crc32(w.encode()) % self.dim] += 1
         return out / np.linalg.norm(out, axis=1, keepdims=True)
 
 
