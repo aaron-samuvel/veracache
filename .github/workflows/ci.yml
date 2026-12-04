@@ -21,8 +21,8 @@ jobs:
         options: >-
           --health-cmd "pg_isready -U veracache" --health-interval 5s --health-timeout 5s --health-retries 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: ${{ matrix.python }}
           cache: pip
@@ -37,15 +37,17 @@ jobs:
   docker:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
       - name: Build image (embedder + verifier baked in)
         run: docker build -t veracache:ci .
-      - name: Smoke test (/live, /ready, /health reports verifier)
+      - name: Smoke test (offline start, probes, verifier loaded, graceful stop)
         run: |
           docker run -d --name vc -p 8000:8000 -e DATABASE_URL=memory:// -e HOST=0.0.0.0 \
             -e UPSTREAM_BASE_URL=http://127.0.0.1:9/v1 veracache:ci
           for i in $(seq 1 60); do curl -fs http://127.0.0.1:8000/ready && break; sleep 2; done
           curl -fs http://127.0.0.1:8000/live
-          curl -s http://127.0.0.1:8000/health | tee /tmp/h.json
+          curl -s http://127.0.0.1:8000/health | tee /tmp/h.json; echo
           grep -q quora-distilroberta /tmp/h.json
-          docker stop -t 25 vc && docker logs vc | grep -q "VeraCache stopped"
+          if docker logs vc 2>&1 | grep -q "could not load verifier"; then echo "verifier failed to load"; exit 1; fi
+          docker stop -t 25 vc
+          docker logs vc 2>&1 | grep -q "VeraCache stopped"

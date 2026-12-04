@@ -3,6 +3,13 @@
 All notable changes to VeraCache. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and the project uses [Semantic Versioning](https://semver.org/).
 
+## [0.2.1] - 2026-12-04
+
+### Fixed
+- Docker image starts fully offline (`HF_HUB_OFFLINE=1`; the embedder and verifier are baked in at build time).
+- CI Docker smoke test read container logs from stdout only. It now checks the offline start, probes, that the verifier loaded and graceful shutdown.
+- CI actions bumped to Node 24 versions (`actions/checkout@v5`, `actions/setup-python@v6`).
+
 ## [0.2.0] - 2026-12-04
 
 ### Added
@@ -46,5 +53,6 @@ and the project uses [Semantic Versioning](https://semver.org/).
   (fixed-sequence scan). Per-budget and per-category tables.
 - Experiments on QQP, PAWS and MRPC plus a held-out synthetic LLM workload, a live benchmark, and a GitHub Pages site with a replay demo.
 
+[0.2.1]: https://github.com/aaron-samuvel/veracache/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/aaron-samuvel/veracache/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/aaron-samuvel/veracache/releases/tag/v0.1.0

@@ -12,6 +12,7 @@ RUN useradd -m vc && chown -R vc /app
 USER vc
 EXPOSE 8000
 HEALTHCHECK --interval=30s --timeout=5s CMD python -c "import httpx,sys; sys.exit(httpx.get('http://127.0.0.1:8000/ready').status_code!=200)"
-ENV VERIFIER=cross-encoder
+# models are baked in above: never reach out to the Hugging Face Hub at runtime
+ENV VERIFIER=cross-encoder HF_HUB_OFFLINE=1
 STOPSIGNAL SIGTERM
 CMD ["python", "-m", "veracache.app"]
