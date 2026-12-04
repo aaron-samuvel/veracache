@@ -3,20 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VeraCache — Error-Bounded Semantic Caching for Local LLM APIs</title>
-<meta name="description" content="VeraCache: an error-bounded semantic caching framework for local LLM APIs (FastAPI + pgvector + Ollama). MCA research project.">
+<title>VeraCache — Error-Bounded Semantic Caching for LLM APIs</title>
+<meta name="description" content="VeraCache: an open-source, error-bounded semantic cache for OpenAI-compatible LLM APIs (FastAPI + pgvector + Ollama), with a calibrated cross-encoder verifier.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="hero">
   <div class="wrap">
-    <p class="kicker">MCA Sem III Research Project · SIES College of Management Studies</p>
+    <p class="kicker">Open source · MIT · v0.2</p>
     <h1>VeraCache</h1>
-    <p class="sub">An Error-Bounded Semantic Caching Framework for Local LLM APIs</p>
+    <p class="sub">Error-bounded semantic caching for OpenAI-compatible LLM APIs</p>
     <p class="lead">A drop-in, OpenAI-compatible proxy that reuses answers to <em>semantically similar</em> prompts,
       but picks its similarity threshold <strong>statistically</strong>, so the share of wrong cached answers stays under
       an error budget you choose (1&nbsp;%, 2&nbsp;%, 5&nbsp;%).</p>
     <p class="cta"><a class="btn" href="https://github.com/aaron-samuvel/veracache">View code on GitHub</a>
+      <a class="btn ghost" href="#features">Features</a> <a class="btn ghost" href="#v02">v0.2 improvement</a>
       <a class="btn ghost" href="#results">Measured results</a> <a class="btn ghost" href="#demo">Replay demo</a></p>
     <div id="headline" class="stats"></div>
   </div>
@@ -33,6 +34,24 @@
     confidence bound and adds cheap lexical safety guards.</p>
 </section>
 
+<section id="features">
+  <h2>Features</h2>
+  <div class="grid3">
+    <div class="card"><h3>Calibrated caching</h3><p>Exact layer, then vector retrieval (pgvector HNSW, SQLite or memory), lexical guards, and an optional
+      <b>cross-encoder verifier</b>, all under a threshold chosen for your error budget ε. You can also set the budget per request.</p></div>
+    <div class="card"><h3>Streaming</h3><p><code>stream: true</code> SSE. Misses stream through and are cached only after a complete
+      <code>[DONE]</code>. Hits replay as OpenAI chunks.</p></div>
+    <div class="card"><h3>Multi-tenant + auth</h3><p><code>API_KEYS=key:tenant</code>. Each tenant has an isolated namespace and a
+      per-tenant token-bucket rate limit (429 + Retry-After).</p></div>
+    <div class="card"><h3>Invalidation &amp; warming</h3><p>Clear by tenant or tag, self-service <code>DELETE /v1/cache</code>, TTL purge,
+      JSONL import/export, and an LRU size cap (<code>MAX_ENTRIES</code>).</p></div>
+    <div class="card"><h3>Observability</h3><p>JSON logs, JSON and Prometheus metrics with a latency histogram, a built-in
+      <code>/dashboard</code>, and <code>/live</code>, <code>/ready</code> and <code>/health</code> probes.</p></div>
+    <div class="card"><h3>Operations &amp; tooling</h3><p>Config validation, graceful shutdown, numbered schema migrations, body limits, a Dockerfile,
+      a Python client and a CLI (<code>stats · ask · import · export · clear · purge · calibrate</code>).</p></div>
+  </div>
+</section>
+
 <section id="architecture">
   <h2>Architecture</h2>
   <pre class="mermaid">
@@ -44,12 +63,18 @@ flowchart LR
   X -- hit --> R[Cached answer<br/>+ X-VeraCache headers]
   X -- miss --> E[Embed prompt<br/>all-MiniLM-L6-v2 ONNX / nomic-embed-text]
   E --> V[(pgvector HNSW cosine<br/>or SQLite + numpy)]
-  V --> T{"sim ≥ τ(ε) and guards pass?"}
-  T -- yes --> R
-  T -- no --> L[Ollama LLM<br/>llama3.2:1b]
+  V --> T{"guards pass?<br/>v0.1: sim ≥ τ(ε)<br/>v0.2: sim ≥ 0.70 floor"}
+  T -- "v0.1 yes" --> R
+  T -- "v0.2" --> CE{"cross-encoder<br/>P(same) ≥ τ(ε)?"}
+  CE -- yes --> R
+  CE -- no --> L
+  T -- no --> L[Upstream LLM<br/>Ollama llama3.2:1b]
   L --> S[Store answer, tokens, TTL] --> V
   K[Calibrator<br/>Clopper-Pearson UCB +<br/>fixed-sequence test] -. "τ per budget ε" .-> T
+  K -. "τ per budget ε" .-> CE
   </pre>
+  <p class="note">The full system design is in <a href="https://github.com/aaron-samuvel/veracache/blob/main/docs/architecture.md">docs/architecture.md</a>,
+    and the related work is in <a href="https://github.com/aaron-samuvel/veracache/blob/main/docs/research.md">docs/research.md</a>.</p>
   <div class="grid3">
     <div class="card"><h3>1 · Calibrate</h3><p>From labelled pairs, scan thresholds from strict to lenient and keep the lowest τ whose 95&nbsp;% Clopper-Pearson
       upper bound on the wrong-answer rate is ≤ ε (Learn-then-Test style fixed-sequence testing).</p></div>
@@ -58,6 +83,23 @@ flowchart LR
     <div class="card"><h3>3 · Serve</h3><p>OpenAI-compatible API. Every response says <code>X-VeraCache: HIT_EXACT | HIT_SEMANTIC | MISS | BYPASS</code>,
       the similarity, the threshold and the latency. <code>/health</code> and <code>/metrics</code> are included.</p></div>
   </div>
+</section>
+
+<section id="v02">
+  <h2>v0.2: more hits at the same error budget</h2>
+  <p>Bi-encoder cosine similarity cannot tell <q>suspend</q> from <q>cancel</q>, or <q>5 km</q> from <q>50 km</q>, very well. In v0.2, candidates above a loose
+    cosine floor (0.70) that pass the guards are re-scored by a small cross-encoder (<code>quora-distilroberta-base</code>, int8 ONNX on CPU,
+    <span id="v02lat"></span> for the top-3 candidates). The cross-encoder's probability is calibrated with the same Clopper-Pearson procedure.
+    The comparison below uses the <b>same held-out 211-request workload</b>, with thresholds calibrated on QQP (and MRPC for one row).</p>
+  <div id="v02table"></div>
+  <p class="note">At ε = 1 %, v0.2 serves more hits (48.3 %) with 0 wrong answers than v0.1 did at ε = 2 % (46.9 %). At ε = 2 %, it reaches 53.6 % with
+    1 wrong answer in 211 requests (0.47 %, within the 2 % budget). The verifier was fine-tuned on Quora data, so QQP-calibrated thresholds are probably optimistic;
+    the pair study below shows this (splits over ε).</p>
+  <h3>Pair-level study (50 random calibrate/test splits)</h3>
+  <div id="v02pairs"></div>
+  <h3>Live feature verification</h3>
+  <p><code>scripts/live_feature_check.py</code> starts real VeraCache processes (real embedder, verifier, SQLite and Ollama upstream) and exercises every documented feature.</p>
+  <div id="livechecks"></div>
 </section>
 
 <section id="results">
@@ -96,7 +138,7 @@ flowchart LR
 <section id="demo">
   <h2>Replay demo <span class="tag">recorded from a real run</span></h2>
   <p>This replays, in order, the requests the live proxy actually served during the benchmark
-    (llama3.2:1b on CPU, pgvector, error budget ε = <span id="dbudget"></span>). Latencies are the real measured ones.
+    (<span id="dversion"></span>, llama3.2:1b on CPU, pgvector, error budget ε = <span id="dbudget"></span>). Latencies are the real measured ones.
     The page itself calls no LLM, because GitHub Pages is static.</p>
   <div class="controls"><button id="play">▶ Play</button> <button id="step">Step</button> <button id="reset">Reset</button>
     speed <select id="speed"><option value="1">1×</option><option value="10" selected>10×</option><option value="100">100×</option></select></div>
@@ -129,7 +171,9 @@ docker compose up -d db</code></pre></div>
   <h3>Use it like OpenAI</h3>
 <pre><code>curl -s http://127.0.0.1:8000/v1/chat/completions -H 'content-type: application/json' \
   -d '{"messages":[{"role":"user","content":"How do I reset my password?"}]}' -D - | grep -i x-veracache
-# headers: X-VeraCache-Bypass: 1 · X-VeraCache-Error-Budget: 0.01 · X-VeraCache-Category: support</code></pre>
+# headers: X-VeraCache-Bypass: 1 · X-VeraCache-Error-Budget: 0.01 · X-VeraCache-Tag: support
+# streaming: add "stream": true · auth: Authorization: Bearer &lt;key&gt; (when API_KEYS is set)
+python -m veracache.cli stats          # or open http://127.0.0.1:8000/dashboard</code></pre>
 </section>
 
 <section id="limits">
@@ -141,10 +185,14 @@ docker compose up -d db</code></pre></div>
       Their effect on PAWS, an independent dataset that was not used to design them, is reported separately.</li>
     <li>The workload is synthetic (37 hand-written near-miss families) and small. Correctness is judged by intent labels, not by grading LLM answers.</li>
     <li>Pair datasets are a proxy for live traffic. QQP labels are noisy.</li>
+    <li>The v0.2 verifier was fine-tuned on Quora Question Pairs. Its QQP-calibrated ε = 2 % threshold exceeded the budget on 12 % of pair splits
+      (nominal 5 %), while ε = 1 % stayed nominal. For strict use, choose ε = 1 % or recalibrate on your own pairs.</li>
+    <li>Rate limits and metrics are per process.</li>
   </ul>
 </section>
 </main>
-<footer class="wrap"><p>VeraCache · Aaron Samuvel · MCA 2025-27 · Mentor: Dr. L. S. Swasthimathi · MIT licence</p></footer>
+<footer class="wrap"><p>VeraCache · open source · MIT licence · <a href="https://github.com/aaron-samuvel/veracache">source</a> ·
+  <a href="https://github.com/aaron-samuvel/veracache/blob/main/CHANGELOG.md">changelog</a></p></footer>
 <script type="module">
   import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
   mermaid.initialize({ startOnLoad: true, theme: "neutral" });

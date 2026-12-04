@@ -39,6 +39,7 @@ def send(c, prompt, headers, max_tokens):
         "reason": j["veracache"]["reason"],
         "matched": j["veracache"]["matched_prompt"],
         "server_ms": j["veracache"]["latency_ms"],
+        "verifier_score": j["veracache"].get("verifier_score"),
         "client_ms": wall,
         "prompt_tokens": u.get("prompt_tokens", 0),
         "completion_tokens": u.get("completion_tokens", 0),
@@ -56,6 +57,7 @@ def main():
     ap.add_argument("--limit", type=int, default=0, help="only the first N requests (laptop quick run)")
     ap.add_argument("--max-tokens", type=int, default=128)
     ap.add_argument("--skip-baseline", action="store_true")
+    ap.add_argument("--out", default="bench", help="output prefix in results/ (v0.1 used 'bench')")
     a = ap.parse_args()
     wl = pd.read_csv(DATA / "workload_stream.csv")
     test = wl[~((wl.family >= 0) & (wl.family % 2 == 0))].reset_index(drop=True)  # held-out families
@@ -80,11 +82,11 @@ def main():
                 print(phase, i, x["status"], round(x["client_ms"]), flush=True)
         print(phase, "wall s", round(time.perf_counter() - t0, 1))
     df = pd.DataFrame(rows)
-    df.to_csv(RESULTS / "bench_requests.csv", index=False)
+    df.to_csv(RESULTS / f"{a.out}_requests.csv", index=False)
     tok = {}
     for r in df[(df.prompt_tokens > 0) & ~df.status.str.startswith("HIT")].itertuples():
         tok.setdefault(r.prompt, (int(r.prompt_tokens), int(r.completion_tokens)))
-    if tok:
+    if tok and a.out == "bench":
         (RESULTS / "llm_tokens.json").write_text(json.dumps(tok, indent=1))
     metrics = c.get("/metrics").json()
 
@@ -126,7 +128,7 @@ def main():
         b, v = summary["phases"]["baseline_no_cache"], summary["phases"]["veracache"]
         summary["time_saved_pct"] = 100 * (1 - v["total_client_s"] / b["total_client_s"])
         summary["tokens_saved_pct"] = 100 * (1 - v["llm_tokens_used"] / max(b["llm_tokens_used"], 1))
-    save_json(summary, RESULTS / "bench_summary.json")
+    save_json(summary, RESULTS / f"{a.out}_summary.json")
     print(json.dumps({k: v for k, v in summary.items() if k != "proxy_metrics_after_run"}, indent=1, default=float))
 
     fig, ax = plt.subplots(figsize=(7, 4))
@@ -147,7 +149,9 @@ def main():
     ax.set_title(f"Measured latency, {health.get('llm_model')} on CPU, store={health.get('store')}", fontsize=10)
     ax.grid(axis="y", alpha=0.3)
     fig.tight_layout()
-    fig.savefig(RESULTS / "charts" / "latency_distribution.png", dpi=130)
+    fig.savefig(
+        RESULTS / "charts" / ("latency_distribution.png" if a.out == "bench" else f"latency_{a.out}.png"), dpi=130
+    )
     plt.close(fig)
 
 

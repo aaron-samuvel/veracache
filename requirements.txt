@@ -12,3 +12,7 @@ psycopg-pool==3.3.3
 pgvector==0.5.1
 # CPU embeddings via ONNX Runtime (no PyTorch). Not needed if EMBED_BACKEND=ollama.
 fastembed==0.9.1
+# v0.2 cross-encoder verifier (VERIFIER=cross-encoder). Also pulled in by fastembed; pinned explicitly.
+onnxruntime==1.32.0
+tokenizers==0.23.3
+huggingface-hub==1.33.0

@@ -1,0 +1,137 @@
+{
+  "health": {
+    "status": "ok",
+    "version": "0.2.0",
+    "store": "PgVectorStore",
+    "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "llama3.2:1b",
+    "verifier": "cross-encoder/quora-distilroberta-base#onnx/model_quint8_avx2.onnx",
+    "calibrated": true,
+    "auth": "none",
+    "rate_limit_rpm": 0.0,
+    "max_entries": 0,
+    "cache_entries": 104,
+    "upstream": "ok"
+  },
+  "budget": 0.02,
+  "requests_per_phase": 211,
+  "max_tokens": 128,
+  "proxy_metrics_after_run": {
+    "requests": 422,
+    "hits": 112,
+    "hit_exact": 69,
+    "hit_semantic": 43,
+    "misses": 83,
+    "bypass": 227,
+    "streamed": 0,
+    "hit_rate": 0.2654,
+    "guard_reasons": {
+      "client_bypass": 211,
+      "time_sensitive": 16,
+      "entity_mismatch": 8,
+      "verifier": 20,
+      "number_mismatch": 8,
+      "order_mismatch": 5,
+      "antonym_mismatch": 6
+    },
+    "latency_ms": {
+      "hit": {
+        "p50": 25.51,
+        "p95": 89.14,
+        "n": 112
+      },
+      "miss": {
+        "p50": 2227.72,
+        "p95": 3393.8,
+        "n": 83
+      },
+      "bypass": {
+        "p50": 2777.02,
+        "p95": 5628.61,
+        "n": 227
+      }
+    },
+    "tokens_saved": {
+      "prompt": 3752,
+      "completion": 11820
+    },
+    "est_cost_saved_usd": 0.007655,
+    "price_assumption_usd_per_mtok": {
+      "input": 0.15,
+      "output": 0.6
+    },
+    "cache_entries": 83,
+    "evictions": 0,
+    "rate_limited": 0,
+    "auth_failures": 0,
+    "imported": 0,
+    "invalidated": 0,
+    "upstream_errors": 0,
+    "requests_by_tenant": {
+      "default": 422
+    },
+    "uptime_s": 915.0,
+    "calibration": {
+      "0.01": 0.975,
+      "0.02": 0.915,
+      "0.05": 0.5
+    },
+    "verifier": "cross-encoder/quora-distilroberta-base#onnx/model_quint8_avx2.onnx"
+  },
+  "phases": {
+    "baseline_no_cache": {
+      "requests": 211,
+      "hit_rate": 0.0,
+      "exact_hits": 0,
+      "semantic_hits": 0,
+      "bypass": 211,
+      "false_hits": 0,
+      "wrong_per_request": 0.0,
+      "total_client_s": 674.4632054561371,
+      "latency_all_ms": {
+        "p50": 2815.6433510011993,
+        "p95": 5694.22015400778,
+        "mean": 3196.5080827305073
+      },
+      "latency_hit_ms": {
+        "p50": null,
+        "p95": null,
+        "n": 0
+      },
+      "latency_miss_ms": {
+        "p50": 2815.6433510011993,
+        "p95": 5694.22015400778,
+        "n": 211
+      },
+      "llm_tokens_used": 29382
+    },
+    "veracache": {
+      "requests": 211,
+      "hit_rate": 0.5308056872037915,
+      "exact_hits": 69,
+      "semantic_hits": 43,
+      "bypass": 16,
+      "false_hits": 1,
+      "wrong_per_request": 0.004739336492890996,
+      "total_client_s": 217.37616663699737,
+      "latency_all_ms": {
+        "p50": 90.7851789961569,
+        "p95": 3051.5388259955216,
+        "mean": 1030.2187992274758
+      },
+      "latency_hit_ms": {
+        "p50": 28.269879992876668,
+        "p95": 91.64099394765796,
+        "n": 112
+      },
+      "latency_miss_ms": {
+        "p50": 2262.089834010112,
+        "p95": 3648.1521611989583,
+        "n": 99
+      },
+      "llm_tokens_used": 13727
+    }
+  },
+  "time_saved_pct": 67.77049290776557,
+  "tokens_saved_pct": 53.28092029133483
+}

@@ -34,3 +34,18 @@ jobs:
         env:
           VERACACHE_TEST_PG: postgresql://veracache:veracache@localhost:5432/veracache
         run: pytest -q
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image (embedder + verifier baked in)
+        run: docker build -t veracache:ci .
+      - name: Smoke test (/live, /ready, /health reports verifier)
+        run: |
+          docker run -d --name vc -p 8000:8000 -e DATABASE_URL=memory:// -e HOST=0.0.0.0 \
+            -e UPSTREAM_BASE_URL=http://127.0.0.1:9/v1 veracache:ci
+          for i in $(seq 1 60); do curl -fs http://127.0.0.1:8000/ready && break; sleep 2; done
+          curl -fs http://127.0.0.1:8000/live
+          curl -s http://127.0.0.1:8000/health | tee /tmp/h.json
+          grep -q quora-distilroberta /tmp/h.json
+          docker stop -t 25 vc && docker logs vc | grep -q "VeraCache stopped"

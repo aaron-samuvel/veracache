@@ -1,0 +1,11 @@
+{
+  "floor": 0.7,
+  "model": "cross-encoder/quora-distilroberta-base#onnx/model_quint8_avx2.onnx",
+  "verifier_ms_top3_p50": 55.159028503112495,
+  "verifier_ms_top3_p95": 94.81714149442269,
+  "qqp_thresholds": {
+    "0.01": 0.975,
+    "0.02": 0.915,
+    "0.05": 0.5
+  }
+}

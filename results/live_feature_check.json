@@ -1,0 +1,212 @@
+{
+  "when": "2026-12-04 11:01 -0500",
+  "upstream": "http://127.0.0.1:11434/v1",
+  "model": "llama3.2:1b",
+  "passed": 39,
+  "total": 39,
+  "checks": [
+    {
+      "feature": "health: upstream ok, verifier loaded, auth on",
+      "ok": true,
+      "detail": "verifier=cross-encoder/quora-distilroberta-base#onnx/model_quint8_avx2.onnx calibrated=True"
+    },
+    {
+      "feature": "probes: /live and /ready",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "auth: request without key -> 401",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "auth: wrong key -> 401",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "cache: miss then exact hit",
+      "ok": true,
+      "detail": "miss 415.19 ms, hit 24.65 ms"
+    },
+    {
+      "feature": "verifier: paraphrase served as semantic hit",
+      "ok": true,
+      "detail": "similarity=0.9982 verifier=0.9906"
+    },
+    {
+      "feature": "guards: different entity is not served from cache",
+      "ok": true,
+      "detail": "reason=None"
+    },
+    {
+      "feature": "tenants: beta does not see alpha's entry",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "streaming: SSE miss streamed then cached and replayed",
+      "ok": true,
+      "detail": "56 chars"
+    },
+    {
+      "feature": "time-sensitive prompt bypasses cache",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "LRU cap: MAX_ENTRIES=4 enforced with evictions",
+      "ok": true,
+      "detail": "entries 4->4, evictions=3"
+    },
+    {
+      "feature": "admin: /admin/* needs token",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "admin: list entries per tenant",
+      "ok": true,
+      "detail": "3"
+    },
+    {
+      "feature": "CLI import (cache warming)",
+      "ok": true,
+      "detail": "{\n  \"imported\": 2,\n  \"skipped\": 0,\n  \"errors\": []\n}"
+    },
+    {
+      "feature": "warmed entry answers a paraphrase",
+      "ok": true,
+      "detail": "HIT_SEMANTIC"
+    },
+    {
+      "feature": "CLI ask",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "CLI stats",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "CLI export",
+      "ok": true,
+      "detail": "exported 4 entries to /tmp/vc_live_hmkoyuq0/export.jsonl"
+    },
+    {
+      "feature": "CLI clear by tenant+tag (invalidation)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "invalidated entry is gone",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "self-service tenant invalidation DELETE /v1/cache",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "Prometheus metrics",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "dashboard page served",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "dashboard data: recent requests (admin)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "CLI purge",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "error handling: invalid JSON -> 400",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "error handling: oversized body -> 413",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "bypass header skips the cache",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "per-request error budget header",
+      "ok": true,
+      "detail": "status=HIT_SEMANTIC threshold@1%=0.975 bypass status=BYPASS"
+    },
+    {
+      "feature": "CLI health",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "CLI entries",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "schema migrations applied (SQLite user_version)",
+      "ok": true,
+      "detail": "user_version=2"
+    },
+    {
+      "feature": "graceful shutdown on SIGTERM",
+      "ok": true,
+      "detail": "exit=-15"
+    },
+    {
+      "feature": "structured JSON logs",
+      "ok": true,
+      "detail": "29 lines"
+    },
+    {
+      "feature": "rate limit: burst 3 then 429 with Retry-After",
+      "ok": true,
+      "detail": "[200, 200, 200, 429]"
+    },
+    {
+      "feature": "rate limit is per tenant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "upstream down -> 502 upstream_error, health degraded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "config validation: bad ERROR_BUDGET refuses to start",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "CLI calibrate (custom pairs -> calibration file)",
+      "ok": true,
+      "detail": "feasible\": {\n    \"0.01\": false,\n    \"0.02\": false,\n    \"0.05\": true\n  },\n  \"written\": \"/tmp/vc_live_hmkoyuq0/cal.json\"\n}"
+    }
+  ],
+  "info": [
+    {
+      "note": "paraphrase 'Which city is the capital of France?' (not a pass/fail check)",
+      "status": "MISS",
+      "similarity": "0.9416",
+      "verifier_score": "0.7686"
+    }
+  ]
+}

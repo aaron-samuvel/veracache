@@ -1,0 +1,65 @@
+{
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2|verifier=cross-encoder/quora-distilroberta-base#onnx/model_quint8_avx2.onnx",
+  "confidence": 0.95,
+  "method": "clopper_pearson",
+  "target": "per_request",
+  "budgets": {
+    "0.01": {
+      "global": {
+        "threshold": 0.975,
+        "budget": 0.01,
+        "confidence": 0.95,
+        "method": "clopper_pearson",
+        "n_hits": 1820,
+        "n_false_hits": 78,
+        "empirical_error": 0.0078,
+        "upper_bound_error": 0.009408963080168291,
+        "hit_rate": 0.182,
+        "recall": 0.46966837422485846,
+        "feasible": true,
+        "n_pairs": 10000,
+        "target": "per_request"
+      },
+      "categories": {},
+      "source": "qqp (10000 pairs, guards + cosine floor 0.7, cross-encoder)"
+    },
+    "0.02": {
+      "global": {
+        "threshold": 0.915,
+        "budget": 0.02,
+        "confidence": 0.95,
+        "method": "clopper_pearson",
+        "n_hits": 2511,
+        "n_false_hits": 176,
+        "empirical_error": 0.0176,
+        "upper_bound_error": 0.01992024184005122,
+        "hit_rate": 0.2511,
+        "recall": 0.6295497438662713,
+        "feasible": true,
+        "n_pairs": 10000,
+        "target": "per_request"
+      },
+      "categories": {},
+      "source": "qqp (10000 pairs, guards + cosine floor 0.7, cross-encoder)"
+    },
+    "0.05": {
+      "global": {
+        "threshold": 0.5,
+        "budget": 0.05,
+        "confidence": 0.95,
+        "method": "clopper_pearson",
+        "n_hits": 2921,
+        "n_false_hits": 302,
+        "empirical_error": 0.0302,
+        "upper_bound_error": 0.03316842689431795,
+        "hit_rate": 0.2921,
+        "recall": 0.7061202480452953,
+        "feasible": true,
+        "n_pairs": 10000,
+        "target": "per_request"
+      },
+      "categories": {},
+      "source": "qqp (10000 pairs, guards + cosine floor 0.7, cross-encoder)"
+    }
+  }
+}

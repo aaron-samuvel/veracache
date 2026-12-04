@@ -110,14 +110,132 @@ next to generation. The live run matched the offline simulation exactly (46.9 % 
 Charts: `results/charts/latency_distribution.png`, `threshold_qqp.png`, `threshold_workload_stream.png`,
 `strategies_workload.png`, `threshold_paws.png`, `threshold_mrpc.png`, `threshold_workload_pairs.png`.
 
+## v0.2 cross-encoder verifier
+
+**What changed.** v0.1 accepted a semantic hit when the bi-encoder cosine similarity was ≥ τ(ε) and the guards passed. v0.2 retrieves the
+top-3 candidates above a cosine floor of 0.70 (fixed in advance, not tuned on the test workload). It applies the same guards, then
+scores each surviving (query, cached prompt) pair with the cross-encoder `cross-encoder/quora-distilroberta-base` (int8 ONNX,
+`onnx/model_quint8_avx2.onnx`, run with onnxruntime, no PyTorch). A hit is served when P(same) ≥ τ_v(ε). τ_v is calibrated on QQP with the
+same Clopper-Pearson fixed-sequence procedure (`results/calibration_verifier.json`: ε = 1 % → 0.975, 2 % → 0.915, 5 % → 0.50, the bottom of the grid).
+Script: `scripts/eval_verifier.py`. Related work and the design rationale are in [docs/research.md](docs/research.md).
+
+### Before vs after on the same held-out workload (211 requests, offline replay)
+
+| Version | Calibrated on | ε | τ | Hit rate | Wrong answers | Wrong / request | LLM calls |
+|---|---|---|---|---|---|---|---|
+| v0.1 cosine + guards | QQP | 1 % | 0.955 | 42.7 % | 0 | 0 % | 121 |
+| **v0.2 cosine floor + guards + cross-encoder** | QQP | 1 % | 0.975 | **48.3 %** | **0** | 0 % | 109 |
+| v0.1 cosine + guards | QQP | 2 % | 0.930 | 46.9 % | 0 | 0 % | 112 |
+| **v0.2** | QQP | 2 % | 0.915 | **53.6 %** | 1 | 0.47 % | 98 |
+| v0.1 cosine + guards | QQP | 5 % | 0.875 | 53.6 % | 0 | 0 % | 98 |
+| v0.2 | QQP | 5 % | 0.50 | 58.3 % | 2 | 0.95 % | 88 |
+| v0.2 | MRPC | 2 % | 0.98 | 47.4 % | 0 | 0 % | 111 |
+| v0.2 | PAWS | 2 % | 0.99 | 45.5 % | 0 | 0 % | 115 |
+
+The oracle ceiling (every same-intent repeat served, nothing else) is 75.4 % (159/211).
+
+- **Main result:** at ε = 1 %, v0.2 serves 48.3 % of requests from cache with 0 wrong answers. That is more than v0.1 managed at its 2 % default (46.9 %, 0 wrong),
+  and 5.7 points more than v0.1 at the same 1 % budget.
+- At ε = 2 % (the default), v0.2 reaches 53.6 % hits, but one answer is wrong: *"Steps to end my subscription plan"* was served the answer for
+  *"Steps to temporarily suspend my subscription plan"* (cosine 0.767, verifier 0.965). One wrong answer in 211 requests (0.47 %) is inside the 2 % budget, but it is
+  exactly the cancel-vs-suspend kind of mistake a semantic cache should avoid. Users who need zero tolerance should run ε = 1 %.
+- Thresholds calibrated on MRPC or PAWS are stricter (0.98–0.99). They give fewer hits but stay at 0 wrong.
+- No guard or rule was added after looking at this wrong hit, so the numbers above are not tuned to the test set.
+
+### Live end-to-end run (proxy v0.2 + pgvector + Ollama llama3.2:1b, ε = 2 %, same 211 requests, max_tokens 128)
+
+`scripts/bench_proxy.py --out bench_v02` → `results/bench_v02_summary.json`, `results/bench_v02_requests.csv`, `results/charts/latency_bench_v02.png`.
+
+| | No cache | v0.1 (cosine) | v0.2 (verifier) |
+|---|---|---|---|
+| Hit rate | 0 % | 46.9 % (79 exact + 20 semantic) | **53.1 %** (69 exact + 43 semantic) |
+| Wrong cached answers | – | 0 | 1 (the subscription case above) |
+| Median latency, hits | – | 17.6 ms (p95 39.6 ms) | 28.3 ms (p95 91.6 ms) |
+| Median latency, misses | 2.82 s | 2.91 s | 2.26 s |
+| Total time | 674 s | 319 s | 217 s (−67.8 % vs no cache) |
+| LLM tokens | 29,382 | 15,666 | 13,727 (−53.3 % vs no cache) |
+
+The no-cache column comes from the v0.2 run (the v0.1 run measured 612 s and 29,263 tokens). The live run served one semantic hit fewer than the offline replay (112 vs 113), and the wrong answer was the same.
+The cross-encoder adds about 10 ms to the median hit (top-3 pairs scored on CPU; the offline measurement in `eval_verifier.py` gave p50 55 ms and p95 95 ms per 3-pair call).
+Total time depends on how fast misses were on the shared VM during each run, so compare hit rate, wrong answers and tokens first.
+
+### Pair-level study (QQP / MRPC / PAWS, 50 random 50/50 calibrate/test splits, guards on)
+
+| Dataset | Score | ε | τ (mean) | Test hit rate | Test error | Splits over ε |
+|---|---|---|---|---|---|---|
+| QQP | cosine | 1 % | 0.954 | 7.1 % | 0.73 % | 2 % |
+| QQP | cross-encoder | 1 % | 0.978 | **17.4 %** | 0.70 % | 2 % |
+| QQP | cosine | 2 % | 0.929 | 11.7 % | 1.64 % | 4 % |
+| QQP | cross-encoder | 2 % | 0.921 | **24.8 %** | 1.67 % | **12 %** |
+| MRPC | cosine | 2 % | 0.907 | 13.5 % | 1.25 % | 12 % |
+| MRPC | cross-encoder | 2 % | 0.984 | 8.2 % | 1.14 % | 4 % |
+| PAWS | cosine | 2 % | 1.000 | 0.2 % | 0.05 % | 0 % |
+| PAWS | cross-encoder | 2 % | 0.989 | 2.0 % | 0.59 % | 6 % |
+
+*Hit rate* is the share of all pairs served, and *error* is wrong hits per pair (`results/verifier_pairs_summary.csv`).
+
+- On QQP, the cross-encoder roughly doubles the share of pairs that can be served at the same budget. Part of this is because the model was **fine-tuned on QQP**, so this is the most
+  favourable case. At ε = 2 %, 12 % of the splits exceeded the budget, above the nominal 5 % risk level. ε = 1 % stayed at 2 %. This is why the README recommends
+  ε = 1 % or recalibrating on your own pairs (`python -m veracache.cli calibrate pairs.csv --verifier cross-encoder`).
+- On PAWS (adversarial word swaps), the cross-encoder makes some pairs servable that cosine could not separate at all. On MRPC (news paraphrases), it is stricter than cosine.
+
+### Production features verified live
+
+`scripts/live_feature_check.py` starts real VeraCache processes (fastembed MiniLM, the ONNX cross-encoder, SQLite, Ollama llama3.2:1b upstream) and
+exercises every documented feature over HTTP and through the CLI. The output is in `results/live_feature_check.json`.
+
+| # | Feature exercised | Result | Detail |
+|---|---|---|---|
+| 1 | health: upstream ok, verifier loaded, auth on | PASS | verifier=cross-encoder/quora-distilroberta-base#onnx/model_quint8_a… |
+| 2 | probes: /live and /ready | PASS |  |
+| 3 | auth: request without key -> 401 | PASS |  |
+| 4 | auth: wrong key -> 401 | PASS |  |
+| 5 | cache: miss then exact hit | PASS | miss 415.19 ms, hit 24.65 ms |
+| 6 | verifier: paraphrase served as semantic hit | PASS | similarity=0.9982 verifier=0.9906 |
+| 7 | guards: different entity is not served from cache | PASS | reason=None |
+| 8 | tenants: beta does not see alpha's entry | PASS |  |
+| 9 | streaming: SSE miss streamed then cached and replayed | PASS | 56 chars |
+| 10 | time-sensitive prompt bypasses cache | PASS |  |
+| 11 | LRU cap: MAX_ENTRIES=4 enforced with evictions | PASS | entries 4->4, evictions=3 |
+| 12 | admin: /admin/* needs token | PASS |  |
+| 13 | admin: list entries per tenant | PASS | 3 |
+| 14 | CLI import (cache warming) | PASS | {   "imported": 2,   "skipped": 0,   "errors": [] } |
+| 15 | warmed entry answers a paraphrase | PASS | HIT_SEMANTIC |
+| 16 | CLI ask | PASS |  |
+| 17 | CLI stats | PASS |  |
+| 18 | CLI export | PASS | exported 4 entries to /tmp/vc_live_hmkoyuq0/export.jsonl |
+| 19 | CLI clear by tenant+tag (invalidation) | PASS |  |
+| 20 | invalidated entry is gone | PASS |  |
+| 21 | self-service tenant invalidation DELETE /v1/cache | PASS |  |
+| 22 | Prometheus metrics | PASS |  |
+| 23 | dashboard page served | PASS |  |
+| 24 | dashboard data: recent requests (admin) | PASS |  |
+| 25 | CLI purge | PASS |  |
+| 26 | error handling: invalid JSON -> 400 | PASS |  |
+| 27 | error handling: oversized body -> 413 | PASS |  |
+| 28 | bypass header skips the cache | PASS |  |
+| 29 | per-request error budget header | PASS | status=HIT_SEMANTIC threshold@1%=0.975 bypass status=BYPASS |
+| 30 | CLI health | PASS |  |
+| 31 | CLI entries | PASS |  |
+| 32 | schema migrations applied (SQLite user_version) | PASS | user_version=2 |
+| 33 | graceful shutdown on SIGTERM | PASS | exit=-15 |
+| 34 | structured JSON logs | PASS | 29 lines |
+| 35 | rate limit: burst 3 then 429 with Retry-After | PASS | [200, 200, 200, 429] |
+| 36 | rate limit is per tenant | PASS |  |
+| 37 | upstream down -> 502 upstream_error, health degraded | PASS |  |
+| 38 | config validation: bad ERROR_BUDGET refuses to start | PASS |  |
+| 39 | CLI calibrate (custom pairs -> calibration file) | PASS | feasible": {     "0.01": false,     "0.02": false,     "0.05": true… |
+
+**39/39 passed** on 2026-12-04 11:01 -0500 (UTC−5). Info only (not a check): the paraphrase *"Which city is the capital of France?"* had cosine 0.9416 but verifier score 0.7686, so it was a MISS. The verifier is conservative on some valid paraphrases.
+
 ## 6. Limitations
 
 1. The statistical guarantee assumes calibration data and live traffic come from the same distribution. Our own domain-shift result shows this assumption matters.
 2. The v2 guards were developed using the workload test errors, so the workload results for v2 are optimistic. PAWS is the independent check.
-3. The workload is synthetic, hand-written by the author and small (211 test requests). Correctness is judged from intent labels, not by grading LLM output.
+3. The workload is synthetic, hand-written by the maintainers and small (211 test requests). Correctness is judged from intent labels, not by grading LLM output.
 4. Only one embedding model (MiniLM-L6) and one LLM were measured. `nomic-embed-text` is supported but was **not** evaluated here.
 5. Latency was measured sequentially on one CPU VM. Concurrency and throughput were not studied, and laptop numbers will differ.
-6. Streaming responses are not cached.
+6. In v0.1, streaming responses were not cached. v0.2 adds SSE streaming with caching of completed streams (see below).
 
 ## 7. Substitutions and notes
 

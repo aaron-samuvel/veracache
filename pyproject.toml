@@ -1,11 +1,11 @@
 [project]
 name = "veracache"
-version = "0.1.0"
+version = "0.2.0"
 description = "VeraCache: an error-bounded semantic caching framework for local LLM APIs"
 readme = "README.md"
 requires-python = ">=3.12"
 license = { text = "MIT" }
-authors = [{ name = "Aaron Samuvel" }]
+authors = [{ name = "VeraCache contributors" }]
 
 [tool.setuptools]
 packages = ["veracache"]

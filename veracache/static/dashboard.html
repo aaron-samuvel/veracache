@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VeraCache dashboard</title>
+<style>
+body{font:14px/1.45 system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}
+header{background:#0f172a;color:#fff;padding:14px 22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header h1{font-size:18px;margin:0}header .s{opacity:.75;font-size:12px}
+main{padding:18px 22px;max-width:1200px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px}
+.card b{display:block;font-size:22px}.card span{color:#64748b;font-size:12px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;margin-top:8px}
+th,td{padding:6px 8px;border-bottom:1px solid #eef2f7;text-align:left;font-size:13px;vertical-align:top}
+th{background:#f1f5f9}.HIT_EXACT,.HIT_SEMANTIC{color:#047857;font-weight:600}.MISS{color:#b45309}.BYPASS{color:#64748b}
+h2{font-size:15px;margin:22px 0 4px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,button{font:inherit;padding:5px 9px;border:1px solid #cbd5e1;border-radius:6px;background:#fff}
+button{cursor:pointer}button.danger{border-color:#fca5a5;color:#b91c1c}#msg{color:#b91c1c}
+</style></head>
+<body>
+<header><h1>VeraCache</h1><span class="s" id="ver"></span><span class="s" id="upd"></span></header>
+<main>
+<div class="cards" id="cards"></div>
+<h2>Admin</h2>
+<div class="row">
+  <input id="tok" type="password" placeholder="admin token (if ADMIN_TOKEN is set)" size="32">
+  <input id="ftenant" placeholder="tenant filter"><input id="fcat" placeholder="category/tag filter">
+  <button id="refresh">Refresh</button>
+  <button id="inval" class="danger">Invalidate filtered</button>
+  <button id="purge">Purge expired / enforce cap</button>
+  <span id="msg"></span>
+</div>
+<h2>Recent requests</h2><table id="recent"></table>
+<h2>Newest cache entries</h2><table id="entries"></table>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+$("tok").value=localStorage.getItem("vc_admin_token")||"";
+const H=()=>{const t=$("tok").value;localStorage.setItem("vc_admin_token",t);return t?{"X-Admin-Token":t}:{}};
+const pct=x=>(100*x).toFixed(1)+" %", ms=x=>x==null?"–":(x>=1000?(x/1000).toFixed(2)+" s":x.toFixed(1)+" ms");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const q=()=>{const p=new URLSearchParams();if($("ftenant").value)p.set("tenant",$("ftenant").value);if($("fcat").value)p.set("category",$("fcat").value);return p};
+async function load(){
+  $("msg").textContent="";
+  const m=await (await fetch("metrics")).json(), h=await (await fetch("health")).json().catch(()=>({}));
+  $("ver").textContent=`v${h.version||"?"} · store ${h.store||"?"} · upstream ${h.upstream||"?"} · verifier ${h.verifier||"off"}`;
+  const L=m.latency_ms, c=(v,l)=>`<div class="card"><b>${v}</b><span>${l}</span></div>`;
+  $("cards").innerHTML=c(m.requests,"requests")+c(pct(m.hit_rate),"hit rate")+c(`${m.hit_exact} / ${m.hit_semantic}`,"exact / semantic hits")+
+    c(m.misses,"misses")+c(m.bypass,"bypassed")+c(ms(L.hit.p50),"hit latency p50")+c(ms(L.miss.p50),"miss latency p50")+
+    c((m.tokens_saved.prompt+m.tokens_saved.completion).toLocaleString(),"tokens saved")+
+    c("$"+m.est_cost_saved_usd.toFixed(4),"est. saved (assumed prices)")+c(m.cache_entries,"cache entries")+
+    c(m.evictions,"evictions")+c(m.rate_limited,"rate-limited (429)");
+  $("upd").textContent="updated "+new Date().toLocaleTimeString();
+  const r=await fetch("admin/recent",{headers:H()});
+  if(!r.ok){$("msg").textContent="admin endpoints: "+(await r.json()).error.message;return}
+  $("recent").innerHTML="<tr><th>time</th><th>status</th><th>latency</th><th>similarity</th><th>tenant</th><th>reason</th><th>prompt</th></tr>"+
+    (await r.json()).recent.map(x=>`<tr><td>${new Date(x.ts*1000).toLocaleTimeString()}</td><td class="${x.status}">${x.status}${x.stream?" (stream)":""}</td><td>${ms(x.latency_ms)}</td><td>${x.similarity??"–"}</td><td>${esc(x.tenant)}</td><td>${esc(x.reason)}</td><td>${esc(x.prompt)}</td></tr>`).join("");
+  const p=q();p.set("limit","30");
+  const e=await (await fetch("admin/entries?"+p,{headers:H()})).json();
+  $("entries").innerHTML="<tr><th>id</th><th>tenant</th><th>category</th><th>hits</th><th>prompt</th><th>answer</th></tr>"+
+    e.entries.map(x=>`<tr><td>${x.id}</td><td>${esc(x.tenant)}</td><td>${esc(x.category)}</td><td>${x.hits}</td><td>${esc(x.prompt)}</td><td>${esc(x.answer_preview)}</td></tr>`).join("");
+}
+$("refresh").onclick=load;
+$("inval").onclick=async()=>{const p=q();if(![...p.keys()].length&&!confirm("No filter set: clear the WHOLE cache?"))return;
+  const r=await fetch("admin/cache?"+p,{method:"DELETE",headers:H()});$("msg").textContent=JSON.stringify(await r.json());load()};
+$("purge").onclick=async()=>{const r=await fetch("admin/purge",{method:"POST",headers:H()});$("msg").textContent=JSON.stringify(await r.json());load()};
+load();setInterval(load,5000);
+</script>
+</body></html>

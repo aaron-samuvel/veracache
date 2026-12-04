@@ -1,17 +1,32 @@
 # VeraCache
 
-**An Error-Bounded Semantic Caching Framework for Local LLM APIs**
+**Error-bounded semantic caching for OpenAI-compatible LLM APIs**
 
 [![CI](https://github.com/aaron-samuvel/veracache/actions/workflows/ci.yml/badge.svg)](https://github.com/aaron-samuvel/veracache/actions/workflows/ci.yml)
-· Project site: https://aaron-samuvel.github.io/veracache/
+· Project site: https://aaron-samuvel.github.io/veracache/ · [Changelog](CHANGELOG.md) · [Architecture](docs/architecture.md) · [Research notes](docs/research.md)
 
-VeraCache is a drop-in, **OpenAI-compatible proxy** (`POST /v1/chat/completions`) in front of a local LLM (Ollama).
-It reuses answers for prompts that mean the same thing, and it picks the similarity threshold **statistically**:
-you choose an error budget ε (for example 2 % wrong cached answers), and the calibrator picks the lowest threshold whose
-95 % Clopper-Pearson upper bound on the error stays ≤ ε. Lexical safety guards veto risky hits
-(numbers, entities, negation, antonyms, entity order), and time-sensitive prompts are never cached.
+VeraCache is a drop-in, **OpenAI-compatible proxy** (`POST /v1/chat/completions`) that sits in front of a local LLM (Ollama) or any
+OpenAI-compatible server. It reuses answers for prompts that mean the same thing. Instead of guessing a similarity threshold, it picks one
+**statistically**: you choose an error budget ε (for example 2 % wrong cached answers), and the calibrator picks the most permissive
+threshold whose 95 % Clopper-Pearson upper bound on the wrong-hit rate stays ≤ ε. Lexical safety guards veto risky hits
+(numbers, entities, negation, antonyms, entity order), and time-sensitive prompts are never cached. Since v0.2, a small
+**cross-encoder verifier** re-scores the retrieved candidates, which serves more hits at the same error budget.
 
-*MCA Sem III research project (MCARP31), SIES College of Management Studies. Author: Aaron Samuvel. Mentor: Dr. L. S. Swasthimathi.*
+## Features
+
+| Area | What you get |
+|---|---|
+| Caching | Exact layer (sha256), then vector retrieval (pgvector HNSW / SQLite / memory), then guards, then optional cross-encoder verifier, all under a calibrated threshold |
+| Error budget | `ERROR_BUDGET` default, per-request `X-VeraCache-Error-Budget`, per-category thresholds, `veracache calibrate` for your own labelled pairs |
+| Streaming | `stream: true` SSE. A miss is streamed through and cached only after a complete `[DONE]`. A hit is replayed as chunks |
+| Multi-tenancy | `API_KEYS=key:tenant`. Each tenant has an isolated namespace (model + system prompt + history are also part of the key) |
+| Rate limiting | Per-tenant token bucket (`RATE_LIMIT_RPM`, `RATE_LIMIT_BURST`), `429` + `Retry-After` |
+| Invalidation | By tenant and/or tag (`X-VeraCache-Tag`): `DELETE /admin/cache`, self-service `DELETE /v1/cache`, TTL + `POST /admin/purge` |
+| Warming | `POST /admin/import` (JSONL / JSON array), `GET /admin/export` (NDJSON) |
+| Size cap | `MAX_ENTRIES` LRU eviction (expired entries first) |
+| Observability | JSON logs, `/metrics` (JSON), `/metrics/prometheus` (counters + latency histogram), `/dashboard`, admin `/admin/recent` |
+| Operations | `/live`, `/ready`, `/health` probes. Config validation (refuses to start on bad settings), graceful shutdown, numbered schema migrations, body-size limit, fail-open on cache errors, Dockerfile |
+| Tooling | Python client `VeraCacheClient`, CLI `python -m veracache.cli` (stats, health, ask, entries, clear, import, export, purge, calibrate) |
 
 ## Why
 
@@ -31,21 +46,32 @@ flowchart LR
   X -- hit --> R[Cached answer<br/>+ X-VeraCache headers]
   X -- miss --> E[Embed prompt<br/>all-MiniLM-L6-v2 ONNX / nomic-embed-text]
   E --> V[(pgvector HNSW cosine<br/>or SQLite + numpy)]
-  V --> T{"sim ≥ τ(ε) and guards pass?"}
-  T -- yes --> R
-  T -- no --> L[Ollama LLM<br/>llama3.2:1b]
+  V --> T{"guards pass?<br/>v0.1: sim ≥ τ(ε)<br/>v0.2: sim ≥ 0.70 floor"}
+  T -- "v0.1 yes" --> R
+  T -- "v0.2" --> CE{"cross-encoder<br/>P(same) ≥ τ(ε)?"}
+  CE -- yes --> R
+  CE -- no --> L
+  T -- no --> L[Upstream LLM<br/>Ollama llama3.2:1b]
   L --> S[Store answer, tokens, TTL] --> V
   K[Calibrator<br/>Clopper-Pearson UCB +<br/>fixed-sequence test] -. "τ per budget ε" .-> T
+  K -. "τ per budget ε" .-> CE
 ```
+
+The full system design (request flow, sequence diagram, data model, failure modes, security, scaling) is in
+[docs/architecture.md](docs/architecture.md).
 
 | Component | File | Notes |
 |---|---|---|
-| Proxy API | `veracache/app.py` | OpenAI-compatible, `/health`, `/metrics`, `DELETE /admin/cache`, JSON logs, fail-open on cache errors |
+| Proxy API | `veracache/app.py` | OpenAI-compatible (incl. SSE), auth, rate limit, probes, metrics, dashboard, admin API, JSON logs, fail-open on cache errors |
 | Cache logic | `veracache/cache.py` | exact layer, then top-k vector search, threshold, guards. Scope = model + system prompt + history |
 | Calibration | `veracache/calibration.py` | Clopper-Pearson / Wilson bounds, fixed-sequence threshold search, per-budget and per-category tables |
 | Guards | `veracache/guards.py` | number / entity / negation (v1). Antonym / entity-order (v2). Time-sensitive bypass |
 | Stores | `veracache/store.py` | `postgresql://` uses pgvector HNSW, `sqlite:///file.db` is the zero-setup fallback, `memory://` |
 | Embeddings | `veracache/embeddings.py` | `fastembed` (ONNX, no PyTorch) or `ollama` (`nomic-embed-text`) |
+| Verifier | `veracache/verifier.py` | cross-encoder `quora-distilroberta-base`, int8 ONNX through onnxruntime + tokenizers (no PyTorch) |
+| Metrics / limits | `veracache/metrics.py`, `veracache/ratelimit.py` | Prometheus exposition, latency histogram, per-tenant token bucket |
+| Client / CLI | `veracache/client.py`, `veracache/cli.py` | typed HTTP client and command-line tool |
+| Dashboard | `veracache/static/dashboard.html` | single static page with no build step, polling `/metrics` and the admin API |
 
 ## Quick start: Windows 11 laptop (8 GB RAM)
 
@@ -65,7 +91,8 @@ flowchart LR
      The proxy ignores a calibration file made for another model and uses `DEFAULT_THRESHOLD` instead.
 4. `powershell -ExecutionPolicy Bypass -File scripts\run.ps1`, then open http://127.0.0.1:8000/docs
 
-RAM use is small. The llama3.2:1b model file is 1.3 GB, and the proxy process, including the MiniLM embedder, used 313 MB RSS (measured on Linux). `qwen2.5:1.5b` or `llama3.2:3b` also work (`LLM_MODEL=`).
+RAM use is small. The llama3.2:1b model file is 1.3 GB. The proxy process, including the MiniLM embedder, used 313 MB RSS in v0.1,
+and about 420 MB with the v0.2 verifier loaded (both measured on Linux). Set `VERIFIER=` (empty) to turn the verifier off on very tight machines. On first start with the verifier on, the int8 ONNX model (~80 MB) is downloaded from Hugging Face and cached. `qwen2.5:1.5b` or `llama3.2:3b` also work (`LLM_MODEL=`).
 
 ## Quick start: Linux (Debian/Ubuntu)
 
@@ -100,10 +127,60 @@ print(r.model_extra["veracache"])   # {'status': 'HIT_SEMANTIC', 'similarity': 0
 | `X-VeraCache-Error-Budget: 0.01` | use the threshold calibrated for this budget (default `ERROR_BUDGET`) |
 | `X-VeraCache-Category: support` | use the per-category threshold if one was calibrated |
 | `X-VeraCache-Threshold: 0.9` | force a threshold (experiments) |
+| `X-VeraCache-Tag: billing` | tag the stored entry so it can be invalidated by tag (alias of category) |
+| `Authorization: Bearer <key>` | required when `API_KEYS` is set. The key selects the tenant |
+| `X-VeraCache-Tenant: team-a` | tenant name when `API_KEYS` is not set (trusted networks only) |
 
 Response headers: `X-VeraCache` (`HIT_EXACT` / `HIT_SEMANTIC` / `MISS` / `BYPASS`), `X-VeraCache-Similarity`, `X-VeraCache-Threshold`,
-`X-VeraCache-Latency-Ms` and `X-VeraCache-Reason`. The same information appears in the body under `veracache`.
+`X-VeraCache-Latency-Ms`, `X-VeraCache-Reason`, `X-VeraCache-Tenant` and `X-VeraCache-Verifier-Score`. The same information appears in the body
+under `veracache` (for streams, it is in the final chunk).
 `GET /metrics` returns hit rate, p50/p95 latencies, guard reasons, tokens saved and the estimated cost saved, which uses the configurable example price.
+
+**Streaming**
+
+```python
+for chunk in client.chat.completions.create(model="llama3.2:1b", stream=True,
+                                            messages=[{"role": "user", "content": "Explain DNS in one line."}]):
+    print(chunk.choices[0].delta.content or "", end="")
+```
+
+**Python client and CLI**
+
+```python
+from veracache.client import VeraCacheClient
+vc = VeraCacheClient("http://127.0.0.1:8000", api_key="team-a-key", admin_token="...")
+r = vc.chat("What is a primary key?", tag="docs")
+print(r.cache_status, r.similarity, r.text)
+vc.import_file("faq.jsonl")        # warm the cache: one {"prompt": ..., "response": ..., "tenant"?, "tag"?, "ttl"?} per line
+vc.clear(tenant="team-a", tag="billing")
+```
+
+```bash
+python -m veracache.cli stats                       # JSON metrics
+python -m veracache.cli ask "What is DNS?" --stream
+python -m veracache.cli import faq.jsonl            # cache warming
+python -m veracache.cli export backup.jsonl
+python -m veracache.cli clear --tenant team-a --category billing
+python -m veracache.cli calibrate my_pairs.csv --out results/calibration.json [--verifier cross-encoder]
+```
+The CLI reads `VERACACHE_URL`, `VERACACHE_API_KEY` and `VERACACHE_ADMIN_TOKEN`.
+
+**Endpoints**
+
+| Method + path | Auth | Purpose |
+|---|---|---|
+| `POST /v1/chat/completions` | API key (if set) | cached chat completions, JSON or SSE |
+| `GET /v1/models` | – | pass-through to upstream |
+| `DELETE /v1/cache` | API key | clear the caller's own tenant (optionally `?category=`) |
+| `GET /live`, `/ready`, `/health` | – | liveness, readiness (503 while starting or draining), deep health |
+| `GET /metrics`, `/metrics/prometheus` | – | JSON metrics, Prometheus exposition |
+| `GET /dashboard` | – (admin data needs a token) | live dashboard |
+| `GET /admin/entries`, `/admin/recent` | admin | browse entries, recent requests |
+| `DELETE /admin/cache?tenant=&category=` | admin | invalidate |
+| `POST /admin/purge` | admin | delete expired entries |
+| `POST /admin/import`, `GET /admin/export` | admin | warm or back up the cache |
+
+Admin endpoints need `X-Admin-Token: $ADMIN_TOKEN`. If no token is configured, they only accept requests from localhost.
 
 ## Reproducing the experiments
 
@@ -111,14 +188,33 @@ Response headers: `X-VeraCache` (`HIT_EXACT` / `HIT_SEMANTIC` / `MISS` / `BYPASS
 python scripts/prepare_data.py       # QQP / PAWS / MRPC from Hugging Face + synthetic workload   (~10 s)
 python scripts/eval_pairs.py         # sweeps, 50-split calibration study, writes results/calibration.json (~1.5 min first run)
 python scripts/simulate_workload.py  # strategies on held-out workload                              (~5 s)
+python scripts/eval_verifier.py      # v0.2 cross-encoder: pair study, workload v0.1 vs v0.2, latency  (~25 min CPU, cached after)
+python scripts/live_feature_check.py # starts real instances and exercises every feature end to end
 python scripts/bench_proxy.py        # live proxy + Ollama end-to-end (needs run.sh). ~16 min on 8-core CPU
 python scripts/bench_proxy.py --limit 60 --max-tokens 64   # quick laptop run
+python scripts/bench_proxy.py --out bench_v02              # write results/bench_v02_* (used for the v0.2 live run)
 python scripts/build_site_data.py    # copies results into site/ for GitHub Pages
 ```
 
 ## Results (measured on an 8-core CPU VM, no GPU, all-MiniLM-L6-v2, llama3.2:1b)
 
 The full write-up is in [RESULTS.md](RESULTS.md). All numbers come from the files in `results/`.
+
+### v0.1 → v0.2 (same held-out 211-request workload, thresholds calibrated on QQP)
+
+| Version | ε | Hit rate | Wrong answers | LLM calls |
+|---|---|---|---|---|
+| v0.1 cosine + guards | 1 % | 42.7 % | 0 | 121 |
+| v0.1 cosine + guards | 2 % | 46.9 % | 0 | 112 |
+| **v0.2 + cross-encoder verifier** | **1 %** | **48.3 %** | **0** | 109 |
+| v0.2 + cross-encoder verifier | 2 % | 53.6 % | 1 (0.47 %) | 98 |
+
+**Live v0.2 run through the proxy** (pgvector, Ollama llama3.2:1b, ε = 2 %): 53.1 % hits (69 exact + 43 semantic), 1 wrong answer
+(*"end"* vs *"temporarily suspend"* a subscription), median hit 28.3 ms, total time −67.8 % and LLM tokens −53.3 % compared with no cache.
+The verifier was fine-tuned on Quora pairs, so its QQP calibration is optimistic. Use ε = 1 % when wrong answers are costly. Details are in
+[RESULTS.md](RESULTS.md#v02-cross-encoder-verifier).
+
+### v0.1 baseline
 
 **Held-out LLM-style workload (211 requests, 18 intent families not used for calibration):**
 
@@ -153,30 +249,47 @@ Charts are in `results/charts/`: `threshold_qqp.png`, `threshold_workload_stream
 
 ## Configuration (`.env`)
 
-See [.env.example](.env.example). Key settings: `DATABASE_URL`, `UPSTREAM_BASE_URL` (any OpenAI-compatible server, such as Ollama `/v1`,
-LiteLLM or vLLM), `LLM_MODEL`, `EMBED_BACKEND`, `EMBED_MODEL`, `CALIBRATION_FILE`, `ERROR_BUDGET`, `CACHE_TTL_SECONDS`,
-`ENABLE_GUARDS`, `LOG_FORMAT=json`, `ADMIN_TOKEN` and `PRICE_*_PER_MTOK` (an assumption, used only for the cost estimate).
+See [.env.example](.env.example). Every setting is validated at startup, and the process exits with a clear message if a value is invalid.
+
+| Setting | Default | Meaning |
+|---|---|---|
+| `DATABASE_URL` | local `postgresql://` (see `.env.example`) | `postgresql://…` (pgvector), `sqlite:///file.db` or `memory://` |
+| `UPSTREAM_BASE_URL`, `LLM_MODEL` | Ollama `/v1`, `llama3.2:1b` | any OpenAI-compatible server (Ollama, vLLM, LiteLLM, Routelligence) |
+| `EMBED_BACKEND`, `EMBED_MODEL` | `fastembed`, MiniLM-L6-v2 | or `ollama` + `nomic-embed-text` (recalibrate afterwards) |
+| `ERROR_BUDGET`, `CALIBRATION_FILE` | `0.02`, `results/calibration.json` | default budget, cosine calibration |
+| `VERIFIER`, `VERIFIER_CALIBRATION_FILE`, `VERIFIER_MIN_SIMILARITY` | off in code, `cross-encoder` in `.env.example` and Docker; `results/calibration_verifier.json`; `0.70` | v0.2 verifier. Empty means off |
+| `API_KEYS`, `ADMIN_TOKEN` | empty | `key:tenant,key2:tenant2` (keys ≥ 8 chars), admin token |
+| `RATE_LIMIT_RPM`, `RATE_LIMIT_BURST` | `0` (off), `0` (= rpm) | per-tenant token bucket |
+| `MAX_ENTRIES`, `CACHE_TTL_SECONDS` | `0` (unbounded), `86400` (1 day) | LRU cap, entry TTL |
+| `MAX_BODY_BYTES` | `1000000` | larger requests get 413 |
+| `LOG_FORMAT`, `LOG_LEVEL` | `json`, `INFO` | structured logs |
+| `PRICE_*_PER_MTOK` | example values | **assumption**, used only for the cost-saved estimate |
 
 ## Tests and CI
 
-`pytest -q` runs 34 tests: calibration maths, guards, stores (memory, SQLite and pgvector when `VERACACHE_TEST_PG` is set),
-proxy integration with a fake LLM, and end-to-end tests against a running proxy, which are skipped when none is running.
-GitHub Actions runs ruff and pytest on Python 3.12 and 3.13 with a pgvector service container.
+`pytest -q` collects 51 tests: 48 run anywhere, 1 needs `VERACACHE_TEST_PG` (a PostgreSQL+pgvector URL) and 2 need a running proxy. They cover calibration maths, guards,
+stores and migrations (memory, SQLite including an in-place v0.1 upgrade, pgvector), the proxy with a fake upstream (streaming, tenants,
+auth, rate limits, LRU, import/export, invalidation, Prometheus, probes, config validation, verifier path), and the client and CLI.
+End-to-end tests run against a live proxy and are skipped when none is running. GitHub Actions runs ruff and pytest on Python 3.12 and 3.13
+with a pgvector service container, and builds the Docker image.
+
+`scripts/live_feature_check.py` starts real VeraCache processes (real embedder, verifier, SQLite and Ollama) and exercises every documented
+feature. The latest run is in [`results/live_feature_check.json`](results/live_feature_check.json) and summarised in [RESULTS.md](RESULTS.md#v02-cross-encoder-verifier).
 
 ## Limitations
 
-- The guarantee assumes live traffic resembles the calibration data. Under domain shift (QQP to the workload) the error stayed within the budget only with the v2 guards.
+- The guarantee assumes live traffic resembles the calibration data. Under domain shift (QQP to the workload), the v0.1 error stayed within the budget only with the v2 guards.
 - The v2 guards were designed after error analysis of the workload, so their gains there are optimistic. PAWS gives an independent check.
+- The verifier (`quora-distilroberta-base`) was fine-tuned on Quora Question Pairs, the same family used for calibration. Its QQP-calibrated
+  thresholds are therefore probably optimistic: in the pair study, the ε = 2 % threshold exceeded the budget on 12 % of splits, above the nominal 5 %.
+  ε = 1 % stayed at the nominal rate (2 %). For strict deployments, use ε = 1 % or recalibrate on your own pairs (`veracache calibrate --verifier cross-encoder`).
 - The workload is synthetic and small. Correctness is judged by intent labels, not by grading the answers.
-- Streaming (`stream=true`) is not supported yet.
+- Rate limits and the in-memory metrics are per process. Run one process per tenant set, or put a shared limiter in front, when you scale out.
 
-## Roadmap: Routelligence (cascade routing) on the same proxy
+## Related project: Routelligence
 
-Routelligence would sit on the miss path. After a cache miss, send the prompt to the cheapest model (for example `qwen2.5:0.5b`),
-score the answer's confidence (token log-probs from Ollama, self-consistency, or a small verifier), and escalate to `llama3.2:3b`
-only when the score is below a threshold. That threshold can be calibrated with the **same** `calibration.py` code:
-pick the lowest escalation rate whose upper bound on the "wrong cheap answer" rate is ≤ ε.
-Cache hits, cheap answers and escalations would all report through the same headers and `/metrics`.
+[Routelligence](https://github.com/aaron-samuvel/routelligence) is a calibrated cascade router (small model first, escalate when confidence is low).
+It exposes the same OpenAI-compatible API, so it can sit behind VeraCache: `UPSTREAM_BASE_URL=http://127.0.0.1:8100/v1`, `LLM_MODEL=auto`.
 
 ## Licence
 
