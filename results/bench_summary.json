@@ -1,0 +1,118 @@
+{
+  "health": {
+    "status": "ok",
+    "version": "0.1.0",
+    "store": "PgVectorStore",
+    "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "llama3.2:1b",
+    "calibrated": true,
+    "cache_entries": 2,
+    "upstream": "ok"
+  },
+  "budget": 0.02,
+  "requests_per_phase": 211,
+  "max_tokens": 128,
+  "proxy_metrics_after_run": {
+    "requests": 422,
+    "hits": 99,
+    "hit_exact": 79,
+    "hit_semantic": 20,
+    "misses": 96,
+    "bypass": 227,
+    "hit_rate": 0.2346,
+    "guard_reasons": {
+      "client_bypass": 211,
+      "time_sensitive": 16,
+      "order_mismatch": 4,
+      "antonym_mismatch": 1
+    },
+    "latency_ms": {
+      "hit": {
+        "p50": 15.81,
+        "p95": 38.1,
+        "n": 99
+      },
+      "miss": {
+        "p50": 2768.62,
+        "p95": 4126.61,
+        "n": 96
+      },
+      "bypass": {
+        "p50": 2972.76,
+        "p95": 4709.84,
+        "n": 227
+      }
+    },
+    "tokens_saved": {
+      "prompt": 3259,
+      "completion": 10251
+    },
+    "est_cost_saved_usd": 0.006639,
+    "price_assumption_usd_per_mtok": {
+      "input": 0.15,
+      "output": 0.6
+    },
+    "cache_entries": 96,
+    "calibration": {
+      "0.01": 0.955,
+      "0.02": 0.93,
+      "0.05": 0.875
+    }
+  },
+  "phases": {
+    "baseline_no_cache": {
+      "requests": 211,
+      "hit_rate": 0.0,
+      "exact_hits": 0,
+      "semantic_hits": 0,
+      "bypass": 211,
+      "false_hits": 0,
+      "wrong_per_request": 0.0,
+      "total_client_s": 611.7302113499609,
+      "latency_all_ms": {
+        "p50": 2803.404677993967,
+        "p95": 4732.486632499786,
+        "mean": 2899.195314454791
+      },
+      "latency_hit_ms": {
+        "p50": null,
+        "p95": null,
+        "n": 0
+      },
+      "latency_miss_ms": {
+        "p50": 2803.404677993967,
+        "p95": 4732.486632499786,
+        "n": 211
+      },
+      "llm_tokens_used": 29263
+    },
+    "veracache": {
+      "requests": 211,
+      "hit_rate": 0.46919431279620855,
+      "exact_hits": 79,
+      "semantic_hits": 20,
+      "bypass": 16,
+      "false_hits": 0,
+      "wrong_per_request": 0.0,
+      "total_client_s": 318.98915028202464,
+      "latency_all_ms": {
+        "p50": 704.2286510113627,
+        "p95": 4035.0856619988917,
+        "mean": 1511.7969207678893
+      },
+      "latency_hit_ms": {
+        "p50": 17.616097000427544,
+        "p95": 39.562497202132356,
+        "n": 99
+      },
+      "latency_miss_ms": {
+        "p50": 2908.824309495685,
+        "p95": 4126.33625790404,
+        "n": 112
+      },
+      "llm_tokens_used": 15666
+    }
+  },
+  "time_saved_pct": 47.85460250882784,
+  "tokens_saved_pct": 46.46481905477907
+}

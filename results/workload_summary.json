@@ -1,0 +1,42 @@
+{
+  "calibration_stream_samples": 114,
+  "test_requests": 211,
+  "calibration_requests": 222,
+  "price_assumption_usd_per_mtok": {
+    "input": 0.15,
+    "output": 0.6
+  },
+  "tokens_source": "results/llm_tokens.json (measured)",
+  "workload_calibration": {
+    "0.01": {
+      "global": 1.0,
+      "categories": {
+        "howto": 1.0,
+        "knowledge": 1.0,
+        "math": 1.0,
+        "programming": 1.0,
+        "support": 1.0
+      }
+    },
+    "0.02": {
+      "global": 1.0,
+      "categories": {
+        "howto": 1.0,
+        "knowledge": 1.0,
+        "math": 1.0,
+        "programming": 1.0,
+        "support": 1.0
+      }
+    },
+    "0.05": {
+      "global": 0.865,
+      "categories": {
+        "howto": 1.0,
+        "knowledge": 1.0,
+        "math": 1.0,
+        "programming": 1.0,
+        "support": 1.0
+      }
+    }
+  }
+}

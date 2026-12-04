@@ -1,0 +1,927 @@
+text_a,text_b,label,category,family_a,family_b
+How do I reverse a string in Python?,What's the easiest way to reverse a string using Python?,1,programming,0,0
+How do I reverse a string in Python?,Python: how can I reverse a str?,1,programming,0,0
+How do I reverse a string in Python?,Reverse a string in Python - how?,1,programming,0,0
+What's the easiest way to reverse a string using Python?,Python: how can I reverse a str?,1,programming,0,0
+What's the easiest way to reverse a string using Python?,Reverse a string in Python - how?,1,programming,0,0
+Python: how can I reverse a str?,Reverse a string in Python - how?,1,programming,0,0
+How do I reverse a string in Java?,What's the easiest way to reverse a string using Java?,1,programming,0,0
+How do I reverse a string in Java?,Java: how can I reverse a String?,1,programming,0,0
+How do I reverse a string in Java?,Reverse a string in Java - how?,1,programming,0,0
+What's the easiest way to reverse a string using Java?,Java: how can I reverse a String?,1,programming,0,0
+What's the easiest way to reverse a string using Java?,Reverse a string in Java - how?,1,programming,0,0
+Java: how can I reverse a String?,Reverse a string in Java - how?,1,programming,0,0
+How do I sort a list in ascending order in Python?,Python sort list ascending,1,programming,1,1
+How do I sort a list in ascending order in Python?,What is the way to sort a Python list from smallest to largest?,1,programming,1,1
+Python sort list ascending,What is the way to sort a Python list from smallest to largest?,1,programming,1,1
+How do I sort a list in descending order in Python?,Python sort list descending,1,programming,1,1
+How do I sort a list in descending order in Python?,What is the way to sort a Python list from largest to smallest?,1,programming,1,1
+Python sort list descending,What is the way to sort a Python list from largest to smallest?,1,programming,1,1
+What is the difference between a list and a tuple in Python?,Explain list vs tuple in Python,1,programming,2,2
+What is the difference between a list and a tuple in Python?,How are Python lists different from tuples?,1,programming,2,2
+Explain list vs tuple in Python,How are Python lists different from tuples?,1,programming,2,2
+What is the difference between a list and a set in Python?,Explain list vs set in Python,1,programming,2,2
+What is the difference between a list and a set in Python?,How are Python lists different from sets?,1,programming,2,2
+Explain list vs set in Python,How are Python lists different from sets?,1,programming,2,2
+How do I read a CSV file with pandas?,Load a CSV into a pandas DataFrame,1,programming,3,3
+How do I read a CSV file with pandas?,What's the pandas function to open a csv file?,1,programming,3,3
+How do I read a CSV file with pandas?,How to import CSV data using pandas?,1,programming,3,3
+Load a CSV into a pandas DataFrame,What's the pandas function to open a csv file?,1,programming,3,3
+Load a CSV into a pandas DataFrame,How to import CSV data using pandas?,1,programming,3,3
+What's the pandas function to open a csv file?,How to import CSV data using pandas?,1,programming,3,3
+How do I write a DataFrame to a CSV file with pandas?,Save a pandas DataFrame as CSV,1,programming,3,3
+How do I write a DataFrame to a CSV file with pandas?,What's the pandas function to export a DataFrame to csv?,1,programming,3,3
+Save a pandas DataFrame as CSV,What's the pandas function to export a DataFrame to csv?,1,programming,3,3
+How do I create a virtual environment in Python?,How to make a Python venv?,1,programming,4,4
+How do I create a virtual environment in Python?,Steps to set up a Python virtual environment,1,programming,4,4
+How do I create a virtual environment in Python?,Create venv python,1,programming,4,4
+How to make a Python venv?,Steps to set up a Python virtual environment,1,programming,4,4
+How to make a Python venv?,Create venv python,1,programming,4,4
+Steps to set up a Python virtual environment,Create venv python,1,programming,4,4
+How do I delete a virtual environment in Python?,How to remove a Python venv?,1,programming,4,4
+How do I delete a virtual environment in Python?,Steps to get rid of a Python virtual environment,1,programming,4,4
+How to remove a Python venv?,Steps to get rid of a Python virtual environment,1,programming,4,4
+What does HTTP status code 404 mean?,Meaning of HTTP 404,1,programming,5,5
+What does HTTP status code 404 mean?,What is a 404 error?,1,programming,5,5
+Meaning of HTTP 404,What is a 404 error?,1,programming,5,5
+What does HTTP status code 500 mean?,Meaning of HTTP 500,1,programming,5,5
+What does HTTP status code 500 mean?,What is a 500 error?,1,programming,5,5
+Meaning of HTTP 500,What is a 500 error?,1,programming,5,5
+How do I undo the last git commit but keep my changes?,Git: revert last commit and keep the changes in my working tree,1,programming,6,6
+How do I undo the last git commit but keep my changes?,How can I uncommit the most recent commit without losing changes?,1,programming,6,6
+Git: revert last commit and keep the changes in my working tree,How can I uncommit the most recent commit without losing changes?,1,programming,6,6
+How do I undo the last git commit and discard my changes?,Git: remove last commit and throw away the changes,1,programming,6,6
+How do I undo the last git commit and discard my changes?,How can I delete the most recent commit including its changes?,1,programming,6,6
+Git: remove last commit and throw away the changes,How can I delete the most recent commit including its changes?,1,programming,6,6
+How do I center a div horizontally with CSS?,CSS center a div horizontally,1,programming,7,7
+How do I center a div horizontally with CSS?,What's the best way to horizontally center a div in CSS?,1,programming,7,7
+CSS center a div horizontally,What's the best way to horizontally center a div in CSS?,1,programming,7,7
+How do I center a div vertically with CSS?,CSS center a div vertically,1,programming,7,7
+How do I center a div vertically with CSS?,What's the best way to vertically center a div in CSS?,1,programming,7,7
+CSS center a div vertically,What's the best way to vertically center a div in CSS?,1,programming,7,7
+What is a primary key in SQL?,Explain primary key in a SQL database,1,programming,8,8
+What is a primary key in SQL?,Define primary key (SQL),1,programming,8,8
+Explain primary key in a SQL database,Define primary key (SQL),1,programming,8,8
+What is a foreign key in SQL?,Explain foreign key in a SQL database,1,programming,8,8
+What is a foreign key in SQL?,Define foreign key (SQL),1,programming,8,8
+Explain foreign key in a SQL database,Define foreign key (SQL),1,programming,8,8
+How do I install Docker on Ubuntu?,Install Docker Ubuntu steps,1,programming,9,9
+How do I install Docker on Ubuntu?,What are the steps to set up Docker on an Ubuntu machine?,1,programming,9,9
+Install Docker Ubuntu steps,What are the steps to set up Docker on an Ubuntu machine?,1,programming,9,9
+How do I install Docker on Windows?,Install Docker Windows steps,1,programming,9,9
+How do I install Docker on Windows?,What are the steps to set up Docker on a Windows machine?,1,programming,9,9
+Install Docker Windows steps,What are the steps to set up Docker on a Windows machine?,1,programming,9,9
+What is the time complexity of binary search?,Big-O of binary search,1,programming,10,10
+What is the time complexity of binary search?,How fast is binary search in terms of time complexity?,1,programming,10,10
+Big-O of binary search,How fast is binary search in terms of time complexity?,1,programming,10,10
+What is the time complexity of linear search?,Big-O of linear search,1,programming,10,10
+What is the time complexity of linear search?,How fast is linear search in terms of time complexity?,1,programming,10,10
+Big-O of linear search,How fast is linear search in terms of time complexity?,1,programming,10,10
+Write a Python function to check if a number is prime,Python code to test whether a number is prime,1,programming,11,11
+Write a Python function to check if a number is prime,Give me a prime number checker in Python,1,programming,11,11
+Python code to test whether a number is prime,Give me a prime number checker in Python,1,programming,11,11
+Write a Python function to check if a number is even,Python code to test whether a number is even,1,programming,11,11
+Write a Python function to check if a number is even,Give me an even number checker in Python,1,programming,11,11
+Python code to test whether a number is even,Give me an even number checker in Python,1,programming,11,11
+What is the capital of France?,Which city is the capital of France?,1,knowledge,12,12
+What is the capital of France?,France's capital city is?,1,knowledge,12,12
+What is the capital of France?,Tell me the capital of France,1,knowledge,12,12
+Which city is the capital of France?,France's capital city is?,1,knowledge,12,12
+Which city is the capital of France?,Tell me the capital of France,1,knowledge,12,12
+France's capital city is?,Tell me the capital of France,1,knowledge,12,12
+What is the capital of Germany?,Which city is the capital of Germany?,1,knowledge,12,12
+What is the capital of Germany?,Germany's capital city is?,1,knowledge,12,12
+What is the capital of Germany?,Tell me the capital of Germany,1,knowledge,12,12
+Which city is the capital of Germany?,Germany's capital city is?,1,knowledge,12,12
+Which city is the capital of Germany?,Tell me the capital of Germany,1,knowledge,12,12
+Germany's capital city is?,Tell me the capital of Germany,1,knowledge,12,12
+Who wrote Romeo and Juliet?,Author of Romeo and Juliet?,1,knowledge,13,13
+Who wrote Romeo and Juliet?,Which writer is Romeo and Juliet by?,1,knowledge,13,13
+Author of Romeo and Juliet?,Which writer is Romeo and Juliet by?,1,knowledge,13,13
+Who wrote Pride and Prejudice?,Author of Pride and Prejudice?,1,knowledge,13,13
+Who wrote Pride and Prejudice?,Which writer is Pride and Prejudice by?,1,knowledge,13,13
+Author of Pride and Prejudice?,Which writer is Pride and Prejudice by?,1,knowledge,13,13
+What is photosynthesis?,Explain photosynthesis in simple terms,1,knowledge,14,14
+What is photosynthesis?,How does photosynthesis work?,1,knowledge,14,14
+What is photosynthesis?,Define photosynthesis,1,knowledge,14,14
+Explain photosynthesis in simple terms,How does photosynthesis work?,1,knowledge,14,14
+Explain photosynthesis in simple terms,Define photosynthesis,1,knowledge,14,14
+How does photosynthesis work?,Define photosynthesis,1,knowledge,14,14
+What is cellular respiration?,Explain cellular respiration in simple terms,1,knowledge,14,14
+What is cellular respiration?,How does cellular respiration work?,1,knowledge,14,14
+What is cellular respiration?,Define cellular respiration,1,knowledge,14,14
+Explain cellular respiration in simple terms,How does cellular respiration work?,1,knowledge,14,14
+Explain cellular respiration in simple terms,Define cellular respiration,1,knowledge,14,14
+How does cellular respiration work?,Define cellular respiration,1,knowledge,14,14
+How far is the Moon from the Earth?,Distance between Earth and the Moon,1,knowledge,15,15
+How far is the Moon from the Earth?,What is the distance from Earth to the Moon?,1,knowledge,15,15
+Distance between Earth and the Moon,What is the distance from Earth to the Moon?,1,knowledge,15,15
+How far is the Sun from the Earth?,Distance between Earth and the Sun,1,knowledge,15,15
+How far is the Sun from the Earth?,What is the distance from Earth to the Sun?,1,knowledge,15,15
+Distance between Earth and the Sun,What is the distance from Earth to the Sun?,1,knowledge,15,15
+What is the boiling point of water in Celsius?,At what temperature does water boil in Celsius?,1,knowledge,16,16
+What is the boiling point of water in Celsius?,Water boiling point °C,1,knowledge,16,16
+At what temperature does water boil in Celsius?,Water boiling point °C,1,knowledge,16,16
+What is the freezing point of water in Celsius?,At what temperature does water freeze in Celsius?,1,knowledge,16,16
+What is the freezing point of water in Celsius?,Water freezing point °C,1,knowledge,16,16
+At what temperature does water freeze in Celsius?,Water freezing point °C,1,knowledge,16,16
+Who was the first person to walk on the Moon?,First man on the Moon?,1,knowledge,17,17
+Who was the first person to walk on the Moon?,Who first stepped onto the lunar surface?,1,knowledge,17,17
+First man on the Moon?,Who first stepped onto the lunar surface?,1,knowledge,17,17
+Who was the first person to go into space?,First man in space?,1,knowledge,17,17
+Who was the first person to go into space?,Who first travelled to outer space?,1,knowledge,17,17
+First man in space?,Who first travelled to outer space?,1,knowledge,17,17
+What is the largest planet in our solar system?,Biggest planet in the solar system?,1,knowledge,18,18
+What is the largest planet in our solar system?,Which planet is the largest in our solar system?,1,knowledge,18,18
+Biggest planet in the solar system?,Which planet is the largest in our solar system?,1,knowledge,18,18
+What is the smallest planet in our solar system?,Smallest planet in the solar system?,1,knowledge,18,18
+What is the smallest planet in our solar system?,Which planet is the smallest in our solar system?,1,knowledge,18,18
+Smallest planet in the solar system?,Which planet is the smallest in our solar system?,1,knowledge,18,18
+What causes the seasons on Earth?,Why does Earth have seasons?,1,knowledge,19,19
+What causes the seasons on Earth?,Explain the reason for the seasons,1,knowledge,19,19
+Why does Earth have seasons?,Explain the reason for the seasons,1,knowledge,19,19
+What causes the tides on Earth?,Why does Earth have tides?,1,knowledge,19,19
+What causes the tides on Earth?,Explain the reason for ocean tides,1,knowledge,19,19
+Why does Earth have tides?,Explain the reason for ocean tides,1,knowledge,19,19
+Convert 5 km to miles,How many miles is 5 km?,1,math,20,20
+Convert 5 km to miles,5 kilometers in miles,1,math,20,20
+How many miles is 5 km?,5 kilometers in miles,1,math,20,20
+Convert 50 km to miles,How many miles is 50 km?,1,math,20,20
+Convert 50 km to miles,50 kilometers in miles,1,math,20,20
+How many miles is 50 km?,50 kilometers in miles,1,math,20,20
+What is 15% of 200?,Calculate 15 percent of 200,1,math,21,21
+What is 15% of 200?,15% of 200 equals?,1,math,21,21
+Calculate 15 percent of 200,15% of 200 equals?,1,math,21,21
+What is 25% of 200?,Calculate 25 percent of 200,1,math,21,21
+What is 25% of 200?,25% of 200 equals?,1,math,21,21
+Calculate 25 percent of 200,25% of 200 equals?,1,math,21,21
+What is the square root of 144?,Square root of 144?,1,math,22,22
+What is the square root of 144?,sqrt(144) = ?,1,math,22,22
+Square root of 144?,sqrt(144) = ?,1,math,22,22
+What is the square root of 169?,Square root of 169?,1,math,22,22
+What is the square root of 169?,sqrt(169) = ?,1,math,22,22
+Square root of 169?,sqrt(169) = ?,1,math,22,22
+Convert 100 Fahrenheit to Celsius,100 F in C,1,math,23,23
+Convert 100 Fahrenheit to Celsius,What is 100 degrees Fahrenheit in Celsius?,1,math,23,23
+100 F in C,What is 100 degrees Fahrenheit in Celsius?,1,math,23,23
+Convert 100 Celsius to Fahrenheit,100 C in F,1,math,23,23
+Convert 100 Celsius to Fahrenheit,What is 100 degrees Celsius in Fahrenheit?,1,math,23,23
+100 C in F,What is 100 degrees Celsius in Fahrenheit?,1,math,23,23
+How many seconds are in an hour?,Number of seconds in one hour,1,math,24,24
+How many seconds are in an hour?,Seconds per hour?,1,math,24,24
+Number of seconds in one hour,Seconds per hour?,1,math,24,24
+How many seconds are in a day?,Number of seconds in one day,1,math,24,24
+How many seconds are in a day?,Seconds per day?,1,math,24,24
+Number of seconds in one day,Seconds per day?,1,math,24,24
+What is the area of a circle with radius 3?,Area of circle radius 3,1,math,25,25
+What is the area of a circle with radius 3?,Compute the area of a circle whose radius is 3,1,math,25,25
+Area of circle radius 3,Compute the area of a circle whose radius is 3,1,math,25,25
+What is the area of a circle with radius 7?,Area of circle radius 7,1,math,25,25
+What is the area of a circle with radius 7?,Compute the area of a circle whose radius is 7,1,math,25,25
+Area of circle radius 7,Compute the area of a circle whose radius is 7,1,math,25,25
+How do I boil an egg?,What's the best way to boil eggs?,1,howto,26,26
+How do I boil an egg?,Steps to boil an egg,1,howto,26,26
+How do I boil an egg?,How long should I boil an egg and how?,1,howto,26,26
+What's the best way to boil eggs?,Steps to boil an egg,1,howto,26,26
+What's the best way to boil eggs?,How long should I boil an egg and how?,1,howto,26,26
+Steps to boil an egg,How long should I boil an egg and how?,1,howto,26,26
+How do I poach an egg?,What's the best way to poach eggs?,1,howto,26,26
+How do I poach an egg?,Steps to poach an egg,1,howto,26,26
+What's the best way to poach eggs?,Steps to poach an egg,1,howto,26,26
+How can I improve my sleep quality?,Tips for better sleep,1,howto,27,27
+How can I improve my sleep quality?,How do I sleep better at night?,1,howto,27,27
+Tips for better sleep,How do I sleep better at night?,1,howto,27,27
+How can I improve my concentration?,Tips for better focus,1,howto,27,27
+How can I improve my concentration?,How do I concentrate better while studying?,1,howto,27,27
+Tips for better focus,How do I concentrate better while studying?,1,howto,27,27
+How do I write a good resume?,Tips for writing a strong resume,1,howto,28,28
+How do I write a good resume?,What makes a resume good?,1,howto,28,28
+Tips for writing a strong resume,What makes a resume good?,1,howto,28,28
+How do I write a good cover letter?,Tips for writing a strong cover letter,1,howto,28,28
+How do I write a good cover letter?,What makes a cover letter good?,1,howto,28,28
+Tips for writing a strong cover letter,What makes a cover letter good?,1,howto,28,28
+How do I take a screenshot on Windows?,Windows screenshot shortcut,1,howto,29,29
+How do I take a screenshot on Windows?,Capture the screen on Windows,1,howto,29,29
+Windows screenshot shortcut,Capture the screen on Windows,1,howto,29,29
+How do I take a screenshot on a Mac?,Mac screenshot shortcut,1,howto,29,29
+How do I take a screenshot on a Mac?,Capture the screen on macOS,1,howto,29,29
+Mac screenshot shortcut,Capture the screen on macOS,1,howto,29,29
+Is it safe to eat raw eggs?,Can you safely eat raw eggs?,1,howto,30,30
+Is it safe to eat raw eggs?,Are raw eggs safe to eat?,1,howto,30,30
+Can you safely eat raw eggs?,Are raw eggs safe to eat?,1,howto,30,30
+Is it not safe to eat raw chicken?,Why can't you eat raw chicken?,1,howto,30,30
+Is it not safe to eat raw chicken?,Is raw chicken unsafe to eat?,1,howto,30,30
+Why can't you eat raw chicken?,Is raw chicken unsafe to eat?,1,howto,30,30
+How do I get rid of a cold quickly?,Fastest way to recover from a cold,1,howto,31,31
+How do I get rid of a cold quickly?,Remedies to cure a cold fast,1,howto,31,31
+Fastest way to recover from a cold,Remedies to cure a cold fast,1,howto,31,31
+How do I get rid of a headache quickly?,Fastest way to relieve a headache,1,howto,31,31
+How do I get rid of a headache quickly?,Remedies to cure a headache fast,1,howto,31,31
+Fastest way to relieve a headache,Remedies to cure a headache fast,1,howto,31,31
+How do I reset my password?,"I forgot my password, how can I reset it?",1,support,32,32
+How do I reset my password?,Steps to change a forgotten password,1,support,32,32
+How do I reset my password?,Password reset help,1,support,32,32
+"I forgot my password, how can I reset it?",Steps to change a forgotten password,1,support,32,32
+"I forgot my password, how can I reset it?",Password reset help,1,support,32,32
+Steps to change a forgotten password,Password reset help,1,support,32,32
+How do I change my email address?,"I want to update my email, how can I do it?",1,support,32,32
+How do I change my email address?,Steps to change the email on my account,1,support,32,32
+"I want to update my email, how can I do it?",Steps to change the email on my account,1,support,32,32
+How do I cancel my subscription?,I want to cancel my subscription,1,support,33,33
+How do I cancel my subscription?,Steps to end my subscription plan,1,support,33,33
+I want to cancel my subscription,Steps to end my subscription plan,1,support,33,33
+How do I pause my subscription?,I want to pause my subscription,1,support,33,33
+How do I pause my subscription?,Steps to temporarily suspend my subscription plan,1,support,33,33
+I want to pause my subscription,Steps to temporarily suspend my subscription plan,1,support,33,33
+What is your refund policy?,How do refunds work?,1,support,34,34
+What is your refund policy?,"Can I get a refund, what's the policy?",1,support,34,34
+How do refunds work?,"Can I get a refund, what's the policy?",1,support,34,34
+What is your shipping policy?,How does shipping work?,1,support,34,34
+What is your shipping policy?,What's the policy on delivery and shipping?,1,support,34,34
+How does shipping work?,What's the policy on delivery and shipping?,1,support,34,34
+How do I track my order?,Where can I see my order status?,1,support,35,35
+How do I track my order?,Track my package,1,support,35,35
+Where can I see my order status?,Track my package,1,support,35,35
+How do I return my order?,Where can I start a return?,1,support,35,35
+How do I return my order?,Return my package,1,support,35,35
+Where can I start a return?,Return my package,1,support,35,35
+Can I upgrade my plan to Pro?,How do I upgrade to the Pro plan?,1,support,36,36
+Can I upgrade my plan to Pro?,Upgrade account to Pro,1,support,36,36
+How do I upgrade to the Pro plan?,Upgrade account to Pro,1,support,36,36
+Can I downgrade my plan to Basic?,How do I downgrade to the Basic plan?,1,support,36,36
+Can I downgrade my plan to Basic?,Downgrade account to Basic,1,support,36,36
+How do I downgrade to the Basic plan?,Downgrade account to Basic,1,support,36,36
+How do I reverse a string in Python?,How do I reverse a string in Java?,0,programming,0,0
+How do I reverse a string in Python?,What's the easiest way to reverse a string using Java?,0,programming,0,0
+How do I reverse a string in Python?,Java: how can I reverse a String?,0,programming,0,0
+How do I reverse a string in Python?,Reverse a string in Java - how?,0,programming,0,0
+What's the easiest way to reverse a string using Python?,How do I reverse a string in Java?,0,programming,0,0
+What's the easiest way to reverse a string using Python?,What's the easiest way to reverse a string using Java?,0,programming,0,0
+What's the easiest way to reverse a string using Python?,Java: how can I reverse a String?,0,programming,0,0
+What's the easiest way to reverse a string using Python?,Reverse a string in Java - how?,0,programming,0,0
+Python: how can I reverse a str?,How do I reverse a string in Java?,0,programming,0,0
+Python: how can I reverse a str?,What's the easiest way to reverse a string using Java?,0,programming,0,0
+Python: how can I reverse a str?,Java: how can I reverse a String?,0,programming,0,0
+Python: how can I reverse a str?,Reverse a string in Java - how?,0,programming,0,0
+Reverse a string in Python - how?,How do I reverse a string in Java?,0,programming,0,0
+Reverse a string in Python - how?,What's the easiest way to reverse a string using Java?,0,programming,0,0
+Reverse a string in Python - how?,Java: how can I reverse a String?,0,programming,0,0
+Reverse a string in Python - how?,Reverse a string in Java - how?,0,programming,0,0
+How do I sort a list in ascending order in Python?,How do I sort a list in descending order in Python?,0,programming,1,1
+How do I sort a list in ascending order in Python?,Python sort list descending,0,programming,1,1
+How do I sort a list in ascending order in Python?,What is the way to sort a Python list from largest to smallest?,0,programming,1,1
+Python sort list ascending,How do I sort a list in descending order in Python?,0,programming,1,1
+Python sort list ascending,Python sort list descending,0,programming,1,1
+Python sort list ascending,What is the way to sort a Python list from largest to smallest?,0,programming,1,1
+What is the way to sort a Python list from smallest to largest?,How do I sort a list in descending order in Python?,0,programming,1,1
+What is the way to sort a Python list from smallest to largest?,Python sort list descending,0,programming,1,1
+What is the way to sort a Python list from smallest to largest?,What is the way to sort a Python list from largest to smallest?,0,programming,1,1
+What is the difference between a list and a tuple in Python?,What is the difference between a list and a set in Python?,0,programming,2,2
+What is the difference between a list and a tuple in Python?,Explain list vs set in Python,0,programming,2,2
+What is the difference between a list and a tuple in Python?,How are Python lists different from sets?,0,programming,2,2
+Explain list vs tuple in Python,What is the difference between a list and a set in Python?,0,programming,2,2
+Explain list vs tuple in Python,Explain list vs set in Python,0,programming,2,2
+Explain list vs tuple in Python,How are Python lists different from sets?,0,programming,2,2
+How are Python lists different from tuples?,What is the difference between a list and a set in Python?,0,programming,2,2
+How are Python lists different from tuples?,Explain list vs set in Python,0,programming,2,2
+How are Python lists different from tuples?,How are Python lists different from sets?,0,programming,2,2
+How do I read a CSV file with pandas?,How do I write a DataFrame to a CSV file with pandas?,0,programming,3,3
+How do I read a CSV file with pandas?,Save a pandas DataFrame as CSV,0,programming,3,3
+How do I read a CSV file with pandas?,What's the pandas function to export a DataFrame to csv?,0,programming,3,3
+Load a CSV into a pandas DataFrame,How do I write a DataFrame to a CSV file with pandas?,0,programming,3,3
+Load a CSV into a pandas DataFrame,Save a pandas DataFrame as CSV,0,programming,3,3
+Load a CSV into a pandas DataFrame,What's the pandas function to export a DataFrame to csv?,0,programming,3,3
+What's the pandas function to open a csv file?,How do I write a DataFrame to a CSV file with pandas?,0,programming,3,3
+What's the pandas function to open a csv file?,Save a pandas DataFrame as CSV,0,programming,3,3
+What's the pandas function to open a csv file?,What's the pandas function to export a DataFrame to csv?,0,programming,3,3
+How to import CSV data using pandas?,How do I write a DataFrame to a CSV file with pandas?,0,programming,3,3
+How to import CSV data using pandas?,Save a pandas DataFrame as CSV,0,programming,3,3
+How to import CSV data using pandas?,What's the pandas function to export a DataFrame to csv?,0,programming,3,3
+How do I create a virtual environment in Python?,How do I delete a virtual environment in Python?,0,programming,4,4
+How do I create a virtual environment in Python?,How to remove a Python venv?,0,programming,4,4
+How do I create a virtual environment in Python?,Steps to get rid of a Python virtual environment,0,programming,4,4
+How to make a Python venv?,How do I delete a virtual environment in Python?,0,programming,4,4
+How to make a Python venv?,How to remove a Python venv?,0,programming,4,4
+How to make a Python venv?,Steps to get rid of a Python virtual environment,0,programming,4,4
+Steps to set up a Python virtual environment,How do I delete a virtual environment in Python?,0,programming,4,4
+Steps to set up a Python virtual environment,How to remove a Python venv?,0,programming,4,4
+Steps to set up a Python virtual environment,Steps to get rid of a Python virtual environment,0,programming,4,4
+Create venv python,How do I delete a virtual environment in Python?,0,programming,4,4
+Create venv python,How to remove a Python venv?,0,programming,4,4
+Create venv python,Steps to get rid of a Python virtual environment,0,programming,4,4
+What does HTTP status code 404 mean?,What does HTTP status code 500 mean?,0,programming,5,5
+What does HTTP status code 404 mean?,Meaning of HTTP 500,0,programming,5,5
+What does HTTP status code 404 mean?,What is a 500 error?,0,programming,5,5
+Meaning of HTTP 404,What does HTTP status code 500 mean?,0,programming,5,5
+Meaning of HTTP 404,Meaning of HTTP 500,0,programming,5,5
+Meaning of HTTP 404,What is a 500 error?,0,programming,5,5
+What is a 404 error?,What does HTTP status code 500 mean?,0,programming,5,5
+What is a 404 error?,Meaning of HTTP 500,0,programming,5,5
+What is a 404 error?,What is a 500 error?,0,programming,5,5
+How do I undo the last git commit but keep my changes?,How do I undo the last git commit and discard my changes?,0,programming,6,6
+How do I undo the last git commit but keep my changes?,Git: remove last commit and throw away the changes,0,programming,6,6
+How do I undo the last git commit but keep my changes?,How can I delete the most recent commit including its changes?,0,programming,6,6
+Git: revert last commit and keep the changes in my working tree,How do I undo the last git commit and discard my changes?,0,programming,6,6
+Git: revert last commit and keep the changes in my working tree,Git: remove last commit and throw away the changes,0,programming,6,6
+Git: revert last commit and keep the changes in my working tree,How can I delete the most recent commit including its changes?,0,programming,6,6
+How can I uncommit the most recent commit without losing changes?,How do I undo the last git commit and discard my changes?,0,programming,6,6
+How can I uncommit the most recent commit without losing changes?,Git: remove last commit and throw away the changes,0,programming,6,6
+How can I uncommit the most recent commit without losing changes?,How can I delete the most recent commit including its changes?,0,programming,6,6
+How do I center a div horizontally with CSS?,How do I center a div vertically with CSS?,0,programming,7,7
+How do I center a div horizontally with CSS?,CSS center a div vertically,0,programming,7,7
+How do I center a div horizontally with CSS?,What's the best way to vertically center a div in CSS?,0,programming,7,7
+CSS center a div horizontally,How do I center a div vertically with CSS?,0,programming,7,7
+CSS center a div horizontally,CSS center a div vertically,0,programming,7,7
+CSS center a div horizontally,What's the best way to vertically center a div in CSS?,0,programming,7,7
+What's the best way to horizontally center a div in CSS?,How do I center a div vertically with CSS?,0,programming,7,7
+What's the best way to horizontally center a div in CSS?,CSS center a div vertically,0,programming,7,7
+What's the best way to horizontally center a div in CSS?,What's the best way to vertically center a div in CSS?,0,programming,7,7
+What is a primary key in SQL?,What is a foreign key in SQL?,0,programming,8,8
+What is a primary key in SQL?,Explain foreign key in a SQL database,0,programming,8,8
+What is a primary key in SQL?,Define foreign key (SQL),0,programming,8,8
+Explain primary key in a SQL database,What is a foreign key in SQL?,0,programming,8,8
+Explain primary key in a SQL database,Explain foreign key in a SQL database,0,programming,8,8
+Explain primary key in a SQL database,Define foreign key (SQL),0,programming,8,8
+Define primary key (SQL),What is a foreign key in SQL?,0,programming,8,8
+Define primary key (SQL),Explain foreign key in a SQL database,0,programming,8,8
+Define primary key (SQL),Define foreign key (SQL),0,programming,8,8
+How do I install Docker on Ubuntu?,How do I install Docker on Windows?,0,programming,9,9
+How do I install Docker on Ubuntu?,Install Docker Windows steps,0,programming,9,9
+How do I install Docker on Ubuntu?,What are the steps to set up Docker on a Windows machine?,0,programming,9,9
+Install Docker Ubuntu steps,How do I install Docker on Windows?,0,programming,9,9
+Install Docker Ubuntu steps,Install Docker Windows steps,0,programming,9,9
+Install Docker Ubuntu steps,What are the steps to set up Docker on a Windows machine?,0,programming,9,9
+What are the steps to set up Docker on an Ubuntu machine?,How do I install Docker on Windows?,0,programming,9,9
+What are the steps to set up Docker on an Ubuntu machine?,Install Docker Windows steps,0,programming,9,9
+What are the steps to set up Docker on an Ubuntu machine?,What are the steps to set up Docker on a Windows machine?,0,programming,9,9
+What is the time complexity of binary search?,What is the time complexity of linear search?,0,programming,10,10
+What is the time complexity of binary search?,Big-O of linear search,0,programming,10,10
+What is the time complexity of binary search?,How fast is linear search in terms of time complexity?,0,programming,10,10
+Big-O of binary search,What is the time complexity of linear search?,0,programming,10,10
+Big-O of binary search,Big-O of linear search,0,programming,10,10
+Big-O of binary search,How fast is linear search in terms of time complexity?,0,programming,10,10
+How fast is binary search in terms of time complexity?,What is the time complexity of linear search?,0,programming,10,10
+How fast is binary search in terms of time complexity?,Big-O of linear search,0,programming,10,10
+How fast is binary search in terms of time complexity?,How fast is linear search in terms of time complexity?,0,programming,10,10
+Write a Python function to check if a number is prime,Write a Python function to check if a number is even,0,programming,11,11
+Write a Python function to check if a number is prime,Python code to test whether a number is even,0,programming,11,11
+Write a Python function to check if a number is prime,Give me an even number checker in Python,0,programming,11,11
+Python code to test whether a number is prime,Write a Python function to check if a number is even,0,programming,11,11
+Python code to test whether a number is prime,Python code to test whether a number is even,0,programming,11,11
+Python code to test whether a number is prime,Give me an even number checker in Python,0,programming,11,11
+Give me a prime number checker in Python,Write a Python function to check if a number is even,0,programming,11,11
+Give me a prime number checker in Python,Python code to test whether a number is even,0,programming,11,11
+Give me a prime number checker in Python,Give me an even number checker in Python,0,programming,11,11
+What is the capital of France?,What is the capital of Germany?,0,knowledge,12,12
+What is the capital of France?,Which city is the capital of Germany?,0,knowledge,12,12
+What is the capital of France?,Germany's capital city is?,0,knowledge,12,12
+What is the capital of France?,Tell me the capital of Germany,0,knowledge,12,12
+Which city is the capital of France?,What is the capital of Germany?,0,knowledge,12,12
+Which city is the capital of France?,Which city is the capital of Germany?,0,knowledge,12,12
+Which city is the capital of France?,Germany's capital city is?,0,knowledge,12,12
+Which city is the capital of France?,Tell me the capital of Germany,0,knowledge,12,12
+France's capital city is?,What is the capital of Germany?,0,knowledge,12,12
+France's capital city is?,Which city is the capital of Germany?,0,knowledge,12,12
+France's capital city is?,Germany's capital city is?,0,knowledge,12,12
+France's capital city is?,Tell me the capital of Germany,0,knowledge,12,12
+Tell me the capital of France,What is the capital of Germany?,0,knowledge,12,12
+Tell me the capital of France,Which city is the capital of Germany?,0,knowledge,12,12
+Tell me the capital of France,Germany's capital city is?,0,knowledge,12,12
+Tell me the capital of France,Tell me the capital of Germany,0,knowledge,12,12
+Who wrote Romeo and Juliet?,Who wrote Pride and Prejudice?,0,knowledge,13,13
+Who wrote Romeo and Juliet?,Author of Pride and Prejudice?,0,knowledge,13,13
+Who wrote Romeo and Juliet?,Which writer is Pride and Prejudice by?,0,knowledge,13,13
+Author of Romeo and Juliet?,Who wrote Pride and Prejudice?,0,knowledge,13,13
+Author of Romeo and Juliet?,Author of Pride and Prejudice?,0,knowledge,13,13
+Author of Romeo and Juliet?,Which writer is Pride and Prejudice by?,0,knowledge,13,13
+Which writer is Romeo and Juliet by?,Who wrote Pride and Prejudice?,0,knowledge,13,13
+Which writer is Romeo and Juliet by?,Author of Pride and Prejudice?,0,knowledge,13,13
+Which writer is Romeo and Juliet by?,Which writer is Pride and Prejudice by?,0,knowledge,13,13
+What is photosynthesis?,What is cellular respiration?,0,knowledge,14,14
+What is photosynthesis?,Explain cellular respiration in simple terms,0,knowledge,14,14
+What is photosynthesis?,How does cellular respiration work?,0,knowledge,14,14
+What is photosynthesis?,Define cellular respiration,0,knowledge,14,14
+Explain photosynthesis in simple terms,What is cellular respiration?,0,knowledge,14,14
+Explain photosynthesis in simple terms,Explain cellular respiration in simple terms,0,knowledge,14,14
+Explain photosynthesis in simple terms,How does cellular respiration work?,0,knowledge,14,14
+Explain photosynthesis in simple terms,Define cellular respiration,0,knowledge,14,14
+How does photosynthesis work?,What is cellular respiration?,0,knowledge,14,14
+How does photosynthesis work?,Explain cellular respiration in simple terms,0,knowledge,14,14
+How does photosynthesis work?,How does cellular respiration work?,0,knowledge,14,14
+How does photosynthesis work?,Define cellular respiration,0,knowledge,14,14
+Define photosynthesis,What is cellular respiration?,0,knowledge,14,14
+Define photosynthesis,Explain cellular respiration in simple terms,0,knowledge,14,14
+Define photosynthesis,How does cellular respiration work?,0,knowledge,14,14
+Define photosynthesis,Define cellular respiration,0,knowledge,14,14
+How far is the Moon from the Earth?,How far is the Sun from the Earth?,0,knowledge,15,15
+How far is the Moon from the Earth?,Distance between Earth and the Sun,0,knowledge,15,15
+How far is the Moon from the Earth?,What is the distance from Earth to the Sun?,0,knowledge,15,15
+Distance between Earth and the Moon,How far is the Sun from the Earth?,0,knowledge,15,15
+Distance between Earth and the Moon,Distance between Earth and the Sun,0,knowledge,15,15
+Distance between Earth and the Moon,What is the distance from Earth to the Sun?,0,knowledge,15,15
+What is the distance from Earth to the Moon?,How far is the Sun from the Earth?,0,knowledge,15,15
+What is the distance from Earth to the Moon?,Distance between Earth and the Sun,0,knowledge,15,15
+What is the distance from Earth to the Moon?,What is the distance from Earth to the Sun?,0,knowledge,15,15
+What is the boiling point of water in Celsius?,What is the freezing point of water in Celsius?,0,knowledge,16,16
+What is the boiling point of water in Celsius?,At what temperature does water freeze in Celsius?,0,knowledge,16,16
+What is the boiling point of water in Celsius?,Water freezing point °C,0,knowledge,16,16
+At what temperature does water boil in Celsius?,What is the freezing point of water in Celsius?,0,knowledge,16,16
+At what temperature does water boil in Celsius?,At what temperature does water freeze in Celsius?,0,knowledge,16,16
+At what temperature does water boil in Celsius?,Water freezing point °C,0,knowledge,16,16
+Water boiling point °C,What is the freezing point of water in Celsius?,0,knowledge,16,16
+Water boiling point °C,At what temperature does water freeze in Celsius?,0,knowledge,16,16
+Water boiling point °C,Water freezing point °C,0,knowledge,16,16
+Who was the first person to walk on the Moon?,Who was the first person to go into space?,0,knowledge,17,17
+Who was the first person to walk on the Moon?,First man in space?,0,knowledge,17,17
+Who was the first person to walk on the Moon?,Who first travelled to outer space?,0,knowledge,17,17
+First man on the Moon?,Who was the first person to go into space?,0,knowledge,17,17
+First man on the Moon?,First man in space?,0,knowledge,17,17
+First man on the Moon?,Who first travelled to outer space?,0,knowledge,17,17
+Who first stepped onto the lunar surface?,Who was the first person to go into space?,0,knowledge,17,17
+Who first stepped onto the lunar surface?,First man in space?,0,knowledge,17,17
+Who first stepped onto the lunar surface?,Who first travelled to outer space?,0,knowledge,17,17
+What is the largest planet in our solar system?,What is the smallest planet in our solar system?,0,knowledge,18,18
+What is the largest planet in our solar system?,Smallest planet in the solar system?,0,knowledge,18,18
+What is the largest planet in our solar system?,Which planet is the smallest in our solar system?,0,knowledge,18,18
+Biggest planet in the solar system?,What is the smallest planet in our solar system?,0,knowledge,18,18
+Biggest planet in the solar system?,Smallest planet in the solar system?,0,knowledge,18,18
+Biggest planet in the solar system?,Which planet is the smallest in our solar system?,0,knowledge,18,18
+Which planet is the largest in our solar system?,What is the smallest planet in our solar system?,0,knowledge,18,18
+Which planet is the largest in our solar system?,Smallest planet in the solar system?,0,knowledge,18,18
+Which planet is the largest in our solar system?,Which planet is the smallest in our solar system?,0,knowledge,18,18
+What causes the seasons on Earth?,What causes the tides on Earth?,0,knowledge,19,19
+What causes the seasons on Earth?,Why does Earth have tides?,0,knowledge,19,19
+What causes the seasons on Earth?,Explain the reason for ocean tides,0,knowledge,19,19
+Why does Earth have seasons?,What causes the tides on Earth?,0,knowledge,19,19
+Why does Earth have seasons?,Why does Earth have tides?,0,knowledge,19,19
+Why does Earth have seasons?,Explain the reason for ocean tides,0,knowledge,19,19
+Explain the reason for the seasons,What causes the tides on Earth?,0,knowledge,19,19
+Explain the reason for the seasons,Why does Earth have tides?,0,knowledge,19,19
+Explain the reason for the seasons,Explain the reason for ocean tides,0,knowledge,19,19
+Convert 5 km to miles,Convert 50 km to miles,0,math,20,20
+Convert 5 km to miles,How many miles is 50 km?,0,math,20,20
+Convert 5 km to miles,50 kilometers in miles,0,math,20,20
+How many miles is 5 km?,Convert 50 km to miles,0,math,20,20
+How many miles is 5 km?,How many miles is 50 km?,0,math,20,20
+How many miles is 5 km?,50 kilometers in miles,0,math,20,20
+5 kilometers in miles,Convert 50 km to miles,0,math,20,20
+5 kilometers in miles,How many miles is 50 km?,0,math,20,20
+5 kilometers in miles,50 kilometers in miles,0,math,20,20
+What is 15% of 200?,What is 25% of 200?,0,math,21,21
+What is 15% of 200?,Calculate 25 percent of 200,0,math,21,21
+What is 15% of 200?,25% of 200 equals?,0,math,21,21
+Calculate 15 percent of 200,What is 25% of 200?,0,math,21,21
+Calculate 15 percent of 200,Calculate 25 percent of 200,0,math,21,21
+Calculate 15 percent of 200,25% of 200 equals?,0,math,21,21
+15% of 200 equals?,What is 25% of 200?,0,math,21,21
+15% of 200 equals?,Calculate 25 percent of 200,0,math,21,21
+15% of 200 equals?,25% of 200 equals?,0,math,21,21
+What is the square root of 144?,What is the square root of 169?,0,math,22,22
+What is the square root of 144?,Square root of 169?,0,math,22,22
+What is the square root of 144?,sqrt(169) = ?,0,math,22,22
+Square root of 144?,What is the square root of 169?,0,math,22,22
+Square root of 144?,Square root of 169?,0,math,22,22
+Square root of 144?,sqrt(169) = ?,0,math,22,22
+sqrt(144) = ?,What is the square root of 169?,0,math,22,22
+sqrt(144) = ?,Square root of 169?,0,math,22,22
+sqrt(144) = ?,sqrt(169) = ?,0,math,22,22
+Convert 100 Fahrenheit to Celsius,Convert 100 Celsius to Fahrenheit,0,math,23,23
+Convert 100 Fahrenheit to Celsius,100 C in F,0,math,23,23
+Convert 100 Fahrenheit to Celsius,What is 100 degrees Celsius in Fahrenheit?,0,math,23,23
+100 F in C,Convert 100 Celsius to Fahrenheit,0,math,23,23
+100 F in C,100 C in F,0,math,23,23
+100 F in C,What is 100 degrees Celsius in Fahrenheit?,0,math,23,23
+What is 100 degrees Fahrenheit in Celsius?,Convert 100 Celsius to Fahrenheit,0,math,23,23
+What is 100 degrees Fahrenheit in Celsius?,100 C in F,0,math,23,23
+What is 100 degrees Fahrenheit in Celsius?,What is 100 degrees Celsius in Fahrenheit?,0,math,23,23
+How many seconds are in an hour?,How many seconds are in a day?,0,math,24,24
+How many seconds are in an hour?,Number of seconds in one day,0,math,24,24
+How many seconds are in an hour?,Seconds per day?,0,math,24,24
+Number of seconds in one hour,How many seconds are in a day?,0,math,24,24
+Number of seconds in one hour,Number of seconds in one day,0,math,24,24
+Number of seconds in one hour,Seconds per day?,0,math,24,24
+Seconds per hour?,How many seconds are in a day?,0,math,24,24
+Seconds per hour?,Number of seconds in one day,0,math,24,24
+Seconds per hour?,Seconds per day?,0,math,24,24
+What is the area of a circle with radius 3?,What is the area of a circle with radius 7?,0,math,25,25
+What is the area of a circle with radius 3?,Area of circle radius 7,0,math,25,25
+What is the area of a circle with radius 3?,Compute the area of a circle whose radius is 7,0,math,25,25
+Area of circle radius 3,What is the area of a circle with radius 7?,0,math,25,25
+Area of circle radius 3,Area of circle radius 7,0,math,25,25
+Area of circle radius 3,Compute the area of a circle whose radius is 7,0,math,25,25
+Compute the area of a circle whose radius is 3,What is the area of a circle with radius 7?,0,math,25,25
+Compute the area of a circle whose radius is 3,Area of circle radius 7,0,math,25,25
+Compute the area of a circle whose radius is 3,Compute the area of a circle whose radius is 7,0,math,25,25
+How do I boil an egg?,How do I poach an egg?,0,howto,26,26
+How do I boil an egg?,What's the best way to poach eggs?,0,howto,26,26
+How do I boil an egg?,Steps to poach an egg,0,howto,26,26
+What's the best way to boil eggs?,How do I poach an egg?,0,howto,26,26
+What's the best way to boil eggs?,What's the best way to poach eggs?,0,howto,26,26
+What's the best way to boil eggs?,Steps to poach an egg,0,howto,26,26
+Steps to boil an egg,How do I poach an egg?,0,howto,26,26
+Steps to boil an egg,What's the best way to poach eggs?,0,howto,26,26
+Steps to boil an egg,Steps to poach an egg,0,howto,26,26
+How long should I boil an egg and how?,How do I poach an egg?,0,howto,26,26
+How long should I boil an egg and how?,What's the best way to poach eggs?,0,howto,26,26
+How long should I boil an egg and how?,Steps to poach an egg,0,howto,26,26
+How can I improve my sleep quality?,How can I improve my concentration?,0,howto,27,27
+How can I improve my sleep quality?,Tips for better focus,0,howto,27,27
+How can I improve my sleep quality?,How do I concentrate better while studying?,0,howto,27,27
+Tips for better sleep,How can I improve my concentration?,0,howto,27,27
+Tips for better sleep,Tips for better focus,0,howto,27,27
+Tips for better sleep,How do I concentrate better while studying?,0,howto,27,27
+How do I sleep better at night?,How can I improve my concentration?,0,howto,27,27
+How do I sleep better at night?,Tips for better focus,0,howto,27,27
+How do I sleep better at night?,How do I concentrate better while studying?,0,howto,27,27
+How do I write a good resume?,How do I write a good cover letter?,0,howto,28,28
+How do I write a good resume?,Tips for writing a strong cover letter,0,howto,28,28
+How do I write a good resume?,What makes a cover letter good?,0,howto,28,28
+Tips for writing a strong resume,How do I write a good cover letter?,0,howto,28,28
+Tips for writing a strong resume,Tips for writing a strong cover letter,0,howto,28,28
+Tips for writing a strong resume,What makes a cover letter good?,0,howto,28,28
+What makes a resume good?,How do I write a good cover letter?,0,howto,28,28
+What makes a resume good?,Tips for writing a strong cover letter,0,howto,28,28
+What makes a resume good?,What makes a cover letter good?,0,howto,28,28
+How do I take a screenshot on Windows?,How do I take a screenshot on a Mac?,0,howto,29,29
+How do I take a screenshot on Windows?,Mac screenshot shortcut,0,howto,29,29
+How do I take a screenshot on Windows?,Capture the screen on macOS,0,howto,29,29
+Windows screenshot shortcut,How do I take a screenshot on a Mac?,0,howto,29,29
+Windows screenshot shortcut,Mac screenshot shortcut,0,howto,29,29
+Windows screenshot shortcut,Capture the screen on macOS,0,howto,29,29
+Capture the screen on Windows,How do I take a screenshot on a Mac?,0,howto,29,29
+Capture the screen on Windows,Mac screenshot shortcut,0,howto,29,29
+Capture the screen on Windows,Capture the screen on macOS,0,howto,29,29
+Is it safe to eat raw eggs?,Is it not safe to eat raw chicken?,0,howto,30,30
+Is it safe to eat raw eggs?,Why can't you eat raw chicken?,0,howto,30,30
+Is it safe to eat raw eggs?,Is raw chicken unsafe to eat?,0,howto,30,30
+Can you safely eat raw eggs?,Is it not safe to eat raw chicken?,0,howto,30,30
+Can you safely eat raw eggs?,Why can't you eat raw chicken?,0,howto,30,30
+Can you safely eat raw eggs?,Is raw chicken unsafe to eat?,0,howto,30,30
+Are raw eggs safe to eat?,Is it not safe to eat raw chicken?,0,howto,30,30
+Are raw eggs safe to eat?,Why can't you eat raw chicken?,0,howto,30,30
+Are raw eggs safe to eat?,Is raw chicken unsafe to eat?,0,howto,30,30
+How do I get rid of a cold quickly?,How do I get rid of a headache quickly?,0,howto,31,31
+How do I get rid of a cold quickly?,Fastest way to relieve a headache,0,howto,31,31
+How do I get rid of a cold quickly?,Remedies to cure a headache fast,0,howto,31,31
+Fastest way to recover from a cold,How do I get rid of a headache quickly?,0,howto,31,31
+Fastest way to recover from a cold,Fastest way to relieve a headache,0,howto,31,31
+Fastest way to recover from a cold,Remedies to cure a headache fast,0,howto,31,31
+Remedies to cure a cold fast,How do I get rid of a headache quickly?,0,howto,31,31
+Remedies to cure a cold fast,Fastest way to relieve a headache,0,howto,31,31
+Remedies to cure a cold fast,Remedies to cure a headache fast,0,howto,31,31
+How do I reset my password?,How do I change my email address?,0,support,32,32
+How do I reset my password?,"I want to update my email, how can I do it?",0,support,32,32
+How do I reset my password?,Steps to change the email on my account,0,support,32,32
+"I forgot my password, how can I reset it?",How do I change my email address?,0,support,32,32
+"I forgot my password, how can I reset it?","I want to update my email, how can I do it?",0,support,32,32
+"I forgot my password, how can I reset it?",Steps to change the email on my account,0,support,32,32
+Steps to change a forgotten password,How do I change my email address?,0,support,32,32
+Steps to change a forgotten password,"I want to update my email, how can I do it?",0,support,32,32
+Steps to change a forgotten password,Steps to change the email on my account,0,support,32,32
+Password reset help,How do I change my email address?,0,support,32,32
+Password reset help,"I want to update my email, how can I do it?",0,support,32,32
+Password reset help,Steps to change the email on my account,0,support,32,32
+How do I cancel my subscription?,How do I pause my subscription?,0,support,33,33
+How do I cancel my subscription?,I want to pause my subscription,0,support,33,33
+How do I cancel my subscription?,Steps to temporarily suspend my subscription plan,0,support,33,33
+I want to cancel my subscription,How do I pause my subscription?,0,support,33,33
+I want to cancel my subscription,I want to pause my subscription,0,support,33,33
+I want to cancel my subscription,Steps to temporarily suspend my subscription plan,0,support,33,33
+Steps to end my subscription plan,How do I pause my subscription?,0,support,33,33
+Steps to end my subscription plan,I want to pause my subscription,0,support,33,33
+Steps to end my subscription plan,Steps to temporarily suspend my subscription plan,0,support,33,33
+What is your refund policy?,What is your shipping policy?,0,support,34,34
+What is your refund policy?,How does shipping work?,0,support,34,34
+What is your refund policy?,What's the policy on delivery and shipping?,0,support,34,34
+How do refunds work?,What is your shipping policy?,0,support,34,34
+How do refunds work?,How does shipping work?,0,support,34,34
+How do refunds work?,What's the policy on delivery and shipping?,0,support,34,34
+"Can I get a refund, what's the policy?",What is your shipping policy?,0,support,34,34
+"Can I get a refund, what's the policy?",How does shipping work?,0,support,34,34
+"Can I get a refund, what's the policy?",What's the policy on delivery and shipping?,0,support,34,34
+How do I track my order?,How do I return my order?,0,support,35,35
+How do I track my order?,Where can I start a return?,0,support,35,35
+How do I track my order?,Return my package,0,support,35,35
+Where can I see my order status?,How do I return my order?,0,support,35,35
+Where can I see my order status?,Where can I start a return?,0,support,35,35
+Where can I see my order status?,Return my package,0,support,35,35
+Track my package,How do I return my order?,0,support,35,35
+Track my package,Where can I start a return?,0,support,35,35
+Track my package,Return my package,0,support,35,35
+Can I upgrade my plan to Pro?,Can I downgrade my plan to Basic?,0,support,36,36
+Can I upgrade my plan to Pro?,How do I downgrade to the Basic plan?,0,support,36,36
+Can I upgrade my plan to Pro?,Downgrade account to Basic,0,support,36,36
+How do I upgrade to the Pro plan?,Can I downgrade my plan to Basic?,0,support,36,36
+How do I upgrade to the Pro plan?,How do I downgrade to the Basic plan?,0,support,36,36
+How do I upgrade to the Pro plan?,Downgrade account to Basic,0,support,36,36
+Upgrade account to Pro,Can I downgrade my plan to Basic?,0,support,36,36
+Upgrade account to Pro,How do I downgrade to the Basic plan?,0,support,36,36
+Upgrade account to Pro,Downgrade account to Basic,0,support,36,36
+Give me an even number checker in Python,How can I delete the most recent commit including its changes?,0,programming,11,6
+How do I get rid of a cold quickly?,Steps to poach an egg,0,howto,31,26
+25% of 200 equals?,Square root of 144?,0,math,21,22
+Big-O of linear search,How do I center a div horizontally with CSS?,0,programming,10,7
+Who wrote Pride and Prejudice?,Which planet is the largest in our solar system?,0,knowledge,13,18
+Meaning of HTTP 404,Big-O of linear search,0,programming,5,10
+How do I install Docker on Windows?,What does HTTP status code 404 mean?,0,programming,9,5
+What is the freezing point of water in Celsius?,What is the largest planet in our solar system?,0,knowledge,16,18
+How do I read a CSV file with pandas?,How can I delete the most recent commit including its changes?,0,programming,3,6
+How do I sort a list in descending order in Python?,Steps to get rid of a Python virtual environment,0,programming,1,4
+Fastest way to recover from a cold,Mac screenshot shortcut,0,howto,31,29
+What are the steps to set up Docker on an Ubuntu machine?,Git: remove last commit and throw away the changes,0,programming,9,6
+Explain photosynthesis in simple terms,Tell me the capital of France,0,knowledge,14,12
+Define cellular respiration,Germany's capital city is?,0,knowledge,14,12
+What is a primary key in SQL?,What is the way to sort a Python list from largest to smallest?,0,programming,8,1
+What is the way to sort a Python list from smallest to largest?,How do I reverse a string in Java?,0,programming,1,0
+At what temperature does water boil in Celsius?,Which writer is Pride and Prejudice by?,0,knowledge,16,13
+What's the easiest way to reverse a string using Python?,How do I install Docker on Windows?,0,programming,0,9
+I want to pause my subscription,How do I return my order?,0,support,33,35
+Distance between Earth and the Sun,What is the capital of France?,0,knowledge,15,12
+Python sort list descending,Steps to set up a Python virtual environment,0,programming,1,4
+Tell me the capital of Germany,Who first travelled to outer space?,0,knowledge,12,17
+Capture the screen on Windows,How do I write a good resume?,0,howto,29,28
+Seconds per day?,15% of 200 equals?,0,math,24,21
+How to make a Python venv?,How do I center a div horizontally with CSS?,0,programming,4,7
+"I want to update my email, how can I do it?",Downgrade account to Basic,0,support,32,36
+Python sort list ascending,What does HTTP status code 500 mean?,0,programming,1,5
+Define primary key (SQL),How are Python lists different from sets?,0,programming,8,2
+Load a CSV into a pandas DataFrame,Python code to test whether a number is even,0,programming,3,11
+Author of Romeo and Juliet?,Which planet is the smallest in our solar system?,0,knowledge,13,18
+What's the easiest way to reverse a string using Java?,What is the way to sort a Python list from smallest to largest?,0,programming,0,1
+How do I concentrate better while studying?,Fastest way to relieve a headache,0,howto,27,31
+Author of Pride and Prejudice?,Explain cellular respiration in simple terms,0,knowledge,13,14
+What is a primary key in SQL?,Java: how can I reverse a String?,0,programming,8,0
+What's the pandas function to export a DataFrame to csv?,Meaning of HTTP 404,0,programming,3,5
+How far is the Sun from the Earth?,Smallest planet in the solar system?,0,knowledge,15,18
+Python code to test whether a number is even,Big-O of binary search,0,programming,11,10
+What is 100 degrees Fahrenheit in Celsius?,Calculate 15 percent of 200,0,math,23,21
+Why does Earth have tides?,Who wrote Pride and Prejudice?,0,knowledge,19,13
+Python: how can I reverse a str?,What does HTTP status code 500 mean?,0,programming,0,5
+What causes the seasons on Earth?,Explain cellular respiration in simple terms,0,knowledge,19,14
+Seconds per day?,How many miles is 50 km?,0,math,24,20
+What are the steps to set up Docker on an Ubuntu machine?,How are Python lists different from sets?,0,programming,9,2
+How do I reset my password?,Upgrade account to Pro,0,support,32,36
+How do I sort a list in descending order in Python?,How are Python lists different from sets?,0,programming,1,2
+How do I reset my password?,"Can I get a refund, what's the policy?",0,support,32,34
+How far is the Moon from the Earth?,Which writer is Romeo and Juliet by?,0,knowledge,15,13
+Windows screenshot shortcut,How do I get rid of a headache quickly?,0,howto,29,31
+How to remove a Python venv?,Install Docker Ubuntu steps,0,programming,4,9
+Explain foreign key in a SQL database,How do I reverse a string in Java?,0,programming,8,0
+What is a 500 error?,What are the steps to set up Docker on an Ubuntu machine?,0,programming,5,9
+Big-O of binary search,Reverse a string in Python - how?,0,programming,10,0
+Square root of 144?,How many seconds are in an hour?,0,math,22,24
+How many miles is 50 km?,What is 25% of 200?,0,math,20,21
+Smallest planet in the solar system?,What is the boiling point of water in Celsius?,0,knowledge,18,16
+Compute the area of a circle whose radius is 3,How many seconds are in a day?,0,math,25,24
+What is a 404 error?,How to import CSV data using pandas?,0,programming,5,3
+Explain primary key in a SQL database,Big-O of linear search,0,programming,8,10
+Explain the reason for the seasons,Water boiling point °C,0,knowledge,19,16
+Distance between Earth and the Moon,Explain the reason for the seasons,0,knowledge,15,19
+How do I write a good cover letter?,How do I sleep better at night?,0,howto,28,27
+What is the capital of France?,How far is the Sun from the Earth?,0,knowledge,12,15
+"I forgot my password, how can I reset it?",How do I pause my subscription?,0,support,32,33
+First man on the Moon?,Distance between Earth and the Sun,0,knowledge,17,15
+Tips for writing a strong cover letter,How can I improve my concentration?,0,howto,28,27
+Explain primary key in a SQL database,How are Python lists different from tuples?,0,programming,8,2
+Is it safe to eat raw eggs?,How do I get rid of a cold quickly?,0,howto,30,31
+How do I take a screenshot on a Mac?,How do I write a good cover letter?,0,howto,29,28
+What is the difference between a list and a set in Python?,What's the easiest way to reverse a string using Python?,0,programming,2,0
+Git: revert last commit and keep the changes in my working tree,Steps to get rid of a Python virtual environment,0,programming,6,4
+Water freezing point °C,What is photosynthesis?,0,knowledge,16,14
+How do I get rid of a headache quickly?,What's the best way to poach eggs?,0,howto,31,26
+Convert 100 Fahrenheit to Celsius,What is the area of a circle with radius 3?,0,math,23,25
+What causes the tides on Earth?,Tell me the capital of France,0,knowledge,19,12
+How does photosynthesis work?,What is the freezing point of water in Celsius?,0,knowledge,14,16
+Python sort list descending,How do I install Docker on Ubuntu?,0,programming,1,9
+Save a pandas DataFrame as CSV,Python code to test whether a number is even,0,programming,3,11
+Meaning of HTTP 404,What is the time complexity of linear search?,0,programming,5,10
+100 C in F,What is 15% of 200?,0,math,23,21
+How do I undo the last git commit and discard my changes?,Python: how can I reverse a str?,0,programming,6,0
+Number of seconds in one hour,Square root of 169?,0,math,24,22
+What is a 500 error?,How to import CSV data using pandas?,0,programming,5,3
+Steps to set up a Python virtual environment,How do I write a DataFrame to a CSV file with pandas?,0,programming,4,3
+Who was the first person to go into space?,Explain the reason for the seasons,0,knowledge,17,19
+How to make a Python venv?,How do I sort a list in descending order in Python?,0,programming,4,1
+Can you safely eat raw eggs?,Mac screenshot shortcut,0,howto,30,29
+How can I improve my concentration?,Fastest way to relieve a headache,0,howto,27,31
+Give me an even number checker in Python,Java: how can I reverse a String?,0,programming,11,0
+Where can I see my order status?,What is your shipping policy?,0,support,35,34
+How do I get rid of a headache quickly?,How do I write a good cover letter?,0,howto,31,28
+Which planet is the smallest in our solar system?,First man in space?,0,knowledge,18,17
+At what temperature does water freeze in Celsius?,Which city is the capital of Germany?,0,knowledge,16,12
+Biggest planet in the solar system?,What is the capital of France?,0,knowledge,18,12
+What is the difference between a list and a tuple in Python?,Git: remove last commit and throw away the changes,0,programming,2,6
+What is the smallest planet in our solar system?,What is cellular respiration?,0,knowledge,18,14
+Convert 100 Celsius to Fahrenheit,What is 25% of 200?,0,math,23,21
+Who wrote Romeo and Juliet?,Water boiling point °C,0,knowledge,13,16
+Meaning of HTTP 500,How fast is binary search in terms of time complexity?,0,programming,5,10
+Biggest planet in the solar system?,What causes the tides on Earth?,0,knowledge,18,19
+What is a primary key in SQL?,What's the easiest way to reverse a string using Java?,0,programming,8,0
+Create venv python,Git: remove last commit and throw away the changes,0,programming,4,6
+Which city is the capital of Germany?,What causes the seasons on Earth?,0,knowledge,12,19
+What is a 500 error?,What is the time complexity of binary search?,0,programming,5,10
+How many seconds are in a day?,What is the square root of 169?,0,math,24,22
+How far is the Sun from the Earth?,What is the capital of France?,0,knowledge,15,12
+Number of seconds in one day,What is 100 degrees Celsius in Fahrenheit?,0,math,24,23
+What is the way to sort a Python list from smallest to largest?,Reverse a string in Python - how?,0,programming,1,0
+How do I write a good cover letter?,Windows screenshot shortcut,0,howto,28,29
+Steps to set up a Python virtual environment,Explain primary key in a SQL database,0,programming,4,8
+What is the difference between a list and a set in Python?,Define primary key (SQL),0,programming,2,8
+What is a foreign key in SQL?,What is the way to sort a Python list from largest to smallest?,0,programming,8,1
+Which writer is Romeo and Juliet by?,Water freezing point °C,0,knowledge,13,16
+Return my package,Steps to end my subscription plan,0,support,35,33
+Seconds per hour?,Convert 100 Celsius to Fahrenheit,0,math,24,23
+Convert 100 Fahrenheit to Celsius,Calculate 15 percent of 200,0,math,23,21
+What's the easiest way to reverse a string using Python?,What is the difference between a list and a tuple in Python?,0,programming,0,2
+How do I sort a list in ascending order in Python?,What's the pandas function to open a csv file?,0,programming,1,3
+What is the time complexity of binary search?,What is a foreign key in SQL?,0,programming,10,8
+How can I uncommit the most recent commit without losing changes?,How to make a Python venv?,0,programming,6,4
+How do I reverse a string in Python?,How are Python lists different from sets?,0,programming,0,2
+What is the time complexity of binary search?,How do I write a DataFrame to a CSV file with pandas?,0,programming,10,3
+How can I improve my concentration?,Capture the screen on macOS,0,howto,27,29
+Water freezing point °C,What is cellular respiration?,0,knowledge,16,14
+Water freezing point °C,What is the smallest planet in our solar system?,0,knowledge,16,18
+Java: how can I reverse a String?,What is the time complexity of linear search?,0,programming,0,10
+Seconds per day?,What is 15% of 200?,0,math,24,21
+Reverse a string in Python - how?,What is the way to sort a Python list from largest to smallest?,0,programming,0,1
+Why does Earth have tides?,Which writer is Pride and Prejudice by?,0,knowledge,19,13
+What is the time complexity of linear search?,How do I install Docker on Ubuntu?,0,programming,10,9
+What's the best way to horizontally center a div in CSS?,How do I undo the last git commit and discard my changes?,0,programming,7,6
+How are Python lists different from sets?,How do I create a virtual environment in Python?,0,programming,2,4
+How are Python lists different from tuples?,What is a 500 error?,0,programming,2,5
+How do I undo the last git commit but keep my changes?,Define primary key (SQL),0,programming,6,8
+Author of Romeo and Juliet?,Smallest planet in the solar system?,0,knowledge,13,18
+What is the boiling point of water in Celsius?,Which planet is the largest in our solar system?,0,knowledge,16,18
+What is 100 degrees Celsius in Fahrenheit?,50 kilometers in miles,0,math,23,20
+Which planet is the largest in our solar system?,Who wrote Pride and Prejudice?,0,knowledge,18,13
+CSS center a div horizontally,What is a 404 error?,0,programming,7,5
+Convert 50 km to miles,Square root of 169?,0,math,20,22
+Why does Earth have seasons?,Water freezing point °C,0,knowledge,19,16
+sqrt(144) = ?,Convert 50 km to miles,0,math,22,20
+Capture the screen on macOS,Tips for writing a strong resume,0,howto,29,28
+France's capital city is?,Who first stepped onto the lunar surface?,0,knowledge,12,17
+What is the capital of France?,What is the freezing point of water in Celsius?,0,knowledge,12,16
+Who was the first person to go into space?,What is the capital of Germany?,0,knowledge,17,12
+First man in space?,Author of Romeo and Juliet?,0,knowledge,17,13
+Explain list vs tuple in Python,Reverse a string in Java - how?,0,programming,2,0
+Python sort list ascending,What are the steps to set up Docker on an Ubuntu machine?,0,programming,1,9
+Is it not safe to eat raw chicken?,Capture the screen on Windows,0,howto,30,29
+At what temperature does water boil in Celsius?,First man in space?,0,knowledge,16,17
+How do I write a DataFrame to a CSV file with pandas?,Reverse a string in Java - how?,0,programming,3,0
+Define photosynthesis,Explain the reason for the seasons,0,knowledge,14,19
+What is the time complexity of linear search?,Define primary key (SQL),0,programming,10,8
+Steps to boil an egg,Capture the screen on macOS,0,howto,26,29
+Why can't you eat raw chicken?,Remedies to cure a cold fast,0,howto,30,31
+Why does Earth have seasons?,Which city is the capital of Germany?,0,knowledge,19,12
+Are raw eggs safe to eat?,How do I get rid of a headache quickly?,0,howto,30,31
+Is it not safe to eat raw chicken?,Capture the screen on macOS,0,howto,30,29
+How do I sleep better at night?,How do I poach an egg?,0,howto,27,26
+Is it not safe to eat raw chicken?,How do I get rid of a cold quickly?,0,howto,30,31
+How do I pause my subscription?,Where can I see my order status?,0,support,33,35
+What is a primary key in SQL?,Meaning of HTTP 500,0,programming,8,5
+What is your shipping policy?,How do I downgrade to the Basic plan?,0,support,34,36
+What's the easiest way to reverse a string using Python?,Explain list vs set in Python,0,programming,0,2
+How do I install Docker on Ubuntu?,What does HTTP status code 404 mean?,0,programming,9,5
+How do I undo the last git commit but keep my changes?,Python code to test whether a number is even,0,programming,6,11
+Git: revert last commit and keep the changes in my working tree,What's the easiest way to reverse a string using Java?,0,programming,6,0
+What is the freezing point of water in Celsius?,Why does Earth have seasons?,0,knowledge,16,19
+How can I delete the most recent commit including its changes?,Meaning of HTTP 404,0,programming,6,5
+How do I center a div vertically with CSS?,What does HTTP status code 500 mean?,0,programming,7,5
+Install Docker Ubuntu steps,What is a 404 error?,0,programming,9,5
+How do I read a CSV file with pandas?,What is the difference between a list and a tuple in Python?,0,programming,3,2
+Reverse a string in Java - how?,Meaning of HTTP 404,0,programming,0,5
+5 kilometers in miles,What is 100 degrees Celsius in Fahrenheit?,0,math,20,23
+What makes a resume good?,Is it safe to eat raw eggs?,0,howto,28,30
+Install Docker Ubuntu steps,What's the best way to horizontally center a div in CSS?,0,programming,9,7
+What is the smallest planet in our solar system?,Who first travelled to outer space?,0,knowledge,18,17
+At what temperature does water freeze in Celsius?,Who was the first person to walk on the Moon?,0,knowledge,16,17
+What is cellular respiration?,Explain the reason for ocean tides,0,knowledge,14,19
+Which writer is Romeo and Juliet by?,What is the boiling point of water in Celsius?,0,knowledge,13,16
+Which city is the capital of France?,Who wrote Pride and Prejudice?,0,knowledge,12,13
+Meaning of HTTP 404,What are the steps to set up Docker on a Windows machine?,0,programming,5,9
+How do I sort a list in ascending order in Python?,How do I undo the last git commit but keep my changes?,0,programming,1,6
+At what temperature does water freeze in Celsius?,Who was the first person to go into space?,0,knowledge,16,17
+What does HTTP status code 404 mean?,How do I sort a list in descending order in Python?,0,programming,5,1
+How do I take a screenshot on Windows?,Remedies to cure a cold fast,0,howto,29,31
+How far is the Moon from the Earth?,What is photosynthesis?,0,knowledge,15,14
+Python sort list descending,How to import CSV data using pandas?,0,programming,1,3
+How do I write a DataFrame to a CSV file with pandas?,Git: revert last commit and keep the changes in my working tree,0,programming,3,6
+How many miles is 50 km?,100 C in F,0,math,20,23
+Python sort list ascending,How to remove a Python venv?,0,programming,1,4
+What's the pandas function to export a DataFrame to csv?,Python code to test whether a number is even,0,programming,3,11
+Install Docker Windows steps,What is the way to sort a Python list from largest to smallest?,0,programming,9,1
+At what temperature does water boil in Celsius?,Tell me the capital of Germany,0,knowledge,16,12
+What is the freezing point of water in Celsius?,How far is the Moon from the Earth?,0,knowledge,16,15
+Install Docker Ubuntu steps,What is the way to sort a Python list from smallest to largest?,0,programming,9,1
+Which writer is Pride and Prejudice by?,Who was the first person to go into space?,0,knowledge,13,17
+Define foreign key (SQL),Write a Python function to check if a number is even,0,programming,8,11
+What causes the tides on Earth?,What is the capital of Germany?,0,knowledge,19,12
+Square root of 144?,15% of 200 equals?,0,math,22,21
+Who was the first person to walk on the Moon?,What is the distance from Earth to the Sun?,0,knowledge,17,15
+How to remove a Python venv?,What's the best way to vertically center a div in CSS?,0,programming,4,7
+Write a Python function to check if a number is even,Big-O of linear search,0,programming,11,10
+Python code to test whether a number is prime,What is the difference between a list and a set in Python?,0,programming,11,2
+Capture the screen on macOS,Remedies to cure a headache fast,0,howto,29,31
+What is 25% of 200?,Area of circle radius 7,0,math,21,25
+50 kilometers in miles,What is the area of a circle with radius 7?,0,math,20,25
+Python code to test whether a number is even,Create venv python,0,programming,11,4
+Explain list vs tuple in Python,How do I undo the last git commit but keep my changes?,0,programming,2,6
+What's the best way to vertically center a div in CSS?,What's the pandas function to export a DataFrame to csv?,0,programming,7,3
+What is the largest planet in our solar system?,Who first travelled to outer space?,0,knowledge,18,17
+Biggest planet in the solar system?,Who wrote Pride and Prejudice?,0,knowledge,18,13
+What is the way to sort a Python list from smallest to largest?,What is the time complexity of binary search?,0,programming,1,10
+What is 25% of 200?,sqrt(169) = ?,0,math,21,22
+What is the capital of Germany?,Who first travelled to outer space?,0,knowledge,12,17
+Git: remove last commit and throw away the changes,How do I reverse a string in Python?,0,programming,6,0
+Tips for writing a strong cover letter,Capture the screen on Windows,0,howto,28,29
+sqrt(169) = ?,Compute the area of a circle whose radius is 3,0,math,22,25
+How many seconds are in a day?,50 kilometers in miles,0,math,24,20
+What's the easiest way to reverse a string using Java?,How do I create a virtual environment in Python?,0,programming,0,4
+How do I return my order?,Can I downgrade my plan to Basic?,0,support,35,36
+What's the best way to poach eggs?,Fastest way to recover from a cold,0,howto,26,31
+Meaning of HTTP 500,Big-O of linear search,0,programming,5,10
+Give me a prime number checker in Python,CSS center a div horizontally,0,programming,11,7
+How can I uncommit the most recent commit without losing changes?,How do I reverse a string in Java?,0,programming,6,0
+What is your refund policy?,Steps to change the email on my account,0,support,34,32
+How do I center a div vertically with CSS?,What are the steps to set up Docker on an Ubuntu machine?,0,programming,7,9
+How do I sort a list in descending order in Python?,How do I undo the last git commit but keep my changes?,0,programming,1,6
+How do I take a screenshot on a Mac?,How do I concentrate better while studying?,0,howto,29,27
+Big-O of linear search,How are Python lists different from tuples?,0,programming,10,2
+Git: revert last commit and keep the changes in my working tree,How to make a Python venv?,0,programming,6,4
+How do I sort a list in ascending order in Python?,How to import CSV data using pandas?,0,programming,1,3
+How far is the Sun from the Earth?,Explain photosynthesis in simple terms,0,knowledge,15,14
+What does HTTP status code 500 mean?,Python code to test whether a number is prime,0,programming,5,11
+Number of seconds in one day,15% of 200 equals?,0,math,24,21
+Create venv python,CSS center a div vertically,0,programming,4,7
+How do I write a good resume?,How do I take a screenshot on a Mac?,0,howto,28,29
+Convert 100 Celsius to Fahrenheit,sqrt(169) = ?,0,math,23,22
+Compute the area of a circle whose radius is 7,Seconds per hour?,0,math,25,24
+Author of Romeo and Juliet?,Explain the reason for the seasons,0,knowledge,13,19
+Author of Romeo and Juliet?,Explain cellular respiration in simple terms,0,knowledge,13,14
+Define primary key (SQL),What's the best way to vertically center a div in CSS?,0,programming,8,7
+What causes the seasons on Earth?,France's capital city is?,0,knowledge,19,12
+Square root of 169?,Compute the area of a circle whose radius is 7,0,math,22,25
+Python code to test whether a number is prime,What is the way to sort a Python list from largest to smallest?,0,programming,11,1
+Which city is the capital of Germany?,Why does Earth have seasons?,0,knowledge,12,19
+What is the difference between a list and a set in Python?,How do I read a CSV file with pandas?,0,programming,2,3
+Tips for better sleep,What makes a resume good?,0,howto,27,28
+What is the freezing point of water in Celsius?,How far is the Sun from the Earth?,0,knowledge,16,15
+Which city is the capital of Germany?,What causes the tides on Earth?,0,knowledge,12,19
+How do I get rid of a cold quickly?,Is raw chicken unsafe to eat?,0,howto,31,30
+Explain list vs set in Python,Save a pandas DataFrame as CSV,0,programming,2,3
+CSS center a div horizontally,Big-O of binary search,0,programming,7,10
+How do I delete a virtual environment in Python?,Explain list vs set in Python,0,programming,4,2
+Fastest way to recover from a cold,How can I improve my concentration?,0,howto,31,27
+What is the boiling point of water in Celsius?,How far is the Sun from the Earth?,0,knowledge,16,15
+Convert 50 km to miles,Seconds per hour?,0,math,20,24
+What is the square root of 169?,How many miles is 5 km?,0,math,22,20
+How are Python lists different from sets?,How can I delete the most recent commit including its changes?,0,programming,2,6
+How do I sleep better at night?,How do I get rid of a headache quickly?,0,howto,27,31
+Big-O of binary search,Define foreign key (SQL),0,programming,10,8
+Reverse a string in Python - how?,What is the difference between a list and a tuple in Python?,0,programming,0,2
+What's the easiest way to reverse a string using Java?,Python code to test whether a number is prime,0,programming,0,11
+Capture the screen on Windows,How do I sleep better at night?,0,howto,29,27
+What is a 404 error?,What's the pandas function to export a DataFrame to csv?,0,programming,5,3
+Tell me the capital of France,What is photosynthesis?,0,knowledge,12,14
+What's the policy on delivery and shipping?,Can I downgrade my plan to Basic?,0,support,34,36
+How do I change my email address?,How do I upgrade to the Pro plan?,0,support,32,36
+Track my package,How do I reset my password?,0,support,35,32
+CSS center a div vertically,What is a foreign key in SQL?,0,programming,7,8
+"I want to update my email, how can I do it?",Steps to temporarily suspend my subscription plan,0,support,32,33
+CSS center a div horizontally,How do I sort a list in ascending order in Python?,0,programming,7,1
+Give me an even number checker in Python,Install Docker Windows steps,0,programming,11,9
+Java: how can I reverse a String?,How do I sort a list in descending order in Python?,0,programming,0,1
+What is the difference between a list and a tuple in Python?,Steps to get rid of a Python virtual environment,0,programming,2,4
+What is 100 degrees Fahrenheit in Celsius?,What is 15% of 200?,0,math,23,21
+Number of seconds in one day,What is the square root of 169?,0,math,24,22
+What is the largest planet in our solar system?,What is the distance from Earth to the Moon?,0,knowledge,18,15
+25% of 200 equals?,What is 100 degrees Fahrenheit in Celsius?,0,math,21,23
+Calculate 25 percent of 200,50 kilometers in miles,0,math,21,20
+How do I install Docker on Windows?,What is a foreign key in SQL?,0,programming,9,8
+What is the time complexity of linear search?,Steps to set up a Python virtual environment,0,programming,10,4
+Explain the reason for ocean tides,Water boiling point °C,0,knowledge,19,16
+Meaning of HTTP 404,Give me a prime number checker in Python,0,programming,5,11
+Who first travelled to outer space?,What is the boiling point of water in Celsius?,0,knowledge,17,16
+What is the capital of Germany?,What is the largest planet in our solar system?,0,knowledge,12,18
+What is a primary key in SQL?,How do I read a CSV file with pandas?,0,programming,8,3
+What is a foreign key in SQL?,Python: how can I reverse a str?,0,programming,8,0
+How are Python lists different from sets?,What is a 500 error?,0,programming,2,5
+What does HTTP status code 500 mean?,How do I sort a list in ascending order in Python?,0,programming,5,1
+Define cellular respiration,What is the freezing point of water in Celsius?,0,knowledge,14,16
+How do I sort a list in descending order in Python?,What is a foreign key in SQL?,0,programming,1,8
+What is your shipping policy?,"I forgot my password, how can I reset it?",0,support,34,32
+What are the steps to set up Docker on a Windows machine?,Write a Python function to check if a number is prime,0,programming,9,11
+How do I write a good resume?,Remedies to cure a headache fast,0,howto,28,31
+Square root of 144?,How many seconds are in a day?,0,math,22,24
+How do I undo the last git commit and discard my changes?,Reverse a string in Java - how?,0,programming,6,0
+What causes the seasons on Earth?,Biggest planet in the solar system?,0,knowledge,19,18
+How do I sort a list in descending order in Python?,How do I center a div horizontally with CSS?,0,programming,1,7
+What is the area of a circle with radius 3?,15% of 200 equals?,0,math,25,21
+What is the distance from Earth to the Moon?,What is the capital of Germany?,0,knowledge,15,12
+How are Python lists different from tuples?,Define foreign key (SQL),0,programming,2,8
+Python sort list ascending,How do I read a CSV file with pandas?,0,programming,1,3
+What's the easiest way to reverse a string using Python?,Give me a prime number checker in Python,0,programming,0,11
+What is your shipping policy?,Steps to change a forgotten password,0,support,34,32
+How do I install Docker on Ubuntu?,Python: how can I reverse a str?,0,programming,9,0
+What is a 500 error?,What is the difference between a list and a tuple in Python?,0,programming,5,2
+Seconds per hour?,What is the square root of 169?,0,math,24,22

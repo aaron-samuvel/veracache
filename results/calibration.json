@@ -1,0 +1,65 @@
+{
+  "embed_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "confidence": 0.95,
+  "method": "clopper_pearson",
+  "target": "per_request",
+  "budgets": {
+    "0.01": {
+      "global": {
+        "threshold": 0.955,
+        "budget": 0.01,
+        "confidence": 0.95,
+        "method": "clopper_pearson",
+        "n_hits": 698,
+        "n_false_hits": 69,
+        "empirical_error": 0.0069,
+        "upper_bound_error": 0.008424188156133591,
+        "hit_rate": 0.0698,
+        "recall": 0.16958748988945807,
+        "feasible": true,
+        "n_pairs": 10000,
+        "target": "per_request"
+      },
+      "categories": {},
+      "source": "qqp (10000 pairs, guarded)"
+    },
+    "0.02": {
+      "global": {
+        "threshold": 0.93,
+        "budget": 0.02,
+        "confidence": 0.95,
+        "method": "clopper_pearson",
+        "n_hits": 1145,
+        "n_false_hits": 155,
+        "empirical_error": 0.0155,
+        "upper_bound_error": 0.017690056955550534,
+        "hit_rate": 0.1145,
+        "recall": 0.2669183068212456,
+        "feasible": true,
+        "n_pairs": 10000,
+        "target": "per_request"
+      },
+      "categories": {},
+      "source": "qqp (10000 pairs, guarded)"
+    },
+    "0.05": {
+      "global": {
+        "threshold": 0.875,
+        "budget": 0.05,
+        "confidence": 0.95,
+        "method": "clopper_pearson",
+        "n_hits": 2190,
+        "n_false_hits": 442,
+        "empirical_error": 0.0442,
+        "upper_bound_error": 0.04773057484306388,
+        "hit_rate": 0.219,
+        "recall": 0.471286060932866,
+        "feasible": true,
+        "n_pairs": 10000,
+        "target": "per_request"
+      },
+      "categories": {},
+      "source": "qqp (10000 pairs, guarded)"
+    }
+  }
+}

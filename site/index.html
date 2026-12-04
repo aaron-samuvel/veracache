@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeraCache — Error-Bounded Semantic Caching for Local LLM APIs</title>
+<meta name="description" content="VeraCache: an error-bounded semantic caching framework for local LLM APIs (FastAPI + pgvector + Ollama). MCA research project.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">MCA Sem III Research Project · SIES College of Management Studies</p>
+    <h1>VeraCache</h1>
+    <p class="sub">An Error-Bounded Semantic Caching Framework for Local LLM APIs</p>
+    <p class="lead">A drop-in, OpenAI-compatible proxy that reuses answers to <em>semantically similar</em> prompts,
+      but picks its similarity threshold <strong>statistically</strong>, so the share of wrong cached answers stays under
+      an error budget you choose (1&nbsp;%, 2&nbsp;%, 5&nbsp;%).</p>
+    <p class="cta"><a class="btn" href="https://github.com/aaron-samuvel/veracache">View code on GitHub</a>
+      <a class="btn ghost" href="#results">Measured results</a> <a class="btn ghost" href="#demo">Replay demo</a></p>
+    <div id="headline" class="stats"></div>
+  </div>
+</header>
+
+<main class="wrap">
+<section id="problem">
+  <h2>The problem</h2>
+  <p>LLM calls are slow and cost money (or CPU time on a laptop). Many prompts repeat with different wording:
+    <q>How do I reset my password?</q> vs <q>I forgot my password, how can I reset it?</q>. A <em>semantic cache</em>
+    serves the stored answer when two prompts' embeddings are close enough. The catch is the threshold: too low and users get
+    <strong>wrong answers</strong> (<q>Convert 5 km to miles</q> → answer for 50 km). Too high and you save almost nothing.
+    Fixed thresholds such as 0.80 or 0.90 are guesses. VeraCache <strong>calibrates</strong> the threshold from labelled data with a
+    confidence bound and adds cheap lexical safety guards.</p>
+</section>
+
+<section id="architecture">
+  <h2>Architecture</h2>
+  <pre class="mermaid">
+flowchart LR
+  C[Client / app<br/>OpenAI SDK] -->|POST /v1/chat/completions| P[VeraCache proxy<br/>FastAPI]
+  P --> G1{Time-sensitive?<br/>bypass header?}
+  G1 -- yes --> L
+  G1 -- no --> X[Exact match<br/>sha256]
+  X -- hit --> R[Cached answer<br/>+ X-VeraCache headers]
+  X -- miss --> E[Embed prompt<br/>MiniLM-L6 ONNX / nomic-embed-text]
+  E --> V[(pgvector HNSW<br/>cosine · or SQLite)]
+  V --> T{sim ≥ τ&#40;ε&#41; ?<br/>guards pass?}
+  T -- yes --> R
+  T -- no --> L[Ollama LLM<br/>llama3.2:1b]
+  L --> S[Store answer + tokens + TTL] --> V
+  K[Calibrator<br/>Clopper-Pearson UCB<br/>fixed-sequence test] -. τ per error budget ε .-> T
+  </pre>
+  <div class="grid3">
+    <div class="card"><h3>1 · Calibrate</h3><p>From labelled pairs, scan thresholds from strict to lenient and keep the lowest τ whose 95&nbsp;% Clopper-Pearson
+      upper bound on the wrong-answer rate is ≤ ε (Learn-then-Test style fixed-sequence testing).</p></div>
+    <div class="card"><h3>2 · Guard</h3><p>Even above τ, a hit is vetoed if numbers, named entities, negation, antonyms or entity order differ, and
+      time-sensitive prompts (<q>today</q>, <q>latest</q>, <q>weather</q>…) are never cached.</p></div>
+    <div class="card"><h3>3 · Serve</h3><p>OpenAI-compatible API. Every response says <code>X-VeraCache: HIT_EXACT | HIT_SEMANTIC | MISS | BYPASS</code>,
+      the similarity, the threshold and the latency. <code>/health</code> and <code>/metrics</code> are included.</p></div>
+  </div>
+</section>
+
+<section id="results">
+  <h2>Measured results</h2>
+  <p class="note">Every number on this page is loaded from <code>data/results.json</code>, which
+    <code>scripts/build_site_data.py</code> generates from the CSV/JSON files the evaluation scripts wrote.
+    Hardware: 8-core CPU VM, no GPU. Embeddings: all-MiniLM-L6-v2 (ONNX, CPU). LLM: llama3.2:1b via Ollama.</p>
+  <h3>Datasets</h3>
+  <div id="datasets"></div>
+  <h3>Calibration on public paraphrase datasets (50 random 50/50 calibrate/test splits)</h3>
+  <p>The threshold is chosen on one half and checked on the other half. <em>Error</em> = wrong cached answers per request.</p>
+  <div id="calib"></div>
+  <h3>Strategies on the held-out LLM-style workload</h3>
+  <div id="strategies"></div>
+  <h3>End-to-end benchmark through the live proxy</h3>
+  <div id="bench"></div>
+  <div class="charts">
+    <figure><img src="assets/threshold_qqp.png" alt="QQP threshold sweep"><figcaption>QQP: threshold vs hit / error rates</figcaption></figure>
+    <figure><img src="assets/threshold_workload_stream.png" alt="Workload threshold sweep"><figcaption>Workload stream: guards cut wrong answers</figcaption></figure>
+    <figure><img src="assets/strategies_workload.png" alt="Strategy comparison"><figcaption>Strategy comparison</figcaption></figure>
+    <figure><img src="assets/latency_distribution.png" alt="Latency distribution"><figcaption>Measured latency: hit vs miss vs no cache</figcaption></figure>
+    <figure><img src="assets/threshold_paws.png" alt="PAWS threshold sweep"><figcaption>PAWS (adversarial word swaps): embeddings alone cannot separate them</figcaption></figure>
+    <figure><img src="assets/threshold_mrpc.png" alt="MRPC threshold sweep"><figcaption>MRPC news paraphrases</figcaption></figure>
+  </div>
+</section>
+
+<section id="explorer">
+  <h2>Interactive threshold explorer <span class="tag">real recorded data</span></h2>
+  <p>Move the slider to replay the recorded threshold sweep on the held-out workload stream (<span id="nreq"></span> requests).
+    Nothing is computed live. These are the measured rates at each threshold.</p>
+  <label>threshold τ = <b id="tval">0.90</b> <input id="tslider" type="range" min="0.70" max="0.98" step="0.01" value="0.90"></label>
+  <label class="chk"><input type="checkbox" id="gchk" checked> with VeraCache guards</label>
+  <div class="bars" id="tbars"></div>
+</section>
+
+<section id="demo">
+  <h2>Replay demo <span class="tag">recorded from a real run</span></h2>
+  <p>This replays, in order, the requests the live proxy actually served during the benchmark
+    (llama3.2:1b on CPU, pgvector, error budget ε = <span id="dbudget"></span>). Latencies are the real measured ones.
+    The page itself calls no LLM, because GitHub Pages is static.</p>
+  <div class="controls"><button id="play">▶ Play</button> <button id="step">Step</button> <button id="reset">Reset</button>
+    speed <select id="speed"><option value="1">1×</option><option value="10" selected>10×</option><option value="100">100×</option></select></div>
+  <div class="counters" id="counters"></div>
+  <div class="log" id="log"></div>
+</section>
+
+<section id="setup">
+  <h2>Run it yourself</h2>
+  <div class="grid2">
+    <div class="card"><h3>Windows 11 laptop (8&nbsp;GB RAM)</h3>
+<pre><code># 1. Install Python 3.12 and Ollama for Windows
+winget install Python.Python.3.12
+# Ollama: https://ollama.com/download/windows
+git clone https://github.com/aaron-samuvel/veracache
+cd veracache
+powershell -ExecutionPolicy Bypass -File scripts\setup.ps1
+# edit .env: DATABASE_URL=postgresql://user:pass@127.0.0.1:15432/veracache
+#   or zero-setup: DATABASE_URL=sqlite:///veracache.db
+powershell -ExecutionPolicy Bypass -File scripts\run.ps1</code></pre></div>
+    <div class="card"><h3>Linux (Debian / Ubuntu)</h3>
+<pre><code>curl -fsSL https://ollama.com/install.sh | sh
+git clone https://github.com/aaron-samuvel/veracache
+cd veracache
+bash scripts/setup.sh --with-postgres   # or omit and use SQLite
+bash scripts/run.sh
+# optional Docker path for Postgres only:
+docker compose up -d db</code></pre></div>
+  </div>
+  <h3>Use it like OpenAI</h3>
+<pre><code>curl -s http://127.0.0.1:8000/v1/chat/completions -H 'content-type: application/json' \
+  -d '{"messages":[{"role":"user","content":"How do I reset my password?"}]}' -D - | grep -i x-veracache
+# headers: X-VeraCache-Bypass: 1 · X-VeraCache-Error-Budget: 0.01 · X-VeraCache-Category: support</code></pre>
+</section>
+
+<section id="limits">
+  <h2>Limitations (honest)</h2>
+  <ul>
+    <li>The bound holds only if live traffic resembles the calibration data. QQP-calibrated thresholds <strong>without the v2 guards</strong>
+      exceeded the 1&nbsp;% and 2&nbsp;% budgets on the workload (domain shift); see the ablation rows.</li>
+    <li>The v2 guards (antonym and entity-order) were added after error analysis of the workload, so their workload gains are optimistic.
+      Their effect on PAWS, an independent dataset that was not used to design them, is reported separately.</li>
+    <li>The workload is synthetic (37 hand-written near-miss families) and small. Correctness is judged by intent labels, not by grading LLM answers.</li>
+    <li>Pair datasets are a proxy for live traffic. QQP labels are noisy.</li>
+  </ul>
+</section>
+</main>
+<footer class="wrap"><p>VeraCache · Aaron Samuvel · MCA 2025-27 · Mentor: Dr. L. S. Swasthimathi · MIT licence</p></footer>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  mermaid.initialize({ startOnLoad: true, theme: "neutral" });
+</script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Runtime (proxy). Pinned versions tested on Linux (Python 3.11-3.13) via CI.
+fastapi==0.165.1
+uvicorn[standard]==0.55.0
+httpx==0.29.0
+pydantic==2.14.4
+pydantic-settings==2.16.4
+python-dotenv==1.2.4
+numpy==2.5.5
+scipy==1.18.1
+psycopg[binary,pool]==3.3.9
+psycopg-pool==3.3.3
+pgvector==0.5.1
+# CPU embeddings via ONNX Runtime (no PyTorch). Not needed if EMBED_BACKEND=ollama.
+fastembed==0.9.1

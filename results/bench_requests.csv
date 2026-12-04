@@ -1,0 +1,423 @@
+status,similarity,threshold,reason,matched,server_ms,client_ms,prompt_tokens,completion_tokens,phase,i,prompt,intent,category,correct
+BYPASS,,0.93,client_bypass,,5560.97,5565.475155002787,34,128,baseline_no_cache,0,How do I take a screenshot on Windows?,f29a,howto,
+BYPASS,,0.93,client_bypass,,2120.43,2122.4275220010895,29,128,baseline_no_cache,1,Tips for better focus,f27b,howto,
+BYPASS,,0.93,client_bypass,,2170.7,2172.224363996065,31,128,baseline_no_cache,2,I want to pause my subscription,f33b,support,
+BYPASS,,0.93,client_bypass,,2101.84,2104.455909007811,33,128,baseline_no_cache,3,What is the weather today in Mumbai?,ts0,time_sensitive,
+BYPASS,,0.93,client_bypass,,2227.03,2228.62945801171,33,128,baseline_no_cache,4,Remedies to cure a headache fast,f31b,howto,
+BYPASS,,0.93,client_bypass,,2044.72,2046.4720570016652,29,128,baseline_no_cache,5,Install Docker Windows steps,f09b,programming,
+BYPASS,,0.93,client_bypass,,2131.19,2132.7853870025137,38,128,baseline_no_cache,6,What's the best way to vertically center a div in CSS?,f07b,programming,
+BYPASS,,0.93,client_bypass,,2094.18,2095.807293007965,35,128,baseline_no_cache,7,How do I take a screenshot on a Mac?,f29b,howto,
+BYPASS,,0.93,client_bypass,,2073.97,2075.4356879915576,32,128,baseline_no_cache,8,Load a CSV into a pandas DataFrame,f03a,programming,
+BYPASS,,0.93,client_bypass,,2243.28,2245.5650749907363,34,128,baseline_no_cache,9,What does HTTP status code 500 mean?,f05b,programming,
+BYPASS,,0.93,client_bypass,,1811.3,1813.1663590029348,31,93,baseline_no_cache,10,Distance between Earth and the Sun,f15b,knowledge,
+BYPASS,,0.93,client_bypass,,3770.97,3772.9661379999015,35,128,baseline_no_cache,11,How do I read a CSV file with pandas?,f03a,programming,
+BYPASS,,0.93,client_bypass,,209.37,211.2951909948606,28,11,baseline_no_cache,12,Return my package,f35b,support,
+BYPASS,,0.93,client_bypass,,2625.14,2627.3937590012792,33,128,baseline_no_cache,13,What causes the tides on Earth?,f19b,knowledge,
+BYPASS,,0.93,client_bypass,,2550.65,2552.932307997253,32,128,baseline_no_cache,14,Fastest way to relieve a headache,f31b,howto,
+BYPASS,,0.93,client_bypass,,1352.3,1354.2249950114638,31,79,baseline_no_cache,15,Convert 100 Celsius to Fahrenheit,f23b,math,
+BYPASS,,0.93,client_bypass,,2447.49,2449.488821992418,35,128,baseline_no_cache,16,How do I get rid of a cold quickly?,f31a,howto,
+BYPASS,,0.93,client_bypass,,2456.77,2458.715917004156,38,128,baseline_no_cache,17,What are the steps to set up Docker on an Ubuntu machine?,f09a,programming,
+BYPASS,,0.93,client_bypass,,2043.06,2044.517995993374,32,128,baseline_no_cache,18,What causes the seasons on Earth?,f19a,knowledge,
+BYPASS,,0.93,client_bypass,,2082.37,2083.927654006402,30,128,baseline_no_cache,19,CSS center a div vertically,f07b,programming,
+BYPASS,,0.93,client_bypass,,2688.36,2689.8691989918007,32,128,baseline_no_cache,20,What is a 500 error?,f05b,programming,
+BYPASS,,0.93,client_bypass,,2993.17,2994.8617659974843,37,101,baseline_no_cache,21,What is the area of a circle with radius 7?,f25b,math,
+BYPASS,,0.93,client_bypass,,3638.83,3640.517830994213,32,128,baseline_no_cache,22,Steps to temporarily suspend my subscription plan,f33b,support,
+BYPASS,,0.93,client_bypass,,3816.13,3818.5251249960857,31,128,baseline_no_cache,23,Who won the match yesterday?,ts3,time_sensitive,
+BYPASS,,0.93,client_bypass,,4358.42,4360.325874004047,38,128,baseline_no_cache,24,What's the best way to vertically center a div in CSS?,f07b,programming,
+BYPASS,,0.93,client_bypass,,3777.74,3779.615310995723,34,128,baseline_no_cache,25,Python code to test whether a number is prime,f11a,programming,
+BYPASS,,0.93,client_bypass,,4123.75,4126.054642998497,33,128,baseline_no_cache,26,What's the latest news on AI?,ts1,time_sensitive,
+BYPASS,,0.93,client_bypass,,983.68,985.3277020010864,31,35,baseline_no_cache,27,Who wrote Romeo and Juliet?,f13a,knowledge,
+BYPASS,,0.93,client_bypass,,4789.84,4792.743805999635,34,128,baseline_no_cache,28,Python code to test whether a number is prime,f11a,programming,
+BYPASS,,0.93,client_bypass,,2366.82,2369.538148996071,37,88,baseline_no_cache,29,What is the area of a circle with radius 3?,f25a,math,
+BYPASS,,0.93,client_bypass,,3462.28,3464.3383030052064,33,128,baseline_no_cache,30,Give me an even number checker in Python,f11b,programming,
+BYPASS,,0.93,client_bypass,,2596.38,2598.2147629983956,35,85,baseline_no_cache,31,Who was the first person to go into space?,f17b,knowledge,
+BYPASS,,0.93,client_bypass,,5561.01,5562.6293560053455,29,128,baseline_no_cache,32,Install Docker Ubuntu steps,f09a,programming,
+BYPASS,,0.93,client_bypass,,5528.55,5533.237966999877,31,128,baseline_no_cache,33,Any breaking news right now?,ts7,time_sensitive,
+BYPASS,,0.93,client_bypass,,1721.42,1722.9105660080677,33,58,baseline_no_cache,34,Who first stepped onto the lunar surface?,f17a,knowledge,
+BYPASS,,0.93,client_bypass,,5219.54,5221.062644006452,30,128,baseline_no_cache,35,Capture the screen on Windows,f29a,howto,
+BYPASS,,0.93,client_bypass,,4058.89,4060.4974279995076,33,128,baseline_no_cache,36,How do I sleep better at night?,f27a,howto,
+BYPASS,,0.93,client_bypass,,4881.76,4890.149333994486,34,128,baseline_no_cache,37,What does HTTP status code 500 mean?,f05b,programming,
+BYPASS,,0.93,client_bypass,,462.87,464.59283199510537,31,11,baseline_no_cache,38,Author of Romeo and Juliet?,f13a,knowledge,
+BYPASS,,0.93,client_bypass,,1694.61,1696.208763998584,32,47,baseline_no_cache,39,How do I cancel my subscription?,f33a,support,
+BYPASS,,0.93,client_bypass,,4189.74,4191.570982002304,35,128,baseline_no_cache,40,How do I read a CSV file with pandas?,f03a,programming,
+BYPASS,,0.93,client_bypass,,5474.42,5476.1336560040945,32,128,baseline_no_cache,41,What is a 500 error?,f05b,programming,
+BYPASS,,0.93,client_bypass,,2623.85,2625.482650997583,32,128,baseline_no_cache,42,How can I improve my concentration?,f27b,howto,
+BYPASS,,0.93,client_bypass,,642.81,645.1872510078829,34,36,baseline_no_cache,43,How far is the Sun from the Earth?,f15b,knowledge,
+BYPASS,,0.93,client_bypass,,1344.1,1346.0069400025532,30,68,baseline_no_cache,44,First man in space?,f17b,knowledge,
+BYPASS,,0.93,client_bypass,,419.07,420.5486199934967,33,17,baseline_no_cache,45,Which writer is Romeo and Juliet by?,f13a,knowledge,
+BYPASS,,0.93,client_bypass,,4207.0,4213.126921997173,32,128,baseline_no_cache,46,Fastest way to relieve a headache,f31b,howto,
+BYPASS,,0.93,client_bypass,,2995.47,3001.3916049938416,35,95,baseline_no_cache,47,What is the distance from Earth to the Moon?,f15a,knowledge,
+BYPASS,,0.93,client_bypass,,4311.56,4313.4155470033875,33,128,baseline_no_cache,48,How to import CSV data using pandas?,f03a,programming,
+BYPASS,,0.93,client_bypass,,4196.64,4202.231698989635,31,128,baseline_no_cache,49,Meaning of HTTP 404,f05a,programming,
+BYPASS,,0.93,client_bypass,,2972.76,2975.043147991528,33,128,baseline_no_cache,50,How do I concentrate better while studying?,f27b,howto,
+BYPASS,,0.93,client_bypass,,2419.31,2421.2052289949497,29,128,baseline_no_cache,51,100 C in F,f23b,math,
+BYPASS,,0.93,client_bypass,,2298.48,2300.1386629912304,32,128,baseline_no_cache,52,Where can I start a return?,f35b,support,
+BYPASS,,0.93,client_bypass,,2789.06,2791.5173009969294,33,128,baseline_no_cache,53,How can I improve my sleep quality?,f27a,howto,
+BYPASS,,0.93,client_bypass,,3719.19,3720.6878129945835,28,128,baseline_no_cache,54,Track my package,f35a,support,
+BYPASS,,0.93,client_bypass,,4050.91,4052.6761609944515,33,128,baseline_no_cache,55,What's the latest news on AI?,ts1,time_sensitive,
+BYPASS,,0.93,client_bypass,,2434.52,2440.280053007882,30,68,baseline_no_cache,56,First man in space?,f17b,knowledge,
+BYPASS,,0.93,client_bypass,,3291.88,3293.8533699925756,37,88,baseline_no_cache,57,What is the area of a circle with radius 3?,f25a,math,
+BYPASS,,0.93,client_bypass,,4133.37,4135.305749005056,33,128,baseline_no_cache,58,How can I improve my sleep quality?,f27a,howto,
+BYPASS,,0.93,client_bypass,,2817.08,2819.1760659974534,28,128,baseline_no_cache,59,Mac screenshot shortcut,f29b,howto,
+BYPASS,,0.93,client_bypass,,2091.41,2093.4430890047224,36,96,baseline_no_cache,60,Compute the area of a circle whose radius is 3,f25a,math,
+BYPASS,,0.93,client_bypass,,4418.68,4420.322873003897,33,128,baseline_no_cache,61,Fastest way to recover from a cold,f31a,howto,
+BYPASS,,0.93,client_bypass,,4594.75,4596.261155005777,34,128,baseline_no_cache,62,What does HTTP status code 500 mean?,f05b,programming,
+BYPASS,,0.93,client_bypass,,4431.31,4432.869212992955,38,128,baseline_no_cache,63,What are the steps to set up Docker on a Windows machine?,f09b,programming,
+BYPASS,,0.93,client_bypass,,3386.08,3387.6885960053187,35,98,baseline_no_cache,64,What is the distance from Earth to the Sun?,f15b,knowledge,
+BYPASS,,0.93,client_bypass,,1008.13,1009.7224740020465,34,36,baseline_no_cache,65,How far is the Sun from the Earth?,f15b,knowledge,
+BYPASS,,0.93,client_bypass,,2531.73,2533.2006469980115,30,128,baseline_no_cache,66,Capture the screen on macOS,f29b,howto,
+BYPASS,,0.93,client_bypass,,2635.44,2636.828760994831,32,128,baseline_no_cache,67,What is a 500 error?,f05b,programming,
+BYPASS,,0.93,client_bypass,,3272.18,3273.7823910138104,35,98,baseline_no_cache,68,What is the distance from Earth to the Sun?,f15b,knowledge,
+BYPASS,,0.93,client_bypass,,1259.53,1261.1488760012435,31,35,baseline_no_cache,69,Who wrote Romeo and Juliet?,f13a,knowledge,
+BYPASS,,0.93,client_bypass,,4293.88,4295.614779999596,35,128,baseline_no_cache,70,How do I center a div vertically with CSS?,f07b,programming,
+BYPASS,,0.93,client_bypass,,1278.46,1284.2117300024256,32,41,baseline_no_cache,71,Calculate 15 percent of 200,f21a,math,
+BYPASS,,0.93,client_bypass,,4632.14,4634.914121998008,35,128,baseline_no_cache,72,How do I center a div horizontally with CSS?,f07a,programming,
+BYPASS,,0.93,client_bypass,,3614.7,3617.238349004765,32,128,baseline_no_cache,73,Explain the reason for the seasons,f19a,knowledge,
+BYPASS,,0.93,client_bypass,,2631.98,2633.7084120023064,36,128,baseline_no_cache,74,What is the USD to INR exchange rate today?,ts6,time_sensitive,
+BYPASS,,0.93,client_bypass,,2341.99,2343.677425000351,31,128,baseline_no_cache,75,I want to cancel my subscription,f33a,support,
+BYPASS,,0.93,client_bypass,,3676.13,3677.8907920088386,36,128,baseline_no_cache,76,What is the USD to INR exchange rate today?,ts6,time_sensitive,
+BYPASS,,0.93,client_bypass,,4238.03,4239.549246005481,33,128,baseline_no_cache,77,How do I sleep better at night?,f27a,howto,
+BYPASS,,0.93,client_bypass,,4327.31,4333.0724589905,32,128,baseline_no_cache,78,How do I return my order?,f35b,support,
+BYPASS,,0.93,client_bypass,,3129.59,3138.8841980078723,34,101,baseline_no_cache,79,What time is it in London right now?,ts4,time_sensitive,
+BYPASS,,0.93,client_bypass,,1281.79,1283.433871998568,32,42,baseline_no_cache,80,Calculate 15 percent of 200,f21a,math,
+BYPASS,,0.93,client_bypass,,2616.55,2618.3524949883576,31,128,baseline_no_cache,81,Meaning of HTTP 404,f05a,programming,
+BYPASS,,0.93,client_bypass,,367.37,368.74711100244895,33,17,baseline_no_cache,82,Who wrote Pride and Prejudice?,f13b,knowledge,
+BYPASS,,0.93,client_bypass,,2285.5,2287.098494009115,33,128,baseline_no_cache,83,What is the current price of Bitcoin?,ts2,time_sensitive,
+BYPASS,,0.93,client_bypass,,3028.96,3030.569921989809,33,128,baseline_no_cache,84,Give me an even number checker in Python,f11b,programming,
+BYPASS,,0.93,client_bypass,,3614.95,3616.526343001169,32,128,baseline_no_cache,85,Who first travelled to outer space?,f17b,knowledge,
+BYPASS,,0.93,client_bypass,,426.74,428.1924440001603,35,17,baseline_no_cache,86,Which writer is Pride and Prejudice by?,f13b,knowledge,
+BYPASS,,0.93,client_bypass,,2712.62,2714.0918349905405,29,94,baseline_no_cache,87,100 F in C,f23a,math,
+BYPASS,,0.93,client_bypass,,1108.69,1110.318103004829,32,42,baseline_no_cache,88,Calculate 15 percent of 200,f21a,math,
+BYPASS,,0.93,client_bypass,,3703.77,3705.3036389988847,32,128,baseline_no_cache,89,What is a 404 error?,f05a,programming,
+BYPASS,,0.93,client_bypass,,3513.74,3516.5474690002156,35,128,baseline_no_cache,90,How do I read a CSV file with pandas?,f03a,programming,
+BYPASS,,0.93,client_bypass,,681.34,682.8436960058752,34,36,baseline_no_cache,91,How far is the Sun from the Earth?,f15b,knowledge,
+BYPASS,,0.93,client_bypass,,2291.98,2293.636697009788,31,128,baseline_no_cache,92,Steps to end my subscription plan,f33a,support,
+BYPASS,,0.93,client_bypass,,2787.38,2791.534780000802,38,128,baseline_no_cache,93,How do I write a DataFrame to a CSV file with pandas?,f03b,programming,
+BYPASS,,0.93,client_bypass,,936.3,938.0628500075545,34,30,baseline_no_cache,94,What is 25% of 200?,f21b,math,
+BYPASS,,0.93,client_bypass,,3483.39,3489.738136995584,34,95,baseline_no_cache,95,How far is the Moon from the Earth?,f15a,knowledge,
+BYPASS,,0.93,client_bypass,,4583.12,4585.034157993505,30,128,baseline_no_cache,96,CSS center a div vertically,f07b,programming,
+BYPASS,,0.93,client_bypass,,628.04,630.046157995821,33,17,baseline_no_cache,97,Who wrote Pride and Prejudice?,f13b,knowledge,
+BYPASS,,0.93,client_bypass,,517.92,519.8151320073521,33,14,baseline_no_cache,98,Author of Pride and Prejudice?,f13b,knowledge,
+BYPASS,,0.93,client_bypass,,3024.1,3026.8503350089304,31,93,baseline_no_cache,99,Distance between Earth and the Sun,f15b,knowledge,
+BYPASS,,0.93,client_bypass,,4009.61,4011.422619994846,34,128,baseline_no_cache,100,Python code to test whether a number is even,f11b,programming,
+BYPASS,,0.93,client_bypass,,2276.63,2278.2863119937247,36,128,baseline_no_cache,101,Write a Python function to check if a number is prime,f11a,programming,
+BYPASS,,0.93,client_bypass,,2430.72,2432.5319819909055,30,128,baseline_no_cache,102,Capture the screen on macOS,f29b,howto,
+BYPASS,,0.93,client_bypass,,3254.22,3256.011892997776,32,128,baseline_no_cache,103,Fastest way to relieve a headache,f31b,howto,
+BYPASS,,0.93,client_bypass,,4572.44,4575.206013003481,34,128,baseline_no_cache,104,How do I take a screenshot on Windows?,f29a,howto,
+BYPASS,,0.93,client_bypass,,4625.63,4631.555681000464,35,128,baseline_no_cache,105,How do I center a div horizontally with CSS?,f07a,programming,
+BYPASS,,0.93,client_bypass,,3271.49,3273.3812559890794,31,82,baseline_no_cache,106,Convert 100 Fahrenheit to Celsius,f23a,math,
+BYPASS,,0.93,client_bypass,,1129.18,1130.9574100014288,32,29,baseline_no_cache,107,Calculate 25 percent of 200,f21b,math,
+BYPASS,,0.93,client_bypass,,2721.18,2722.642837004969,30,128,baseline_no_cache,108,Capture the screen on macOS,f29b,howto,
+BYPASS,,0.93,client_bypass,,741.27,743.1342889904045,36,15,baseline_no_cache,109,What's the pandas function to open a csv file?,f03a,programming,
+BYPASS,,0.93,client_bypass,,3309.86,3311.5159929875517,38,128,baseline_no_cache,110,How do I write a DataFrame to a CSV file with pandas?,f03b,programming,
+BYPASS,,0.93,client_bypass,,4234.75,4236.601818993222,33,128,baseline_no_cache,111,Give me a prime number checker in Python,f11a,programming,
+BYPASS,,0.93,client_bypass,,4694.44,4696.309161008685,32,128,baseline_no_cache,112,How do I track my order?,f35a,support,
+BYPASS,,0.93,client_bypass,,4381.59,4383.374779994483,28,128,baseline_no_cache,113,Windows screenshot shortcut,f29a,howto,
+BYPASS,,0.93,client_bypass,,3234.34,3240.6205180013785,39,128,baseline_no_cache,114,What is the way to sort a Python list from largest to smallest?,f01b,programming,
+BYPASS,,0.93,client_bypass,,2462.56,2464.1578559967456,37,101,baseline_no_cache,115,What is the area of a circle with radius 7?,f25b,math,
+BYPASS,,0.93,client_bypass,,2100.58,2102.5056930084247,34,101,baseline_no_cache,116,What is 100 degrees Fahrenheit in Celsius?,f23a,math,
+BYPASS,,0.93,client_bypass,,3880.17,3882.3083189927274,33,128,baseline_no_cache,117,How do I install Docker on Ubuntu?,f09a,programming,
+BYPASS,,0.93,client_bypass,,4481.13,4482.6866670046,33,128,baseline_no_cache,118,Explain the reason for ocean tides,f19b,knowledge,
+BYPASS,,0.93,client_bypass,,4743.97,4746.6427629988175,29,128,baseline_no_cache,119,Tips for better sleep,f27a,howto,
+BYPASS,,0.93,client_bypass,,4313.59,4317.271759005962,33,128,baseline_no_cache,120,How do I sleep better at night?,f27a,howto,
+BYPASS,,0.93,client_bypass,,2763.62,2765.6330019963207,32,128,baseline_no_cache,121,Why does Earth have tides?,f19b,knowledge,
+BYPASS,,0.93,client_bypass,,2070.32,2072.209753008792,34,101,baseline_no_cache,122,What time is it in London right now?,ts4,time_sensitive,
+BYPASS,,0.93,client_bypass,,4190.02,4191.624207000132,33,128,baseline_no_cache,123,What is the current price of Bitcoin?,ts2,time_sensitive,
+BYPASS,,0.93,client_bypass,,1116.46,1118.0760150018614,34,30,baseline_no_cache,124,What is 25% of 200?,f21b,math,
+BYPASS,,0.93,client_bypass,,3828.17,3830.2727850095835,35,128,baseline_no_cache,125,How do I get rid of a headache quickly?,f31b,howto,
+BYPASS,,0.93,client_bypass,,3946.39,3952.189884003019,38,128,baseline_no_cache,126,What's the best way to horizontally center a div in CSS?,f07a,programming,
+BYPASS,,0.93,client_bypass,,4144.39,4149.112438011798,33,128,baseline_no_cache,127,How do I install Docker on Windows?,f09b,programming,
+BYPASS,,0.93,client_bypass,,1773.85,1775.4200819908874,36,96,baseline_no_cache,128,Compute the area of a circle whose radius is 3,f25a,math,
+BYPASS,,0.93,client_bypass,,2049.4,2051.7633499985095,31,97,baseline_no_cache,129,Area of circle radius 7,f25b,math,
+BYPASS,,0.93,client_bypass,,2595.85,2597.9090619948693,33,128,baseline_no_cache,130,Remedies to cure a cold fast,f31a,howto,
+BYPASS,,0.93,client_bypass,,4757.24,4758.919544998207,33,128,baseline_no_cache,131,How do I install Docker on Windows?,f09b,programming,
+BYPASS,,0.93,client_bypass,,4804.33,4810.631658998318,38,128,baseline_no_cache,132,How do I write a DataFrame to a CSV file with pandas?,f03b,programming,
+BYPASS,,0.93,client_bypass,,1623.76,1625.5316000024322,34,43,baseline_no_cache,133,What does HTTP status code 404 mean?,f05a,programming,
+BYPASS,,0.93,client_bypass,,4390.03,4391.624206997221,33,128,baseline_no_cache,134,What is the weather today in Mumbai?,ts0,time_sensitive,
+BYPASS,,0.93,client_bypass,,2575.01,2577.347850994556,28,128,baseline_no_cache,135,Windows screenshot shortcut,f29a,howto,
+BYPASS,,0.93,client_bypass,,1406.39,1408.5202470014337,30,68,baseline_no_cache,136,First man in space?,f17b,knowledge,
+BYPASS,,0.93,client_bypass,,3190.53,3192.9891769977985,37,128,baseline_no_cache,137,How do I sort a list in ascending order in Python?,f01a,programming,
+BYPASS,,0.93,client_bypass,,4205.34,4207.35175300797,34,128,baseline_no_cache,138,Python code to test whether a number is even,f11b,programming,
+BYPASS,,0.93,client_bypass,,3714.71,3716.499208996538,30,128,baseline_no_cache,139,CSS center a div horizontally,f07a,programming,
+BYPASS,,0.93,client_bypass,,3784.81,3787.690204990213,31,128,baseline_no_cache,140,Save a pandas DataFrame as CSV,f03b,programming,
+BYPASS,,0.93,client_bypass,,3575.88,3577.495703997556,32,128,baseline_no_cache,141,How do I track my order?,f35a,support,
+BYPASS,,0.93,client_bypass,,569.31,570.7151940005133,34,30,baseline_no_cache,142,What is 25% of 200?,f21b,math,
+BYPASS,,0.93,client_bypass,,1908.46,1910.1049969904125,34,101,baseline_no_cache,143,What is 100 degrees Fahrenheit in Celsius?,f23a,math,
+BYPASS,,0.93,client_bypass,,2366.75,2369.058950993349,31,128,baseline_no_cache,144,Meaning of HTTP 404,f05a,programming,
+BYPASS,,0.93,client_bypass,,2834.41,2840.053459003684,33,128,baseline_no_cache,145,How do I install Docker on Ubuntu?,f09a,programming,
+BYPASS,,0.93,client_bypass,,2878.06,2879.685835010605,35,95,baseline_no_cache,146,What is the distance from Earth to the Moon?,f15a,knowledge,
+BYPASS,,0.93,client_bypass,,3567.58,3569.1283000051044,33,128,baseline_no_cache,147,Give me a prime number checker in Python,f11a,programming,
+BYPASS,,0.93,client_bypass,,891.51,893.1795660028001,32,30,baseline_no_cache,148,25% of 200 equals?,f21b,math,
+BYPASS,,0.93,client_bypass,,3594.65,3597.5677160022315,29,128,baseline_no_cache,149,Python sort list descending,f01b,programming,
+BYPASS,,0.93,client_bypass,,4011.8,4013.6363769997843,29,128,baseline_no_cache,150,Tips for better focus,f27b,howto,
+BYPASS,,0.93,client_bypass,,2360.46,2364.729435998015,36,128,baseline_no_cache,151,Write a Python function to check if a number is prime,f11a,programming,
+BYPASS,,0.93,client_bypass,,2275.8,2277.2334389883326,31,128,baseline_no_cache,152,Any breaking news right now?,ts7,time_sensitive,
+BYPASS,,0.93,client_bypass,,3640.88,3642.894325006637,29,128,baseline_no_cache,153,100 C in F,f23b,math,
+BYPASS,,0.93,client_bypass,,2565.56,2567.4613150040386,31,79,baseline_no_cache,154,Convert 100 Celsius to Fahrenheit,f23b,math,
+BYPASS,,0.93,client_bypass,,3615.78,3617.2904939885484,28,128,baseline_no_cache,155,Mac screenshot shortcut,f29b,howto,
+BYPASS,,0.93,client_bypass,,4062.86,4064.3750030139927,34,128,baseline_no_cache,156,Python code to test whether a number is even,f11b,programming,
+BYPASS,,0.93,client_bypass,,3770.98,3772.4141380022047,32,128,baseline_no_cache,157,How do I pause my subscription?,f33b,support,
+BYPASS,,0.93,client_bypass,,301.31,302.7993269934086,37,16,baseline_no_cache,158,What's the pandas function to export a DataFrame to csv?,f03b,programming,
+BYPASS,,0.93,client_bypass,,2572.25,2573.8784069981193,35,128,baseline_no_cache,159,How do I center a div horizontally with CSS?,f07a,programming,
+BYPASS,,0.93,client_bypass,,1674.73,1676.6447519912617,31,95,baseline_no_cache,160,Distance between Earth and the Moon,f15a,knowledge,
+BYPASS,,0.93,client_bypass,,2480.31,2481.987705003121,31,93,baseline_no_cache,161,Distance between Earth and the Sun,f15b,knowledge,
+BYPASS,,0.93,client_bypass,,477.66,479.0084359992761,36,15,baseline_no_cache,162,What's the pandas function to open a csv file?,f03a,programming,
+BYPASS,,0.93,client_bypass,,3730.76,3732.2364220017334,33,128,baseline_no_cache,163,Where can I see my order status?,f35a,support,
+BYPASS,,0.93,client_bypass,,2564.93,2566.363618010655,37,88,baseline_no_cache,164,What is the area of a circle with radius 3?,f25a,math,
+BYPASS,,0.93,client_bypass,,2377.29,2382.7301239944063,31,75,baseline_no_cache,165,First man on the Moon?,f17a,knowledge,
+BYPASS,,0.93,client_bypass,,4565.95,4577.890072992886,32,128,baseline_no_cache,166,What is a 404 error?,f05a,programming,
+BYPASS,,0.93,client_bypass,,1461.83,1463.642312999582,36,75,baseline_no_cache,167,Who was the first person to walk on the Moon?,f17a,knowledge,
+BYPASS,,0.93,client_bypass,,2334.99,2336.75213099923,29,128,baseline_no_cache,168,Python sort list descending,f01b,programming,
+BYPASS,,0.93,client_bypass,,2676.7,2678.1757910066517,29,128,baseline_no_cache,169,Python sort list ascending,f01a,programming,
+BYPASS,,0.93,client_bypass,,4138.97,4140.668556996388,39,128,baseline_no_cache,170,What is the way to sort a Python list from smallest to largest?,f01a,programming,
+BYPASS,,0.93,client_bypass,,3982.61,3984.5678080018843,32,128,baseline_no_cache,171,Why does Earth have tides?,f19b,knowledge,
+BYPASS,,0.93,client_bypass,,2998.17,3004.9163999938173,36,98,baseline_no_cache,172,Compute the area of a circle whose radius is 7,f25b,math,
+BYPASS,,0.93,client_bypass,,3801.12,3802.9113879892975,31,128,baseline_no_cache,173,Why does Earth have seasons?,f19a,knowledge,
+BYPASS,,0.93,client_bypass,,3720.4,3722.158293996472,32,128,baseline_no_cache,174,Load a CSV into a pandas DataFrame,f03a,programming,
+BYPASS,,0.93,client_bypass,,2689.7,2691.245178997633,35,128,baseline_no_cache,175,How do I center a div vertically with CSS?,f07b,programming,
+BYPASS,,0.93,client_bypass,,1763.62,1764.986623005825,35,95,baseline_no_cache,176,What is the distance from Earth to the Moon?,f15a,knowledge,
+BYPASS,,0.93,client_bypass,,3038.74,3040.195212000981,36,128,baseline_no_cache,177,Write a Python function to check if a number is prime,f11a,programming,
+BYPASS,,0.93,client_bypass,,4388.67,4390.3635010065045,38,128,baseline_no_cache,178,What's the best way to horizontally center a div in CSS?,f07a,programming,
+BYPASS,,0.93,client_bypass,,3913.29,3914.69963399868,33,128,baseline_no_cache,179,What are the trending topics this week?,ts5,time_sensitive,
+BYPASS,,0.93,client_bypass,,4312.3,4313.678270991659,32,128,baseline_no_cache,180,How do I track my order?,f35a,support,
+BYPASS,,0.93,client_bypass,,3853.45,3854.920685989782,33,128,baseline_no_cache,181,What are the trending topics this week?,ts5,time_sensitive,
+BYPASS,,0.93,client_bypass,,2277.54,2279.295999003807,32,128,baseline_no_cache,182,How do I pause my subscription?,f33b,support,
+BYPASS,,0.93,client_bypass,,1667.84,1669.7439950075932,31,97,baseline_no_cache,183,Area of circle radius 3,f25a,math,
+BYPASS,,0.93,client_bypass,,2670.87,2672.537492995616,31,128,baseline_no_cache,184,Who won the match yesterday?,ts3,time_sensitive,
+BYPASS,,0.93,client_bypass,,2670.2,2671.775536000496,31,97,baseline_no_cache,185,Area of circle radius 3,f25a,math,
+BYPASS,,0.93,client_bypass,,4117.95,4119.489585995325,33,128,baseline_no_cache,186,Give me an even number checker in Python,f11b,programming,
+BYPASS,,0.93,client_bypass,,3519.99,3521.441410004627,31,128,baseline_no_cache,187,Meaning of HTTP 500,f05b,programming,
+BYPASS,,0.93,client_bypass,,715.06,718.846346004284,37,16,baseline_no_cache,188,What's the pandas function to export a DataFrame to csv?,f03b,programming,
+BYPASS,,0.93,client_bypass,,2401.78,2403.403967997292,31,79,baseline_no_cache,189,Convert 100 Celsius to Fahrenheit,f23b,math,
+BYPASS,,0.93,client_bypass,,3053.69,3055.9686749911634,31,97,baseline_no_cache,190,Area of circle radius 3,f25a,math,
+BYPASS,,0.93,client_bypass,,985.09,988.6230129923206,31,35,baseline_no_cache,191,Who wrote Romeo and Juliet?,f13a,knowledge,
+BYPASS,,0.93,client_bypass,,718.24,719.6179710008437,32,43,baseline_no_cache,192,15% of 200 equals?,f21a,math,
+BYPASS,,0.93,client_bypass,,2281.8,2283.3220180036733,32,128,baseline_no_cache,193,How do I pause my subscription?,f33b,support,
+BYPASS,,0.93,client_bypass,,863.32,864.8906140006147,34,42,baseline_no_cache,194,What is 15% of 200?,f21a,math,
+BYPASS,,0.93,client_bypass,,317.38,319.00275600492023,36,15,baseline_no_cache,195,What's the pandas function to open a csv file?,f03a,programming,
+BYPASS,,0.93,client_bypass,,1788.27,1789.917243993841,31,93,baseline_no_cache,196,Convert 100 Fahrenheit to Celsius,f23a,math,
+BYPASS,,0.93,client_bypass,,3740.35,3741.9270259997575,29,128,baseline_no_cache,197,Install Docker Ubuntu steps,f09a,programming,
+BYPASS,,0.93,client_bypass,,1073.7,1075.2627030014992,34,36,baseline_no_cache,198,What does HTTP status code 404 mean?,f05a,programming,
+BYPASS,,0.93,client_bypass,,3765.34,3766.99544400617,37,128,baseline_no_cache,199,How do I sort a list in descending order in Python?,f01b,programming,
+BYPASS,,0.93,client_bypass,,3844.7,3850.0958930089837,28,128,baseline_no_cache,200,Mac screenshot shortcut,f29b,howto,
+BYPASS,,0.93,client_bypass,,4716.45,4718.330502000754,30,128,baseline_no_cache,201,CSS center a div vertically,f07b,programming,
+BYPASS,,0.93,client_bypass,,2954.49,2956.610267996439,32,128,baseline_no_cache,202,Why does Earth have tides?,f19b,knowledge,
+BYPASS,,0.93,client_bypass,,1569.58,1572.8897289955057,34,83,baseline_no_cache,203,What is 100 degrees Celsius in Fahrenheit?,f23b,math,
+BYPASS,,0.93,client_bypass,,2801.54,2803.404677993967,38,128,baseline_no_cache,204,What are the steps to set up Docker on a Windows machine?,f09b,programming,
+BYPASS,,0.93,client_bypass,,3276.1,3278.011761009111,35,98,baseline_no_cache,205,What is the distance from Earth to the Sun?,f15b,knowledge,
+BYPASS,,0.93,client_bypass,,4424.36,4427.228672007914,29,128,baseline_no_cache,206,Python sort list ascending,f01a,programming,
+BYPASS,,0.93,client_bypass,,3992.43,3993.9242569962516,34,128,baseline_no_cache,207,How do I take a screenshot on Windows?,f29a,howto,
+BYPASS,,0.93,client_bypass,,4964.1,4965.669693992822,38,128,baseline_no_cache,208,What are the steps to set up Docker on an Ubuntu machine?,f09a,programming,
+BYPASS,,0.93,client_bypass,,1959.2,1960.7385590061313,34,83,baseline_no_cache,209,What is 100 degrees Celsius in Fahrenheit?,f23b,math,
+BYPASS,,0.93,client_bypass,,2439.88,2441.4778930076864,36,128,baseline_no_cache,210,Write a Python function to check if a number is even,f11b,programming,
+MISS,,0.93,,,3327.13,3335.555543002556,34,128,veracache,0,How do I take a screenshot on Windows?,f29a,howto,
+MISS,0.0597,0.93,,,4328.45,4329.985820004367,29,128,veracache,1,Tips for better focus,f27b,howto,
+MISS,0.0311,0.93,,,4010.39,4011.8857419874985,31,128,veracache,2,I want to pause my subscription,f33b,support,
+BYPASS,,0.93,time_sensitive,,4056.74,4058.259776997147,33,128,veracache,3,What is the weather today in Mumbai?,ts0,time_sensitive,
+MISS,0.2179,0.93,,,3307.85,3309.257624001475,33,128,veracache,4,Remedies to cure a headache fast,f31b,howto,
+MISS,0.2487,0.93,,,2196.35,2197.7805490023457,29,128,veracache,5,Install Docker Windows steps,f09b,programming,
+MISS,0.1502,0.93,,,2307.25,2308.6644190043444,38,128,veracache,6,What's the best way to vertically center a div in CSS?,f07b,programming,
+MISS,0.8116,0.93,,,3062.91,3067.4716840003384,35,128,veracache,7,How do I take a screenshot on a Mac?,f29b,howto,
+MISS,0.1638,0.93,,,3464.29,3465.748299000552,32,128,veracache,8,Load a CSV into a pandas DataFrame,f03a,programming,
+MISS,0.1066,0.93,,,3751.18,3752.550486009568,34,128,veracache,9,What does HTTP status code 500 mean?,f05b,programming,
+MISS,0.0966,0.93,,,2659.46,2661.13665800367,31,93,veracache,10,Distance between Earth and the Sun,f15b,knowledge,
+MISS,0.8411,0.93,,,3628.68,3630.2013409876963,35,128,veracache,11,How do I read a CSV file with pandas?,f03a,programming,
+MISS,0.136,0.93,,,377.51,381.84781098971143,28,11,veracache,12,Return my package,f35b,support,
+MISS,0.2473,0.93,,,2460.29,2461.686295006075,33,128,veracache,13,What causes the tides on Earth?,f19b,knowledge,
+MISS,0.8878,0.93,,,2382.41,2383.8889759936137,32,128,veracache,14,Fastest way to relieve a headache,f31b,howto,
+MISS,0.206,0.93,,,1403.11,1404.4972910051001,31,79,veracache,15,Convert 100 Celsius to Fahrenheit,f23b,math,
+MISS,0.5329,0.93,,,2050.99,2053.355961004854,35,128,veracache,16,How do I get rid of a cold quickly?,f31a,howto,
+MISS,0.6718,0.93,,,4041.59,4043.015696996008,38,128,veracache,17,What are the steps to set up Docker on an Ubuntu machine?,f09a,programming,
+MISS,0.596,0.93,,,3705.37,3707.057456995244,32,128,veracache,18,What causes the seasons on Earth?,f19a,knowledge,
+MISS,0.9254,0.93,,,3825.84,3827.3948790010763,30,128,veracache,19,CSS center a div vertically,f07b,programming,
+MISS,0.6873,0.93,,,3779.38,3780.9368560119765,32,128,veracache,20,What is a 500 error?,f05b,programming,
+MISS,0.2382,0.93,,,2853.28,2855.203769999207,37,101,veracache,21,What is the area of a circle with radius 7?,f25b,math,
+MISS,0.707,0.93,,,2751.03,2752.7278369962005,32,128,veracache,22,Steps to temporarily suspend my subscription plan,f33b,support,
+BYPASS,,0.93,time_sensitive,,2140.13,2141.6153629979817,31,128,veracache,23,Who won the match yesterday?,ts3,time_sensitive,
+HIT_EXACT,1.0,0.93,,What's the best way to vertically center a div in CSS?,23.15,24.7560730058467,38,128,veracache,24,What's the best way to vertically center a div in CSS?,f07b,programming,True
+MISS,0.2257,0.93,,,2476.97,2478.55308400176,34,128,veracache,25,Python code to test whether a number is prime,f11a,programming,
+BYPASS,,0.93,time_sensitive,,3582.63,3584.5850030018482,33,128,veracache,26,What's the latest news on AI?,ts1,time_sensitive,
+MISS,0.2267,0.93,,,1068.0,1069.5369109889725,31,35,veracache,27,Who wrote Romeo and Juliet?,f13a,knowledge,
+HIT_EXACT,1.0,0.93,,Python code to test whether a number is prime,9.64,10.950868992949836,34,128,veracache,28,Python code to test whether a number is prime,f11a,programming,True
+MISS,0.8245,0.93,,,2725.95,2728.571150000789,37,88,veracache,29,What is the area of a circle with radius 3?,f25a,math,
+MISS,0.5608,0.93,,,4425.23,4426.878521000617,33,128,veracache,30,Give me an even number checker in Python,f11b,programming,
+MISS,0.1765,0.93,,,2522.5,2524.059481002041,35,89,veracache,31,Who was the first person to go into space?,f17b,knowledge,
+MISS,0.8287,0.93,,,3955.77,3957.1612589934375,29,128,veracache,32,Install Docker Ubuntu steps,f09a,programming,
+BYPASS,,0.93,time_sensitive,,3126.85,3128.4040169994114,31,128,veracache,33,Any breaking news right now?,ts7,time_sensitive,
+MISS,0.5397,0.93,,,1014.36,1016.5492039959645,33,58,veracache,34,Who first stepped onto the lunar surface?,f17a,knowledge,
+MISS,0.7916,0.93,,,2474.97,2476.4276669884566,30,128,veracache,35,Capture the screen on Windows,f29a,howto,
+MISS,0.3959,0.93,,,3206.86,3208.302619997994,33,128,veracache,36,How do I sleep better at night?,f27a,howto,
+HIT_EXACT,1.0,0.93,,What does HTTP status code 500 mean?,22.1,23.365824003121816,34,128,veracache,37,What does HTTP status code 500 mean?,f05b,programming,True
+HIT_SEMANTIC,0.9306,0.93,,Who wrote Romeo and Juliet?,39.48,40.58089399768505,31,35,veracache,38,Author of Romeo and Juliet?,f13a,knowledge,True
+MISS,0.7897,0.93,,,1368.88,1370.1759119867347,32,47,veracache,39,How do I cancel my subscription?,f33a,support,
+HIT_EXACT,1.0,0.93,,How do I read a CSV file with pandas?,14.28,15.638970988220535,35,128,veracache,40,How do I read a CSV file with pandas?,f03a,programming,True
+HIT_EXACT,1.0,0.93,,What is a 500 error?,31.79,37.14931399736088,32,128,veracache,41,What is a 500 error?,f05b,programming,True
+MISS,0.6268,0.93,,,4455.86,4457.227071994566,32,128,veracache,42,How can I improve my concentration?,f27b,howto,
+MISS,0.829,0.93,,,1634.25,1635.8311790099833,34,36,veracache,43,How far is the Sun from the Earth?,f15b,knowledge,
+MISS,0.8354,0.93,,,2296.43,2298.191838999628,30,68,veracache,44,First man in space?,f17b,knowledge,
+HIT_SEMANTIC,0.9321,0.93,,Who wrote Romeo and Juliet?,43.81,48.768501001177356,31,35,veracache,45,Which writer is Romeo and Juliet by?,f13a,knowledge,True
+HIT_EXACT,1.0,0.93,,Fastest way to relieve a headache,32.5,34.29473600408528,32,128,veracache,46,Fastest way to relieve a headache,f31b,howto,True
+MISS,0.6608,0.93,,,3389.11,3390.8766859967727,35,95,veracache,47,What is the distance from Earth to the Moon?,f15a,knowledge,
+MISS,0.8575,0.93,,,4023.87,4027.1556270017754,33,128,veracache,48,How to import CSV data using pandas?,f03a,programming,
+MISS,0.5419,0.93,,,2749.21,2754.422281010193,31,128,veracache,49,Meaning of HTTP 404,f05a,programming,
+MISS,0.8194,0.93,,,2406.55,2408.9895079960115,33,128,veracache,50,How do I concentrate better while studying?,f27b,howto,
+MISS,0.6089,0.93,,,3508.22,3509.889982000459,29,128,veracache,51,100 C in F,f23b,math,
+MISS,0.4376,0.93,,,3511.52,3516.7994410003303,32,128,veracache,52,Where can I start a return?,f35b,support,
+MISS,0.8031,0.93,,,3762.95,3764.692427008413,33,128,veracache,53,How can I improve my sleep quality?,f27a,howto,
+MISS,0.6223,0.93,,,3617.23,3618.9186409901595,28,128,veracache,54,Track my package,f35a,support,
+BYPASS,,0.93,time_sensitive,,3956.59,3960.1876259985147,33,128,veracache,55,What's the latest news on AI?,ts1,time_sensitive,
+HIT_EXACT,1.0,0.93,,First man in space?,13.32,14.769019995583221,30,68,veracache,56,First man in space?,f17b,knowledge,True
+HIT_EXACT,1.0,0.93,,What is the area of a circle with radius 3?,21.31,22.452698001870885,37,88,veracache,57,What is the area of a circle with radius 3?,f25a,math,True
+HIT_EXACT,1.0,0.93,,How can I improve my sleep quality?,21.65,26.67747800296638,33,128,veracache,58,How can I improve my sleep quality?,f27a,howto,True
+MISS,0.8224,0.93,,,2922.08,2923.368670992204,28,128,veracache,59,Mac screenshot shortcut,f29b,howto,
+MISS,0.9089,0.93,,,1664.67,1666.230387010728,36,96,veracache,60,Compute the area of a circle whose radius is 3,f25a,math,
+MISS,0.8273,0.93,,,3568.27,3569.870325998636,33,128,veracache,61,Fastest way to recover from a cold,f31a,howto,
+HIT_EXACT,1.0,0.93,,What does HTTP status code 500 mean?,10.6,11.957872993662022,34,128,veracache,62,What does HTTP status code 500 mean?,f05b,programming,True
+MISS,0.8885,0.93,,,3885.66,3888.182456008508,38,128,veracache,63,What are the steps to set up Docker on a Windows machine?,f09b,programming,
+MISS,0.9347,0.93,order_mismatch,,2780.22,2781.723546999274,35,98,veracache,64,What is the distance from Earth to the Sun?,f15b,knowledge,
+HIT_EXACT,1.0,0.93,,How far is the Sun from the Earth?,27.71,32.030620001023635,34,36,veracache,65,How far is the Sun from the Earth?,f15b,knowledge,True
+MISS,0.7833,0.93,,,4117.27,4118.771858004038,30,128,veracache,66,Capture the screen on macOS,f29b,howto,
+HIT_EXACT,1.0,0.93,,What is a 500 error?,10.61,12.068448995705694,32,128,veracache,67,What is a 500 error?,f05b,programming,True
+HIT_EXACT,1.0,0.93,,What is the distance from Earth to the Sun?,17.35,18.500156002119184,35,98,veracache,68,What is the distance from Earth to the Sun?,f15b,knowledge,True
+HIT_EXACT,1.0,0.93,,Who wrote Romeo and Juliet?,10.0,11.127530000521801,31,35,veracache,69,Who wrote Romeo and Juliet?,f13a,knowledge,True
+HIT_SEMANTIC,0.972,0.93,,CSS center a div vertically,9.15,10.1813770015724,30,128,veracache,70,How do I center a div vertically with CSS?,f07b,programming,True
+MISS,0.2755,0.93,,,1461.27,1462.689528008923,32,42,veracache,71,Calculate 15 percent of 200,f21a,math,
+MISS,0.838,0.93,,,2757.02,2758.73837499239,35,128,veracache,72,How do I center a div horizontally with CSS?,f07a,programming,
+MISS,0.8573,0.93,,,2250.49,2252.1563280024566,32,128,veracache,73,Explain the reason for the seasons,f19a,knowledge,
+BYPASS,,0.93,time_sensitive,,2449.02,2453.323554000235,36,128,veracache,74,What is the USD to INR exchange rate today?,ts6,time_sensitive,
+HIT_SEMANTIC,0.9674,0.93,,How do I cancel my subscription?,12.43,13.750623998930678,32,47,veracache,75,I want to cancel my subscription,f33a,support,True
+BYPASS,,0.93,time_sensitive,,3537.45,3539.0823780035134,36,128,veracache,76,What is the USD to INR exchange rate today?,ts6,time_sensitive,
+HIT_EXACT,1.0,0.93,,How do I sleep better at night?,12.69,14.125446992693469,33,128,veracache,77,How do I sleep better at night?,f27a,howto,True
+MISS,0.6328,0.93,,,4134.86,4136.82293400052,32,128,veracache,78,How do I return my order?,f35b,support,
+BYPASS,,0.93,time_sensitive,,3171.34,3173.5132159956265,34,101,veracache,79,What time is it in London right now?,ts4,time_sensitive,
+HIT_EXACT,1.0,0.93,,Calculate 15 percent of 200,15.74,20.99981700303033,32,42,veracache,80,Calculate 15 percent of 200,f21a,math,True
+HIT_EXACT,1.0,0.93,,Meaning of HTTP 404,18.64,20.706442010123283,31,128,veracache,81,Meaning of HTTP 404,f05a,programming,True
+MISS,0.548,0.93,,,572.21,573.9974640018772,33,17,veracache,82,Who wrote Pride and Prejudice?,f13b,knowledge,
+BYPASS,,0.93,time_sensitive,,3738.01,3741.276174012455,33,128,veracache,83,What is the current price of Bitcoin?,ts2,time_sensitive,
+HIT_EXACT,1.0,0.93,,Give me an even number checker in Python,7.19,11.418666006647982,33,128,veracache,84,Give me an even number checker in Python,f11b,programming,True
+MISS,0.8492,0.93,,,2200.87,2202.4099359987304,32,128,veracache,85,Who first travelled to outer space?,f17b,knowledge,
+HIT_SEMANTIC,0.93,0.93,,Who wrote Pride and Prejudice?,16.87,18.212695998954587,33,17,veracache,86,Which writer is Pride and Prejudice by?,f13b,knowledge,True
+MISS,0.9264,0.93,,,1302.97,1304.3083310039947,29,80,veracache,87,100 F in C,f23a,math,
+HIT_EXACT,1.0,0.93,,Calculate 15 percent of 200,15.54,16.75594999687746,32,42,veracache,88,Calculate 15 percent of 200,f21a,math,True
+MISS,0.8193,0.93,,,2669.48,2671.832115011057,32,128,veracache,89,What is a 404 error?,f05a,programming,
+HIT_EXACT,1.0,0.93,,How do I read a CSV file with pandas?,11.04,12.513285997556522,35,128,veracache,90,How do I read a CSV file with pandas?,f03a,programming,True
+HIT_EXACT,1.0,0.93,,How far is the Sun from the Earth?,18.84,19.960589008405805,34,36,veracache,91,How far is the Sun from the Earth?,f15b,knowledge,True
+MISS,0.7668,0.93,,,3741.06,3742.4521630018717,31,128,veracache,92,Steps to end my subscription plan,f33a,support,
+MISS,0.8431,0.93,,,3760.61,3762.0381729939254,38,128,veracache,93,How do I write a DataFrame to a CSV file with pandas?,f03b,programming,
+MISS,0.6662,0.93,,,913.95,915.4616490122862,34,30,veracache,94,What is 25% of 200?,f21b,math,
+MISS,0.9458,0.93,order_mismatch,,2857.41,2858.915775999776,34,97,veracache,95,How far is the Moon from the Earth?,f15a,knowledge,
+HIT_EXACT,1.0,0.93,,CSS center a div vertically,16.75,18.10769700387027,30,128,veracache,96,CSS center a div vertically,f07b,programming,True
+HIT_EXACT,1.0,0.93,,Who wrote Pride and Prejudice?,16.75,17.912051000166684,33,17,veracache,97,Who wrote Pride and Prejudice?,f13b,knowledge,True
+MISS,0.9286,0.93,,,507.93,509.43599600577727,33,14,veracache,98,Author of Pride and Prejudice?,f13b,knowledge,
+HIT_EXACT,1.0,0.93,,Distance between Earth and the Sun,25.99,36.464390010223724,31,93,veracache,99,Distance between Earth and the Sun,f15b,knowledge,True
+MISS,0.8614,0.93,,,3520.78,3525.363748005475,34,128,veracache,100,Python code to test whether a number is even,f11b,programming,
+HIT_SEMANTIC,0.9464,0.93,,Python code to test whether a number is prime,11.62,12.994253003853373,34,128,veracache,101,Write a Python function to check if a number is prime,f11a,programming,True
+HIT_EXACT,1.0,0.93,,Capture the screen on macOS,10.75,11.889942004927434,30,128,veracache,102,Capture the screen on macOS,f29b,howto,True
+HIT_EXACT,1.0,0.93,,Fastest way to relieve a headache,3.53,4.624089997378178,32,128,veracache,103,Fastest way to relieve a headache,f31b,howto,True
+HIT_EXACT,1.0,0.93,,How do I take a screenshot on Windows?,16.85,17.9193009971641,34,128,veracache,104,How do I take a screenshot on Windows?,f29a,howto,True
+HIT_EXACT,1.0,0.93,,How do I center a div horizontally with CSS?,19.2,20.17282400629483,35,128,veracache,105,How do I center a div horizontally with CSS?,f07a,programming,True
+MISS,0.9914,0.93,order_mismatch,,1572.81,1574.1144609928597,31,82,veracache,106,Convert 100 Fahrenheit to Celsius,f23a,math,
+MISS,0.8748,0.93,,,612.44,613.964408999891,32,29,veracache,107,Calculate 25 percent of 200,f21b,math,
+HIT_EXACT,1.0,0.93,,Capture the screen on macOS,10.79,12.24997200188227,30,128,veracache,108,Capture the screen on macOS,f29b,howto,True
+MISS,0.882,0.93,,,702.76,704.2286510113627,36,15,veracache,109,What's the pandas function to open a csv file?,f03a,programming,
+HIT_EXACT,1.0,0.93,,How do I write a DataFrame to a CSV file with pandas?,24.56,25.805612007388845,38,128,veracache,110,How do I write a DataFrame to a CSV file with pandas?,f03b,programming,True
+MISS,0.8632,0.93,,,3095.2,3096.6657960088924,33,128,veracache,111,Give me a prime number checker in Python,f11a,programming,
+MISS,0.6741,0.93,,,4016.72,4022.8406070091296,32,128,veracache,112,How do I track my order?,f35a,support,
+MISS,0.8591,0.93,,,4123.86,4127.649340007338,28,128,veracache,113,Windows screenshot shortcut,f29a,howto,
+MISS,0.2796,0.93,,,3559.3,3560.6768029974774,39,128,veracache,114,What is the way to sort a Python list from largest to smallest?,f01b,programming,
+HIT_EXACT,1.0,0.93,,What is the area of a circle with radius 7?,13.34,16.891876002773643,37,101,veracache,115,What is the area of a circle with radius 7?,f25b,math,True
+MISS,0.8689,0.93,,,2745.56,2746.8905499990797,34,101,veracache,116,What is 100 degrees Fahrenheit in Celsius?,f23a,math,
+MISS,0.8499,0.93,,,2889.64,2891.0030770057347,33,128,veracache,117,How do I install Docker on Ubuntu?,f09a,programming,
+MISS,0.8434,0.93,,,2214.13,2215.518422992318,33,128,veracache,118,Explain the reason for ocean tides,f19b,knowledge,
+MISS,0.8661,0.93,,,3352.73,3354.269449991989,29,128,veracache,119,Tips for better sleep,f27a,howto,
+HIT_EXACT,1.0,0.93,,How do I sleep better at night?,39.89,41.48913300014101,33,128,veracache,120,How do I sleep better at night?,f27a,howto,True
+MISS,0.8974,0.93,,,4123.77,4125.261918001343,32,128,veracache,121,Why does Earth have tides?,f19b,knowledge,
+BYPASS,,0.93,time_sensitive,,2859.86,2861.450258991681,34,101,veracache,122,What time is it in London right now?,ts4,time_sensitive,
+BYPASS,,0.93,time_sensitive,,3796.67,3798.113822005689,33,128,veracache,123,What is the current price of Bitcoin?,ts2,time_sensitive,
+HIT_EXACT,1.0,0.93,,What is 25% of 200?,12.07,13.312281997059472,34,30,veracache,124,What is 25% of 200?,f21b,math,True
+MISS,0.8881,0.93,,,3381.6,3383.0721950071165,35,128,veracache,125,How do I get rid of a headache quickly?,f31b,howto,
+HIT_SEMANTIC,0.9464,0.93,,How do I center a div horizontally with CSS?,12.1,13.75425599690061,35,128,veracache,126,What's the best way to horizontally center a div in CSS?,f07a,programming,True
+MISS,0.8677,0.93,,,2207.33,2208.917358002509,33,128,veracache,127,How do I install Docker on Windows?,f09b,programming,
+HIT_EXACT,1.0,0.93,,Compute the area of a circle whose radius is 3,12.13,13.47721999627538,36,96,veracache,128,Compute the area of a circle whose radius is 3,f25a,math,True
+MISS,0.9295,0.93,,,1700.47,1702.1614209952531,31,97,veracache,129,Area of circle radius 7,f25b,math,
+MISS,0.8614,0.93,,,3702.15,3703.864577008062,33,128,veracache,130,Remedies to cure a cold fast,f31a,howto,
+HIT_EXACT,1.0,0.93,,How do I install Docker on Windows?,27.41,32.13602698815521,33,128,veracache,131,How do I install Docker on Windows?,f09b,programming,True
+HIT_EXACT,1.0,0.93,,How do I write a DataFrame to a CSV file with pandas?,16.83,18.24779099842999,38,128,veracache,132,How do I write a DataFrame to a CSV file with pandas?,f03b,programming,True
+MISS,0.8655,0.93,,,1174.09,1176.6702759923646,34,36,veracache,133,What does HTTP status code 404 mean?,f05a,programming,
+BYPASS,,0.93,time_sensitive,,4109.31,4111.527183995349,33,128,veracache,134,What is the weather today in Mumbai?,ts0,time_sensitive,
+HIT_EXACT,1.0,0.93,,Windows screenshot shortcut,10.86,12.19432899961248,28,128,veracache,135,Windows screenshot shortcut,f29a,howto,True
+HIT_EXACT,1.0,0.93,,First man in space?,7.51,8.658140010084026,30,68,veracache,136,First man in space?,f17b,knowledge,True
+MISS,0.8394,0.93,,,3935.5,3936.881176996394,37,128,veracache,137,How do I sort a list in ascending order in Python?,f01a,programming,
+HIT_EXACT,1.0,0.93,,Python code to test whether a number is even,30.93,34.96100299526006,34,128,veracache,138,Python code to test whether a number is even,f11b,programming,True
+HIT_SEMANTIC,0.9732,0.93,,How do I center a div horizontally with CSS?,23.17,27.827407990116626,35,128,veracache,139,CSS center a div horizontally,f07a,programming,True
+MISS,0.8754,0.93,,,3717.33,3719.0821709955344,31,128,veracache,140,Save a pandas DataFrame as CSV,f03b,programming,
+HIT_EXACT,1.0,0.93,,How do I track my order?,13.48,14.93271101207938,32,128,veracache,141,How do I track my order?,f35a,support,True
+HIT_EXACT,1.0,0.93,,What is 25% of 200?,26.14,27.322714013280347,34,30,veracache,142,What is 25% of 200?,f21b,math,True
+HIT_EXACT,1.0,0.93,,What is 100 degrees Fahrenheit in Celsius?,10.63,11.839530998258851,34,101,veracache,143,What is 100 degrees Fahrenheit in Celsius?,f23a,math,True
+HIT_EXACT,1.0,0.93,,Meaning of HTTP 404,10.04,11.117816000478342,31,128,veracache,144,Meaning of HTTP 404,f05a,programming,True
+HIT_EXACT,1.0,0.93,,How do I install Docker on Ubuntu?,7.32,8.340446001966484,33,128,veracache,145,How do I install Docker on Ubuntu?,f09a,programming,True
+HIT_EXACT,1.0,0.93,,What is the distance from Earth to the Moon?,9.52,10.531228996114805,35,95,veracache,146,What is the distance from Earth to the Moon?,f15a,knowledge,True
+HIT_EXACT,1.0,0.93,,Give me a prime number checker in Python,15.81,17.461120994994417,33,128,veracache,147,Give me a prime number checker in Python,f11a,programming,True
+MISS,0.9097,0.93,,,596.79,598.0379339889623,32,30,veracache,148,25% of 200 equals?,f21b,math,
+MISS,0.887,0.93,,,2298.93,2300.5335189955076,29,128,veracache,149,Python sort list descending,f01b,programming,
+HIT_EXACT,1.0,0.93,,Tips for better focus,13.81,15.18724299967289,29,128,veracache,150,Tips for better focus,f27b,howto,True
+HIT_SEMANTIC,0.9464,0.93,,Python code to test whether a number is prime,16.65,17.691960994852707,34,128,veracache,151,Write a Python function to check if a number is prime,f11a,programming,True
+BYPASS,,0.93,time_sensitive,,3054.09,3055.9363920037868,31,128,veracache,152,Any breaking news right now?,ts7,time_sensitive,
+HIT_EXACT,1.0,0.93,,100 C in F,50.27,52.08185699302703,29,128,veracache,153,100 C in F,f23b,math,True
+HIT_EXACT,1.0,0.93,,Convert 100 Celsius to Fahrenheit,37.95,39.44934200262651,31,79,veracache,154,Convert 100 Celsius to Fahrenheit,f23b,math,True
+HIT_EXACT,1.0,0.93,,Mac screenshot shortcut,27.33,28.657061004196294,28,128,veracache,155,Mac screenshot shortcut,f29b,howto,True
+HIT_EXACT,1.0,0.93,,Python code to test whether a number is even,4.86,6.069042996386997,34,128,veracache,156,Python code to test whether a number is even,f11b,programming,True
+HIT_SEMANTIC,0.9746,0.93,,I want to pause my subscription,12.4,13.442857001791708,31,128,veracache,157,How do I pause my subscription?,f33b,support,True
+MISS,0.8198,0.93,,,614.24,615.6781030003913,37,16,veracache,158,What's the pandas function to export a DataFrame to csv?,f03b,programming,
+HIT_EXACT,1.0,0.93,,How do I center a div horizontally with CSS?,17.19,18.62054299272131,35,128,veracache,159,How do I center a div horizontally with CSS?,f07a,programming,True
+MISS,0.8804,0.93,,,2720.08,2721.6441399941687,31,95,veracache,160,Distance between Earth and the Moon,f15a,knowledge,
+HIT_EXACT,1.0,0.93,,Distance between Earth and the Sun,25.53,30.236192003940232,31,93,veracache,161,Distance between Earth and the Sun,f15b,knowledge,True
+HIT_EXACT,1.0,0.93,,What's the pandas function to open a csv file?,22.89,27.832142004626803,36,15,veracache,162,What's the pandas function to open a csv file?,f03a,programming,True
+MISS,0.6359,0.93,,,3807.58,3809.049578005215,33,128,veracache,163,Where can I see my order status?,f35a,support,
+HIT_EXACT,1.0,0.93,,What is the area of a circle with radius 3?,26.04,27.19608299958054,37,88,veracache,164,What is the area of a circle with radius 3?,f25a,math,True
+MISS,0.7672,0.93,,,2264.1,2266.506036001374,31,75,veracache,165,First man on the Moon?,f17a,knowledge,
+HIT_EXACT,1.0,0.93,,What is a 404 error?,21.7,23.311202006880194,32,128,veracache,166,What is a 404 error?,f05a,programming,True
+MISS,0.8399,0.93,,,2271.72,2273.356382997008,36,75,veracache,167,Who was the first person to walk on the Moon?,f17a,knowledge,
+HIT_EXACT,1.0,0.93,,Python sort list descending,17.11,24.397163011599332,29,128,veracache,168,Python sort list descending,f01b,programming,True
+HIT_SEMANTIC,0.9517,0.93,,How do I sort a list in ascending order in Python?,20.08,21.44127398787532,37,128,veracache,169,Python sort list ascending,f01a,programming,True
+MISS,0.9989,0.93,antonym_mismatch,,3633.28,3637.6109029952204,39,128,veracache,170,What is the way to sort a Python list from smallest to largest?,f01a,programming,
+HIT_EXACT,1.0,0.93,,Why does Earth have tides?,20.27,21.604089008178562,32,128,veracache,171,Why does Earth have tides?,f19b,knowledge,True
+HIT_SEMANTIC,0.9492,0.93,,Area of circle radius 7,25.32,26.500202002353035,31,97,veracache,172,Compute the area of a circle whose radius is 7,f25b,math,True
+MISS,0.8952,0.93,,,2345.95,2348.3994829875883,31,128,veracache,173,Why does Earth have seasons?,f19a,knowledge,
+HIT_EXACT,1.0,0.93,,Load a CSV into a pandas DataFrame,27.86,32.10237198800314,32,128,veracache,174,Load a CSV into a pandas DataFrame,f03a,programming,True
+HIT_SEMANTIC,0.972,0.93,,CSS center a div vertically,34.2,35.53578900755383,30,128,veracache,175,How do I center a div vertically with CSS?,f07b,programming,True
+HIT_EXACT,1.0,0.93,,What is the distance from Earth to the Moon?,12.32,13.554805002058856,35,95,veracache,176,What is the distance from Earth to the Moon?,f15a,knowledge,True
+HIT_SEMANTIC,0.9464,0.93,,Python code to test whether a number is prime,17.73,18.918681002105586,34,128,veracache,177,Write a Python function to check if a number is prime,f11a,programming,True
+HIT_SEMANTIC,0.9464,0.93,,How do I center a div horizontally with CSS?,19.19,20.428334988537244,35,128,veracache,178,What's the best way to horizontally center a div in CSS?,f07a,programming,True
+BYPASS,,0.93,time_sensitive,,3174.35,3178.589496994391,33,128,veracache,179,What are the trending topics this week?,ts5,time_sensitive,
+HIT_EXACT,1.0,0.93,,How do I track my order?,46.42,48.13750799803529,32,128,veracache,180,How do I track my order?,f35a,support,True
+BYPASS,,0.93,time_sensitive,,3866.41,3867.8594789962517,33,128,veracache,181,What are the trending topics this week?,ts5,time_sensitive,
+HIT_SEMANTIC,0.9746,0.93,,I want to pause my subscription,11.34,12.907360011013225,31,128,veracache,182,How do I pause my subscription?,f33b,support,True
+MISS,0.9266,0.93,,,2888.34,2894.2799479991663,31,97,veracache,183,Area of circle radius 3,f25a,math,
+BYPASS,,0.93,time_sensitive,,3912.8,3916.5293609985383,31,128,veracache,184,Who won the match yesterday?,ts3,time_sensitive,
+HIT_EXACT,1.0,0.93,,Area of circle radius 3,12.94,14.355730003444478,31,97,veracache,185,Area of circle radius 3,f25a,math,True
+HIT_EXACT,1.0,0.93,,Give me an even number checker in Python,18.09,19.242021997342817,33,128,veracache,186,Give me an even number checker in Python,f11b,programming,True
+MISS,0.8415,0.93,,,4988.49,4989.849000994582,31,128,veracache,187,Meaning of HTTP 500,f05b,programming,
+HIT_EXACT,1.0,0.93,,What's the pandas function to export a DataFrame to csv?,19.14,20.438003004528582,37,16,veracache,188,What's the pandas function to export a DataFrame to csv?,f03b,programming,True
+HIT_EXACT,1.0,0.93,,Convert 100 Celsius to Fahrenheit,16.53,17.75840100890491,31,79,veracache,189,Convert 100 Celsius to Fahrenheit,f23b,math,True
+HIT_EXACT,1.0,0.93,,Area of circle radius 3,12.86,14.418500999454409,31,97,veracache,190,Area of circle radius 3,f25a,math,True
+HIT_EXACT,1.0,0.93,,Who wrote Romeo and Juliet?,10.52,11.616761999903247,31,35,veracache,191,Who wrote Romeo and Juliet?,f13a,knowledge,True
+MISS,0.8726,0.93,,,760.27,761.5648679930018,32,43,veracache,192,15% of 200 equals?,f21a,math,
+HIT_SEMANTIC,0.9746,0.93,,I want to pause my subscription,10.83,12.22792299813591,31,128,veracache,193,How do I pause my subscription?,f33b,support,True
+MISS,0.9188,0.93,,,841.51,843.4321749955416,34,42,veracache,194,What is 15% of 200?,f21a,math,
+HIT_EXACT,1.0,0.93,,What's the pandas function to open a csv file?,13.16,14.769932007766329,36,15,veracache,195,What's the pandas function to open a csv file?,f03a,programming,True
+HIT_EXACT,1.0,0.93,,Convert 100 Fahrenheit to Celsius,10.88,12.084690009942278,31,82,veracache,196,Convert 100 Fahrenheit to Celsius,f23a,math,True
+HIT_EXACT,1.0,0.93,,Install Docker Ubuntu steps,6.58,7.759723986964673,29,128,veracache,197,Install Docker Ubuntu steps,f09a,programming,True
+HIT_EXACT,1.0,0.93,,What does HTTP status code 404 mean?,18.8,19.742649994441308,34,36,veracache,198,What does HTTP status code 404 mean?,f05a,programming,True
+HIT_SEMANTIC,0.9497,0.93,,Python sort list descending,7.25,8.100469000055455,29,128,veracache,199,How do I sort a list in descending order in Python?,f01b,programming,True
+HIT_EXACT,1.0,0.93,,Mac screenshot shortcut,7.0,7.930138002848253,28,128,veracache,200,Mac screenshot shortcut,f29b,howto,True
+HIT_EXACT,1.0,0.93,,CSS center a div vertically,7.07,7.9546180058969185,30,128,veracache,201,CSS center a div vertically,f07b,programming,True
+HIT_EXACT,1.0,0.93,,Why does Earth have tides?,9.57,10.419216996524483,32,128,veracache,202,Why does Earth have tides?,f19b,knowledge,True
+MISS,0.9956,0.93,order_mismatch,,1571.53,1573.0368990043644,34,83,veracache,203,What is 100 degrees Celsius in Fahrenheit?,f23b,math,
+HIT_EXACT,1.0,0.93,,What are the steps to set up Docker on a Windows machine?,11.58,12.926907991641201,38,128,veracache,204,What are the steps to set up Docker on a Windows machine?,f09b,programming,True
+HIT_EXACT,1.0,0.93,,What is the distance from Earth to the Sun?,8.1,9.18427600117866,35,98,veracache,205,What is the distance from Earth to the Sun?,f15b,knowledge,True
+HIT_SEMANTIC,0.9517,0.93,,How do I sort a list in ascending order in Python?,11.08,12.095030993805267,37,128,veracache,206,Python sort list ascending,f01a,programming,True
+HIT_EXACT,1.0,0.93,,How do I take a screenshot on Windows?,20.81,21.84757200302556,34,128,veracache,207,How do I take a screenshot on Windows?,f29a,howto,True
+HIT_EXACT,1.0,0.93,,What are the steps to set up Docker on an Ubuntu machine?,16.54,17.616097000427544,38,128,veracache,208,What are the steps to set up Docker on an Ubuntu machine?,f09a,programming,True
+HIT_EXACT,1.0,0.93,,What is 100 degrees Celsius in Fahrenheit?,15.28,16.2749589944724,34,83,veracache,209,What is 100 degrees Celsius in Fahrenheit?,f23b,math,True
+HIT_SEMANTIC,0.9485,0.93,,Python code to test whether a number is even,14.95,15.938510012347251,34,128,veracache,210,Write a Python function to check if a number is even,f11b,programming,True

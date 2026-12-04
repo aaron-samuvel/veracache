@@ -1,0 +1,40 @@
+# Optional Docker path. Native Postgres + Ollama work too (see README).
+#   docker compose up -d db              -> only Postgres+pgvector on 127.0.0.1:${PG_PORT:-5432}
+#   docker compose --profile app up -d   -> Postgres + VeraCache proxy (uses Ollama on the host)
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment:
+      POSTGRES_USER: veracache
+      POSTGRES_PASSWORD: ${PG_PASSWORD:-veracache}
+      POSTGRES_DB: veracache
+    ports:
+      - "127.0.0.1:${PG_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U veracache"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+
+  app:
+    profiles: ["app"]
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://veracache:${PG_PASSWORD:-veracache}@db:5432/veracache
+      UPSTREAM_BASE_URL: ${UPSTREAM_BASE_URL:-http://host.docker.internal:11434/v1}
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      LLM_MODEL: ${LLM_MODEL:-llama3.2:1b}
+      HOST: 0.0.0.0
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "127.0.0.1:${PORT:-8000}:8000"
+    restart: unless-stopped
+
+volumes:
+  pgdata:

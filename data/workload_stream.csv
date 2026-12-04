@@ -1,0 +1,434 @@
+prompt,intent,category,family
+What is the smallest planet in our solar system?,f18b,knowledge,18
+How do I take a screenshot on Windows?,f29a,howto,29
+How fast is binary search in terms of time complexity?,f10a,programming,10
+Reverse a string in Python - how?,f00a,programming,0
+What's the easiest way to reverse a string using Java?,f00b,programming,0
+Tell me the capital of France,f12a,knowledge,12
+Tips for better focus,f27b,howto,27
+I want to pause my subscription,f33b,support,33
+Reverse a string in Java - how?,f00b,programming,0
+What is the weather today in Mumbai?,ts0,time_sensitive,-1
+How are Python lists different from tuples?,f02a,programming,2
+Remedies to cure a headache fast,f31b,howto,31
+What is the time complexity of binary search?,f10a,programming,10
+Is it safe to eat raw eggs?,f30a,howto,30
+Install Docker Windows steps,f09b,programming,9
+What's the best way to vertically center a div in CSS?,f07b,programming,7
+How do I take a screenshot on a Mac?,f29b,howto,29
+Password reset help,f32a,support,32
+Load a CSV into a pandas DataFrame,f03a,programming,3
+What does HTTP status code 500 mean?,f05b,programming,5
+Distance between Earth and the Sun,f15b,knowledge,15
+Which planet is the largest in our solar system?,f18a,knowledge,18
+How do I read a CSV file with pandas?,f03a,programming,3
+What is photosynthesis?,f14a,knowledge,14
+Return my package,f35b,support,35
+What causes the tides on Earth?,f19b,knowledge,19
+What is cellular respiration?,f14b,knowledge,14
+Fastest way to relieve a headache,f31b,howto,31
+Convert 100 Celsius to Fahrenheit,f23b,math,23
+France's capital city is?,f12a,knowledge,12
+"I want to update my email, how can I do it?",f32b,support,32
+5 kilometers in miles,f20a,math,20
+What's the easiest way to reverse a string using Java?,f00b,programming,0
+How do I get rid of a cold quickly?,f31a,howto,31
+How do I delete a virtual environment in Python?,f04b,programming,4
+What are the steps to set up Docker on an Ubuntu machine?,f09a,programming,9
+Big-O of linear search,f10b,programming,10
+What is your refund policy?,f34a,support,34
+What is the capital of France?,f12a,knowledge,12
+What is the smallest planet in our solar system?,f18b,knowledge,18
+What causes the seasons on Earth?,f19a,knowledge,19
+How long should I boil an egg and how?,f26a,howto,26
+CSS center a div vertically,f07b,programming,7
+Convert 50 km to miles,f20b,math,20
+Is raw chicken unsafe to eat?,f30b,howto,30
+What is the smallest planet in our solar system?,f18b,knowledge,18
+Steps to poach an egg,f26b,howto,26
+What is a 500 error?,f05b,programming,5
+How do I undo the last git commit but keep my changes?,f06a,programming,6
+What is the area of a circle with radius 7?,f25b,math,25
+Seconds per hour?,f24a,math,24
+Steps to temporarily suspend my subscription plan,f33b,support,33
+Who won the match yesterday?,ts3,time_sensitive,-1
+Which planet is the largest in our solar system?,f18a,knowledge,18
+What's the best way to vertically center a div in CSS?,f07b,programming,7
+sqrt(169) = ?,f22b,math,22
+Python code to test whether a number is prime,f11a,programming,11
+What's the latest news on AI?,ts1,time_sensitive,-1
+Python: how can I reverse a str?,f00a,programming,0
+sqrt(144) = ?,f22a,math,22
+Who wrote Romeo and Juliet?,f13a,knowledge,13
+50 kilometers in miles,f20b,math,20
+Python code to test whether a number is prime,f11a,programming,11
+What is the area of a circle with radius 3?,f25a,math,25
+Seconds per day?,f24b,math,24
+Can I upgrade my plan to Pro?,f36a,support,36
+"Can I get a refund, what's the policy?",f34a,support,34
+How many miles is 5 km?,f20a,math,20
+Give me an even number checker in Python,f11b,programming,11
+Which city is the capital of France?,f12a,knowledge,12
+Who was the first person to go into space?,f17b,knowledge,17
+Install Docker Ubuntu steps,f09a,programming,9
+Any breaking news right now?,ts7,time_sensitive,-1
+Who first stepped onto the lunar surface?,f17a,knowledge,17
+Create venv python,f04a,programming,4
+Capture the screen on Windows,f29a,howto,29
+How do I sleep better at night?,f27a,howto,27
+Is raw chicken unsafe to eat?,f30b,howto,30
+Number of seconds in one day,f24b,math,24
+What does HTTP status code 500 mean?,f05b,programming,5
+Author of Romeo and Juliet?,f13a,knowledge,13
+How do I cancel my subscription?,f33a,support,33
+How do I read a CSV file with pandas?,f03a,programming,3
+What is a 500 error?,f05b,programming,5
+Define cellular respiration,f14b,knowledge,14
+Square root of 144?,f22a,math,22
+How can I improve my concentration?,f27b,howto,27
+How far is the Sun from the Earth?,f15b,knowledge,15
+First man in space?,f17b,knowledge,17
+Which writer is Romeo and Juliet by?,f13a,knowledge,13
+What makes a resume good?,f28a,howto,28
+Fastest way to relieve a headache,f31b,howto,31
+What makes a cover letter good?,f28b,howto,28
+Explain list vs tuple in Python,f02a,programming,2
+What is the distance from Earth to the Moon?,f15a,knowledge,15
+Can you safely eat raw eggs?,f30a,howto,30
+How to import CSV data using pandas?,f03a,programming,3
+Meaning of HTTP 404,f05a,programming,5
+How do I concentrate better while studying?,f27b,howto,27
+What is photosynthesis?,f14a,knowledge,14
+How does shipping work?,f34b,support,34
+100 C in F,f23b,math,23
+Where can I start a return?,f35b,support,35
+What makes a resume good?,f28a,howto,28
+How can I improve my sleep quality?,f27a,howto,27
+Track my package,f35a,support,35
+What's the latest news on AI?,ts1,time_sensitive,-1
+First man in space?,f17b,knowledge,17
+How do I write a good cover letter?,f28b,howto,28
+What is the area of a circle with radius 3?,f25a,math,25
+What is the capital of France?,f12a,knowledge,12
+Number of seconds in one hour,f24a,math,24
+Reverse a string in Python - how?,f00a,programming,0
+How do I undo the last git commit and discard my changes?,f06b,programming,6
+How can I improve my sleep quality?,f27a,howto,27
+Mac screenshot shortcut,f29b,howto,29
+Compute the area of a circle whose radius is 3,f25a,math,25
+How are Python lists different from sets?,f02b,programming,2
+Fastest way to recover from a cold,f31a,howto,31
+What does HTTP status code 500 mean?,f05b,programming,5
+Water freezing point °C,f16b,knowledge,16
+Which planet is the largest in our solar system?,f18a,knowledge,18
+Biggest planet in the solar system?,f18a,knowledge,18
+What are the steps to set up Docker on a Windows machine?,f09b,programming,9
+What is the distance from Earth to the Sun?,f15b,knowledge,15
+What is the boiling point of water in Celsius?,f16a,knowledge,16
+How far is the Sun from the Earth?,f15b,knowledge,15
+Capture the screen on macOS,f29b,howto,29
+Why can't you eat raw chicken?,f30b,howto,30
+What is a 500 error?,f05b,programming,5
+Upgrade account to Pro,f36a,support,36
+What is the distance from Earth to the Sun?,f15b,knowledge,15
+Who wrote Romeo and Juliet?,f13a,knowledge,13
+How do I center a div vertically with CSS?,f07b,programming,7
+Calculate 15 percent of 200,f21a,math,21
+How many seconds are in an hour?,f24a,math,24
+How do I center a div horizontally with CSS?,f07a,programming,7
+Explain the reason for the seasons,f19a,knowledge,19
+Is it safe to eat raw eggs?,f30a,howto,30
+Tell me the capital of France,f12a,knowledge,12
+Water freezing point °C,f16b,knowledge,16
+What is the USD to INR exchange rate today?,ts6,time_sensitive,-1
+How fast is binary search in terms of time complexity?,f10a,programming,10
+What is the difference between a list and a set in Python?,f02b,programming,2
+Python: how can I reverse a str?,f00a,programming,0
+What is the square root of 144?,f22a,math,22
+Can I upgrade my plan to Pro?,f36a,support,36
+What's the easiest way to reverse a string using Python?,f00a,programming,0
+I want to cancel my subscription,f33a,support,33
+What is the USD to INR exchange rate today?,ts6,time_sensitive,-1
+How do I sleep better at night?,f27a,howto,27
+How do I return my order?,f35b,support,35
+What time is it in London right now?,ts4,time_sensitive,-1
+Steps to change the email on my account,f32b,support,32
+What is a primary key in SQL?,f08a,programming,8
+Calculate 15 percent of 200,f21a,math,21
+Tips for writing a strong resume,f28a,howto,28
+What is a foreign key in SQL?,f08b,programming,8
+Is it not safe to eat raw chicken?,f30b,howto,30
+What is the capital of Germany?,f12b,knowledge,12
+How many seconds are in an hour?,f24a,math,24
+How do I reset my password?,f32a,support,32
+"Can I get a refund, what's the policy?",f34a,support,34
+Downgrade account to Basic,f36b,support,36
+Which city is the capital of Germany?,f12b,knowledge,12
+What is the freezing point of water in Celsius?,f16b,knowledge,16
+What's the policy on delivery and shipping?,f34b,support,34
+How do I poach an egg?,f26b,howto,26
+Meaning of HTTP 404,f05a,programming,5
+How long should I boil an egg and how?,f26a,howto,26
+Explain list vs set in Python,f02b,programming,2
+Who wrote Pride and Prejudice?,f13b,knowledge,13
+What is the current price of Bitcoin?,ts2,time_sensitive,-1
+Give me an even number checker in Python,f11b,programming,11
+Who first travelled to outer space?,f17b,knowledge,17
+Steps to poach an egg,f26b,howto,26
+"I forgot my password, how can I reset it?",f32a,support,32
+Which writer is Pride and Prejudice by?,f13b,knowledge,13
+Explain primary key in a SQL database,f08a,programming,8
+Square root of 169?,f22b,math,22
+Smallest planet in the solar system?,f18b,knowledge,18
+50 kilometers in miles,f20b,math,20
+Explain cellular respiration in simple terms,f14b,knowledge,14
+100 F in C,f23a,math,23
+Java: how can I reverse a String?,f00b,programming,0
+Calculate 15 percent of 200,f21a,math,21
+How does cellular respiration work?,f14b,knowledge,14
+What is a 404 error?,f05a,programming,5
+How do I read a CSV file with pandas?,f03a,programming,3
+Tips for writing a strong resume,f28a,howto,28
+How far is the Sun from the Earth?,f15b,knowledge,15
+Steps to end my subscription plan,f33a,support,33
+How do I downgrade to the Basic plan?,f36b,support,36
+How do I write a DataFrame to a CSV file with pandas?,f03b,programming,3
+What's the policy on delivery and shipping?,f34b,support,34
+What is 25% of 200?,f21b,math,21
+How far is the Moon from the Earth?,f15a,knowledge,15
+How do I boil an egg?,f26a,howto,26
+What is the difference between a list and a tuple in Python?,f02a,programming,2
+How many miles is 5 km?,f20a,math,20
+CSS center a div vertically,f07b,programming,7
+What's the easiest way to reverse a string using Java?,f00b,programming,0
+Who wrote Pride and Prejudice?,f13b,knowledge,13
+Biggest planet in the solar system?,f18a,knowledge,18
+Steps to change a forgotten password,f32a,support,32
+Author of Pride and Prejudice?,f13b,knowledge,13
+Tell me the capital of Germany,f12b,knowledge,12
+Distance between Earth and the Sun,f15b,knowledge,15
+How many seconds are in a day?,f24b,math,24
+What is the largest planet in our solar system?,f18a,knowledge,18
+What is the boiling point of water in Celsius?,f16a,knowledge,16
+Python code to test whether a number is even,f11b,programming,11
+Write a Python function to check if a number is prime,f11a,programming,11
+"Can I get a refund, what's the policy?",f34a,support,34
+Capture the screen on macOS,f29b,howto,29
+What is the freezing point of water in Celsius?,f16b,knowledge,16
+Fastest way to relieve a headache,f31b,howto,31
+How do I take a screenshot on Windows?,f29a,howto,29
+Define cellular respiration,f14b,knowledge,14
+How do I center a div horizontally with CSS?,f07a,programming,7
+Explain cellular respiration in simple terms,f14b,knowledge,14
+Convert 100 Fahrenheit to Celsius,f23a,math,23
+Calculate 25 percent of 200,f21b,math,21
+Steps to set up a Python virtual environment,f04a,programming,4
+Capture the screen on macOS,f29b,howto,29
+What is the boiling point of water in Celsius?,f16a,knowledge,16
+Is raw chicken unsafe to eat?,f30b,howto,30
+What is the freezing point of water in Celsius?,f16b,knowledge,16
+What's the pandas function to open a csv file?,f03a,programming,3
+How do I write a DataFrame to a CSV file with pandas?,f03b,programming,3
+What is cellular respiration?,f14b,knowledge,14
+Give me a prime number checker in Python,f11a,programming,11
+What's the policy on delivery and shipping?,f34b,support,34
+What is the square root of 144?,f22a,math,22
+How do I track my order?,f35a,support,35
+Windows screenshot shortcut,f29a,howto,29
+What is the way to sort a Python list from largest to smallest?,f01b,programming,1
+How do I reverse a string in Java?,f00b,programming,0
+What is the area of a circle with radius 7?,f25b,math,25
+What is 100 degrees Fahrenheit in Celsius?,f23a,math,23
+How do I install Docker on Ubuntu?,f09a,programming,9
+Explain the reason for ocean tides,f19b,knowledge,19
+How do I change my email address?,f32b,support,32
+Git: remove last commit and throw away the changes,f06b,programming,6
+Tips for better sleep,f27a,howto,27
+How do I sleep better at night?,f27a,howto,27
+Why does Earth have tides?,f19b,knowledge,19
+Which city is the capital of Germany?,f12b,knowledge,12
+What time is it in London right now?,ts4,time_sensitive,-1
+What is the current price of Bitcoin?,ts2,time_sensitive,-1
+At what temperature does water freeze in Celsius?,f16b,knowledge,16
+What is 25% of 200?,f21b,math,21
+Steps to boil an egg,f26a,howto,26
+How do I get rid of a headache quickly?,f31b,howto,31
+Water freezing point °C,f16b,knowledge,16
+What's the best way to horizontally center a div in CSS?,f07a,programming,7
+How do I install Docker on Windows?,f09b,programming,9
+Compute the area of a circle whose radius is 3,f25a,math,25
+How to make a Python venv?,f04a,programming,4
+What is cellular respiration?,f14b,knowledge,14
+How does shipping work?,f34b,support,34
+Area of circle radius 7,f25b,math,25
+How are Python lists different from sets?,f02b,programming,2
+Remedies to cure a cold fast,f31a,howto,31
+How fast is linear search in terms of time complexity?,f10b,programming,10
+How fast is binary search in terms of time complexity?,f10a,programming,10
+How do I install Docker on Windows?,f09b,programming,9
+How do I write a DataFrame to a CSV file with pandas?,f03b,programming,3
+What does HTTP status code 404 mean?,f05a,programming,5
+What is the weather today in Mumbai?,ts0,time_sensitive,-1
+Is it safe to eat raw eggs?,f30a,howto,30
+What is the square root of 169?,f22b,math,22
+Windows screenshot shortcut,f29a,howto,29
+First man in space?,f17b,knowledge,17
+How do I sort a list in ascending order in Python?,f01a,programming,1
+Python code to test whether a number is even,f11b,programming,11
+How long should I boil an egg and how?,f26a,howto,26
+CSS center a div horizontally,f07a,programming,7
+Save a pandas DataFrame as CSV,f03b,programming,3
+What is the time complexity of binary search?,f10a,programming,10
+How do I track my order?,f35a,support,35
+What is your shipping policy?,f34b,support,34
+How are Python lists different from tuples?,f02a,programming,2
+How do I poach an egg?,f26b,howto,26
+Reverse a string in Python - how?,f00a,programming,0
+What's the best way to poach eggs?,f26b,howto,26
+How many seconds are in a day?,f24b,math,24
+What is 25% of 200?,f21b,math,21
+What is 100 degrees Fahrenheit in Celsius?,f23a,math,23
+How do I poach an egg?,f26b,howto,26
+Meaning of HTTP 404,f05a,programming,5
+How do I install Docker on Ubuntu?,f09a,programming,9
+Number of seconds in one hour,f24a,math,24
+At what temperature does water freeze in Celsius?,f16b,knowledge,16
+Tell me the capital of France,f12a,knowledge,12
+Can I downgrade my plan to Basic?,f36b,support,36
+What is the distance from Earth to the Moon?,f15a,knowledge,15
+Give me a prime number checker in Python,f11a,programming,11
+25% of 200 equals?,f21b,math,21
+Python sort list descending,f01b,programming,1
+Steps to boil an egg,f26a,howto,26
+Number of seconds in one day,f24b,math,24
+Tips for better focus,f27b,howto,27
+Write a Python function to check if a number is prime,f11a,programming,11
+Convert 5 km to miles,f20a,math,20
+Any breaking news right now?,ts7,time_sensitive,-1
+Steps to get rid of a Python virtual environment,f04b,programming,4
+100 C in F,f23b,math,23
+Convert 100 Celsius to Fahrenheit,f23b,math,23
+How do I change my email address?,f32b,support,32
+How do refunds work?,f34a,support,34
+Git: revert last commit and keep the changes in my working tree,f06a,programming,6
+How to remove a Python venv?,f04b,programming,4
+What is the time complexity of linear search?,f10b,programming,10
+Create venv python,f04a,programming,4
+Mac screenshot shortcut,f29b,howto,29
+Python code to test whether a number is even,f11b,programming,11
+How do I upgrade to the Pro plan?,f36a,support,36
+How do I pause my subscription?,f33b,support,33
+How many miles is 50 km?,f20b,math,20
+What's the easiest way to reverse a string using Python?,f00a,programming,0
+Define photosynthesis,f14a,knowledge,14
+What's the pandas function to export a DataFrame to csv?,f03b,programming,3
+How do I center a div horizontally with CSS?,f07a,programming,7
+Distance between Earth and the Moon,f15a,knowledge,15
+How can I delete the most recent commit including its changes?,f06b,programming,6
+Distance between Earth and the Sun,f15b,knowledge,15
+What's the pandas function to open a csv file?,f03a,programming,3
+Where can I see my order status?,f35a,support,35
+What is the area of a circle with radius 3?,f25a,math,25
+First man on the Moon?,f17a,knowledge,17
+What is a 404 error?,f05a,programming,5
+Tips for writing a strong resume,f28a,howto,28
+Who was the first person to walk on the Moon?,f17a,knowledge,17
+How do I create a virtual environment in Python?,f04a,programming,4
+Steps to change a forgotten password,f32a,support,32
+Square root of 144?,f22a,math,22
+Python sort list descending,f01b,programming,1
+Python sort list ascending,f01a,programming,1
+What is the way to sort a Python list from smallest to largest?,f01a,programming,1
+Why does Earth have tides?,f19b,knowledge,19
+Water boiling point °C,f16a,knowledge,16
+Compute the area of a circle whose radius is 7,f25b,math,25
+How can I delete the most recent commit including its changes?,f06b,programming,6
+How to remove a Python venv?,f04b,programming,4
+How many seconds are in an hour?,f24a,math,24
+How do I create a virtual environment in Python?,f04a,programming,4
+Why does Earth have seasons?,f19a,knowledge,19
+Number of seconds in one hour,f24a,math,24
+Load a CSV into a pandas DataFrame,f03a,programming,3
+Germany's capital city is?,f12b,knowledge,12
+How do I delete a virtual environment in Python?,f04b,programming,4
+How do I center a div vertically with CSS?,f07b,programming,7
+What is the distance from Earth to the Moon?,f15a,knowledge,15
+Define photosynthesis,f14a,knowledge,14
+Write a Python function to check if a number is prime,f11a,programming,11
+How many miles is 50 km?,f20b,math,20
+Which planet is the smallest in our solar system?,f18b,knowledge,18
+How does cellular respiration work?,f14b,knowledge,14
+Can I upgrade my plan to Pro?,f36a,support,36
+What's the best way to horizontally center a div in CSS?,f07a,programming,7
+How are Python lists different from tuples?,f02a,programming,2
+What are the trending topics this week?,ts5,time_sensitive,-1
+How do I track my order?,f35a,support,35
+What are the trending topics this week?,ts5,time_sensitive,-1
+Define primary key (SQL),f08a,programming,8
+Explain cellular respiration in simple terms,f14b,knowledge,14
+How do I reverse a string in Python?,f00a,programming,0
+Steps to set up a Python virtual environment,f04a,programming,4
+How do I pause my subscription?,f33b,support,33
+Area of circle radius 3,f25a,math,25
+Who won the match yesterday?,ts3,time_sensitive,-1
+Germany's capital city is?,f12b,knowledge,12
+Area of circle radius 3,f25a,math,25
+What is the time complexity of binary search?,f10a,programming,10
+Give me an even number checker in Python,f11b,programming,11
+How many miles is 5 km?,f20a,math,20
+Meaning of HTTP 500,f05b,programming,5
+Define foreign key (SQL),f08b,programming,8
+What's the pandas function to export a DataFrame to csv?,f03b,programming,3
+Convert 100 Celsius to Fahrenheit,f23b,math,23
+Area of circle radius 3,f25a,math,25
+What's the best way to boil eggs?,f26a,howto,26
+Who wrote Romeo and Juliet?,f13a,knowledge,13
+France's capital city is?,f12a,knowledge,12
+50 kilometers in miles,f20b,math,20
+Explain foreign key in a SQL database,f08b,programming,8
+Can I downgrade my plan to Basic?,f36b,support,36
+15% of 200 equals?,f21a,math,21
+How do I pause my subscription?,f33b,support,33
+How do I reverse a string in Java?,f00b,programming,0
+How does cellular respiration work?,f14b,knowledge,14
+What is 15% of 200?,f21a,math,21
+What is the capital of Germany?,f12b,knowledge,12
+What's the pandas function to open a csv file?,f03a,programming,3
+Convert 100 Fahrenheit to Celsius,f23a,math,23
+sqrt(169) = ?,f22b,math,22
+Downgrade account to Basic,f36b,support,36
+Install Docker Ubuntu steps,f09a,programming,9
+Tips for writing a strong cover letter,f28b,howto,28
+What does HTTP status code 404 mean?,f05a,programming,5
+Define cellular respiration,f14b,knowledge,14
+How do I sort a list in descending order in Python?,f01b,programming,1
+How to remove a Python venv?,f04b,programming,4
+At what temperature does water freeze in Celsius?,f16b,knowledge,16
+Mac screenshot shortcut,f29b,howto,29
+Define photosynthesis,f14a,knowledge,14
+What is the largest planet in our solar system?,f18a,knowledge,18
+CSS center a div vertically,f07b,programming,7
+Steps to change a forgotten password,f32a,support,32
+How do I undo the last git commit but keep my changes?,f06a,programming,6
+Why does Earth have tides?,f19b,knowledge,19
+What is a foreign key in SQL?,f08b,programming,8
+How do I create a virtual environment in Python?,f04a,programming,4
+Are raw eggs safe to eat?,f30a,howto,30
+What is 100 degrees Celsius in Fahrenheit?,f23b,math,23
+Tips for writing a strong cover letter,f28b,howto,28
+What are the steps to set up Docker on a Windows machine?,f09b,programming,9
+What is the capital of Germany?,f12b,knowledge,12
+How do I write a good resume?,f28a,howto,28
+How can I uncommit the most recent commit without losing changes?,f06a,programming,6
+What is the distance from Earth to the Sun?,f15b,knowledge,15
+How does photosynthesis work?,f14a,knowledge,14
+Python sort list ascending,f01a,programming,1
+At what temperature does water boil in Celsius?,f16a,knowledge,16
+Big-O of binary search,f10a,programming,10
+How do I take a screenshot on Windows?,f29a,howto,29
+How do I upgrade to the Pro plan?,f36a,support,36
+How do I undo the last git commit but keep my changes?,f06a,programming,6
+What are the steps to set up Docker on an Ubuntu machine?,f09a,programming,9
+What is 100 degrees Celsius in Fahrenheit?,f23b,math,23
+Explain photosynthesis in simple terms,f14a,knowledge,14
+Write a Python function to check if a number is even,f11b,programming,11

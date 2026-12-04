@@ -1,0 +1,35 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ["3.11", "3.12", "3.13"]
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_USER: veracache
+          POSTGRES_PASSWORD: veracache
+          POSTGRES_DB: veracache
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd "pg_isready -U veracache" --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - name: Lint (ruff)
+        run: ruff check veracache scripts tests && ruff format --check veracache scripts tests
+      - name: Tests (unit + proxy integration + pgvector store)
+        env:
+          VERACACHE_TEST_PG: postgresql://veracache:veracache@localhost:5432/veracache
+        run: pytest -q

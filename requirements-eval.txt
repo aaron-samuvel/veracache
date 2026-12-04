@@ -1,0 +1,5 @@
+# Evaluation harness (datasets, charts)
+-r requirements.txt
+pandas==3.1.2
+matplotlib==3.11.2
+datasets==5.2.0

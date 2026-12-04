@@ -1,0 +1,30 @@
+{
+  "qqp": {
+    "source": "huggingface:nyu-mll/glue/qqp[validation]",
+    "pairs": 10000,
+    "positives": 3709,
+    "negatives": 6291
+  },
+  "paws": {
+    "source": "huggingface:google-research-datasets/paws/labeled_final[test]",
+    "pairs": 8000,
+    "positives": 3536,
+    "negatives": 4464
+  },
+  "mrpc": {
+    "source": "huggingface:nyu-mll/glue/mrpc[test]",
+    "pairs": 1725,
+    "positives": 1147,
+    "negatives": 578
+  },
+  "workload": {
+    "source": "synthetic, scripts/workload_spec.py",
+    "families": 37,
+    "intents": 82,
+    "stream_requests": 433,
+    "unique_prompts": 240,
+    "pairs": 926,
+    "pair_positives": 252,
+    "pair_negatives": 674
+  }
+}

@@ -1,0 +1,8 @@
+.venv
+data
+logs
+.git
+site
+tests
+*.db
+.env

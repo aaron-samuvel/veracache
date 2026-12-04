@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.db
+logs/*.log
+data/*.npy
+data/qqp.csv
+data/paws.csv
+data/mrpc.csv
+.pytest_cache/
+.ruff_cache/
+site/_build/

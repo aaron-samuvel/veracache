@@ -1,0 +1,470 @@
+{
+ "How do I take a screenshot on Windows?": [
+  34,
+  128
+ ],
+ "Tips for better focus": [
+  29,
+  128
+ ],
+ "I want to pause my subscription": [
+  31,
+  128
+ ],
+ "What is the weather today in Mumbai?": [
+  33,
+  128
+ ],
+ "Remedies to cure a headache fast": [
+  33,
+  128
+ ],
+ "Install Docker Windows steps": [
+  29,
+  128
+ ],
+ "What's the best way to vertically center a div in CSS?": [
+  38,
+  128
+ ],
+ "How do I take a screenshot on a Mac?": [
+  35,
+  128
+ ],
+ "Load a CSV into a pandas DataFrame": [
+  32,
+  128
+ ],
+ "What does HTTP status code 500 mean?": [
+  34,
+  128
+ ],
+ "Distance between Earth and the Sun": [
+  31,
+  93
+ ],
+ "How do I read a CSV file with pandas?": [
+  35,
+  128
+ ],
+ "Return my package": [
+  28,
+  11
+ ],
+ "What causes the tides on Earth?": [
+  33,
+  128
+ ],
+ "Fastest way to relieve a headache": [
+  32,
+  128
+ ],
+ "Convert 100 Celsius to Fahrenheit": [
+  31,
+  79
+ ],
+ "How do I get rid of a cold quickly?": [
+  35,
+  128
+ ],
+ "What are the steps to set up Docker on an Ubuntu machine?": [
+  38,
+  128
+ ],
+ "What causes the seasons on Earth?": [
+  32,
+  128
+ ],
+ "CSS center a div vertically": [
+  30,
+  128
+ ],
+ "What is a 500 error?": [
+  32,
+  128
+ ],
+ "What is the area of a circle with radius 7?": [
+  37,
+  101
+ ],
+ "Steps to temporarily suspend my subscription plan": [
+  32,
+  128
+ ],
+ "Who won the match yesterday?": [
+  31,
+  128
+ ],
+ "Python code to test whether a number is prime": [
+  34,
+  128
+ ],
+ "What's the latest news on AI?": [
+  33,
+  128
+ ],
+ "Who wrote Romeo and Juliet?": [
+  31,
+  35
+ ],
+ "What is the area of a circle with radius 3?": [
+  37,
+  88
+ ],
+ "Give me an even number checker in Python": [
+  33,
+  128
+ ],
+ "Who was the first person to go into space?": [
+  35,
+  85
+ ],
+ "Install Docker Ubuntu steps": [
+  29,
+  128
+ ],
+ "Any breaking news right now?": [
+  31,
+  128
+ ],
+ "Who first stepped onto the lunar surface?": [
+  33,
+  58
+ ],
+ "Capture the screen on Windows": [
+  30,
+  128
+ ],
+ "How do I sleep better at night?": [
+  33,
+  128
+ ],
+ "Author of Romeo and Juliet?": [
+  31,
+  11
+ ],
+ "How do I cancel my subscription?": [
+  32,
+  47
+ ],
+ "How can I improve my concentration?": [
+  32,
+  128
+ ],
+ "How far is the Sun from the Earth?": [
+  34,
+  36
+ ],
+ "First man in space?": [
+  30,
+  68
+ ],
+ "Which writer is Romeo and Juliet by?": [
+  33,
+  17
+ ],
+ "What is the distance from Earth to the Moon?": [
+  35,
+  95
+ ],
+ "How to import CSV data using pandas?": [
+  33,
+  128
+ ],
+ "Meaning of HTTP 404": [
+  31,
+  128
+ ],
+ "How do I concentrate better while studying?": [
+  33,
+  128
+ ],
+ "100 C in F": [
+  29,
+  128
+ ],
+ "Where can I start a return?": [
+  32,
+  128
+ ],
+ "How can I improve my sleep quality?": [
+  33,
+  128
+ ],
+ "Track my package": [
+  28,
+  128
+ ],
+ "Mac screenshot shortcut": [
+  28,
+  128
+ ],
+ "Compute the area of a circle whose radius is 3": [
+  36,
+  96
+ ],
+ "Fastest way to recover from a cold": [
+  33,
+  128
+ ],
+ "What are the steps to set up Docker on a Windows machine?": [
+  38,
+  128
+ ],
+ "What is the distance from Earth to the Sun?": [
+  35,
+  98
+ ],
+ "Capture the screen on macOS": [
+  30,
+  128
+ ],
+ "How do I center a div vertically with CSS?": [
+  35,
+  128
+ ],
+ "Calculate 15 percent of 200": [
+  32,
+  41
+ ],
+ "How do I center a div horizontally with CSS?": [
+  35,
+  128
+ ],
+ "Explain the reason for the seasons": [
+  32,
+  128
+ ],
+ "What is the USD to INR exchange rate today?": [
+  36,
+  128
+ ],
+ "I want to cancel my subscription": [
+  31,
+  128
+ ],
+ "How do I return my order?": [
+  32,
+  128
+ ],
+ "What time is it in London right now?": [
+  34,
+  101
+ ],
+ "Who wrote Pride and Prejudice?": [
+  33,
+  17
+ ],
+ "What is the current price of Bitcoin?": [
+  33,
+  128
+ ],
+ "Who first travelled to outer space?": [
+  32,
+  128
+ ],
+ "Which writer is Pride and Prejudice by?": [
+  35,
+  17
+ ],
+ "100 F in C": [
+  29,
+  94
+ ],
+ "What is a 404 error?": [
+  32,
+  128
+ ],
+ "Steps to end my subscription plan": [
+  31,
+  128
+ ],
+ "How do I write a DataFrame to a CSV file with pandas?": [
+  38,
+  128
+ ],
+ "What is 25% of 200?": [
+  34,
+  30
+ ],
+ "How far is the Moon from the Earth?": [
+  34,
+  95
+ ],
+ "Author of Pride and Prejudice?": [
+  33,
+  14
+ ],
+ "Python code to test whether a number is even": [
+  34,
+  128
+ ],
+ "Write a Python function to check if a number is prime": [
+  36,
+  128
+ ],
+ "Convert 100 Fahrenheit to Celsius": [
+  31,
+  82
+ ],
+ "Calculate 25 percent of 200": [
+  32,
+  29
+ ],
+ "What's the pandas function to open a csv file?": [
+  36,
+  15
+ ],
+ "Give me a prime number checker in Python": [
+  33,
+  128
+ ],
+ "How do I track my order?": [
+  32,
+  128
+ ],
+ "Windows screenshot shortcut": [
+  28,
+  128
+ ],
+ "What is the way to sort a Python list from largest to smallest?": [
+  39,
+  128
+ ],
+ "What is 100 degrees Fahrenheit in Celsius?": [
+  34,
+  101
+ ],
+ "How do I install Docker on Ubuntu?": [
+  33,
+  128
+ ],
+ "Explain the reason for ocean tides": [
+  33,
+  128
+ ],
+ "Tips for better sleep": [
+  29,
+  128
+ ],
+ "Why does Earth have tides?": [
+  32,
+  128
+ ],
+ "How do I get rid of a headache quickly?": [
+  35,
+  128
+ ],
+ "What's the best way to horizontally center a div in CSS?": [
+  38,
+  128
+ ],
+ "How do I install Docker on Windows?": [
+  33,
+  128
+ ],
+ "Area of circle radius 7": [
+  31,
+  97
+ ],
+ "Remedies to cure a cold fast": [
+  33,
+  128
+ ],
+ "What does HTTP status code 404 mean?": [
+  34,
+  43
+ ],
+ "How do I sort a list in ascending order in Python?": [
+  37,
+  128
+ ],
+ "CSS center a div horizontally": [
+  30,
+  128
+ ],
+ "Save a pandas DataFrame as CSV": [
+  31,
+  128
+ ],
+ "25% of 200 equals?": [
+  32,
+  30
+ ],
+ "Python sort list descending": [
+  29,
+  128
+ ],
+ "How do I pause my subscription?": [
+  32,
+  128
+ ],
+ "What's the pandas function to export a DataFrame to csv?": [
+  37,
+  16
+ ],
+ "Distance between Earth and the Moon": [
+  31,
+  95
+ ],
+ "Where can I see my order status?": [
+  33,
+  128
+ ],
+ "First man on the Moon?": [
+  31,
+  75
+ ],
+ "Who was the first person to walk on the Moon?": [
+  36,
+  75
+ ],
+ "Python sort list ascending": [
+  29,
+  128
+ ],
+ "What is the way to sort a Python list from smallest to largest?": [
+  39,
+  128
+ ],
+ "Compute the area of a circle whose radius is 7": [
+  36,
+  98
+ ],
+ "Why does Earth have seasons?": [
+  31,
+  128
+ ],
+ "What are the trending topics this week?": [
+  33,
+  128
+ ],
+ "Area of circle radius 3": [
+  31,
+  97
+ ],
+ "Meaning of HTTP 500": [
+  31,
+  128
+ ],
+ "15% of 200 equals?": [
+  32,
+  43
+ ],
+ "What is 15% of 200?": [
+  34,
+  42
+ ],
+ "How do I sort a list in descending order in Python?": [
+  37,
+  128
+ ],
+ "What is 100 degrees Celsius in Fahrenheit?": [
+  34,
+  83
+ ],
+ "Write a Python function to check if a number is even": [
+  36,
+  128
+ ]
+}
