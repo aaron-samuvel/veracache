@@ -1,12 +1,12 @@
 # One-command Windows setup (PowerShell):   powershell -ExecutionPolicy Bypass -File scripts\setup.ps1
-# Needs: Python 3.11+ (python.org or `winget install Python.Python.3.12`) and Ollama for Windows.
+# Needs: Python 3.12+ (python.org or `winget install Python.Python.3.12`) and Ollama for Windows.
 # PostgreSQL+pgvector is optional: without it set DATABASE_URL=sqlite:///veracache.db in .env
 param([switch]$Dev)
 $ErrorActionPreference = "Stop"
 Set-Location (Join-Path $PSScriptRoot "..")
 
 if (Get-Command py -ErrorAction SilentlyContinue) { $py = "py" } else { $py = "python" }  # works on Windows PowerShell 5.1
-& $py -c "import sys; assert sys.version_info >= (3, 11), 'Python 3.11+ required'"
+& $py -c "import sys; assert sys.version_info >= (3, 12), 'Python 3.12+ required'"
 if (-not (Test-Path .venv)) { & $py -m venv .venv }
 $vpy = ".\.venv\Scripts\python.exe"
 & $vpy -m pip install -q --upgrade pip

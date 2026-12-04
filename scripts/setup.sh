@@ -10,7 +10,7 @@ WITH_PG=0; DEV=0
 for a in "$@"; do case "$a" in --with-postgres) WITH_PG=1;; --dev) DEV=1;; esac; done
 
 PY=${PYTHON:-python3}
-$PY -c 'import sys; assert sys.version_info >= (3, 11), "Python 3.11+ required"'
+$PY -c 'import sys; assert sys.version_info >= (3, 12), "Python 3.12+ required"'
 [ -d .venv ] || $PY -m venv .venv
 . .venv/bin/activate
 python -m pip install -q --upgrade pip

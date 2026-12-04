@@ -161,7 +161,7 @@ LiteLLM or vLLM), `LLM_MODEL`, `EMBED_BACKEND`, `EMBED_MODEL`, `CALIBRATION_FILE
 
 `pytest -q` runs 34 tests: calibration maths, guards, stores (memory, SQLite and pgvector when `VERACACHE_TEST_PG` is set),
 proxy integration with a fake LLM, and end-to-end tests against a running proxy, which are skipped when none is running.
-GitHub Actions runs ruff and pytest on Python 3.11, 3.12 and 3.13 with a pgvector service container.
+GitHub Actions runs ruff and pytest on Python 3.12 and 3.13 with a pgvector service container.
 
 ## Limitations
 
