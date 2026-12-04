@@ -1,5 +1,6 @@
 # Runtime (proxy). Pinned versions tested on Linux (Python 3.12-3.13) via CI.
 fastapi==0.165.1
+opentelemetry-api==1.45.3  # fastapi 0.165 telemetry breaks with opentelemetry-api 1.46 (get_logger signature)
 uvicorn[standard]==0.55.0
 httpx==0.29.0
 pydantic==2.14.4
