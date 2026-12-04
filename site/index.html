@@ -40,15 +40,15 @@ flowchart LR
   C[Client / app<br/>OpenAI SDK] -->|POST /v1/chat/completions| P[VeraCache proxy<br/>FastAPI]
   P --> G1{Time-sensitive?<br/>bypass header?}
   G1 -- yes --> L
-  G1 -- no --> X[Exact match<br/>sha256]
+  G1 -- no --> X[Exact match<br/>sha256 of normalised prompt]
   X -- hit --> R[Cached answer<br/>+ X-VeraCache headers]
-  X -- miss --> E[Embed prompt<br/>MiniLM-L6 ONNX / nomic-embed-text]
-  E --> V[(pgvector HNSW<br/>cosine · or SQLite)]
-  V --> T{sim ≥ τ&#40;ε&#41; ?<br/>guards pass?}
+  X -- miss --> E[Embed prompt<br/>all-MiniLM-L6-v2 ONNX / nomic-embed-text]
+  E --> V[(pgvector HNSW cosine<br/>or SQLite + numpy)]
+  V --> T{"sim ≥ τ(ε) and guards pass?"}
   T -- yes --> R
   T -- no --> L[Ollama LLM<br/>llama3.2:1b]
-  L --> S[Store answer + tokens + TTL] --> V
-  K[Calibrator<br/>Clopper-Pearson UCB<br/>fixed-sequence test] -. τ per error budget ε .-> T
+  L --> S[Store answer, tokens, TTL] --> V
+  K[Calibrator<br/>Clopper-Pearson UCB +<br/>fixed-sequence test] -. "τ per budget ε" .-> T
   </pre>
   <div class="grid3">
     <div class="card"><h3>1 · Calibrate</h3><p>From labelled pairs, scan thresholds from strict to lenient and keep the lowest τ whose 95&nbsp;% Clopper-Pearson
