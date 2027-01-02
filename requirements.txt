@@ -15,5 +15,5 @@ pgvector==0.5.1
 fastembed==0.9.1
 # v0.2 cross-encoder verifier (VERIFIER=cross-encoder). Also pulled in by fastembed; pinned explicitly.
 onnxruntime==1.32.0
-tokenizers==0.23.3
+tokenizers==1.0.1
 huggingface-hub==1.33.0
